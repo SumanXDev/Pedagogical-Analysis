@@ -1,0 +1,960 @@
+﻿Total pages: 30
+
+--- PAGE 1 ---
+Question Generation System ΓÇö Project Planning &
+System Design
+Project: Assessli AI ┬╖ Adaptive Question Paper Generator Scope: Pedagogically-
+grounded, agent-orchestrated question paper generation for classes 6ΓÇô12, with optional
+user steering, parallel section drafting streamed live to the frontend, and per-question
+regenerate. Framework: Agno v2.x (Workflows + custom-function steps with streaming
++ Loops for retry + AgentOS streaming endpoint) Document type: Project planning +
+architecture (algorithms and signature-level snippets only, no implementation code).
+Doc style note: This is a working planning doc, not a polished spec ΓÇö sections include
+rationale and rejected alternatives so the team understands why each piece is shaped
+the way it is.
+0. Reading guide
+Each major design decision in this doc cites the specific Agno page that supports it.
+Read those pages before reviewing. The five pages that matter most:
+What it tells you URL
+Why a Workflow (not a Team) and how docs.agno.com/workflows/workflow-
+custom-function steps stream patterns/custom-function-step-workflow
+Parallel branches each streaming live (the docs.agno.com/examples/agent-
+load-bearing primitive for our system) os/workflow/workflow-with-parallel-and-
+custom-function-step-stream
+Loop with end_condition for top-up retries docs.agno.com/workflows/workflow-
+patterns/iterative-workflow
+Pre-hook timing (good for ped-analysis docs.agno.com/hooks/overview
+injection) and post-hook timing (bad for
+stream-blocking validation)
+Sessions and session_id reuse for docs.agno.com/sessions/overview,
+regenerate-question flows docs.agno.com/sessions/session-
+management
+Inline doc links appear next to every claim that depends on Agno behaviour.
+1. Executive Summary
+The system converts a teacherΓÇÖs high-level paper specification (class, subject, marks,
+sections, optional topic hints) into a fully formed question paper, generated section-by-
+section in parallel, streamed to the UI as it materialises, with per-question regenerate
+available after the fact via stored session IDs.
+
+--- PAGE 2 ---
+It is built around four immutable contracts:
+1. Pedagogical Analysis YAML ΓÇö a precomputed, per-subtopic spec of what can
+be asked, at which Bloom level, by which question type, and why. Built once by
+an offline workflow (Section 6) that may run for days. Loaded as an Agno pre-
+hook so the planner and every subagent inherit it in-context without runtime tool
+calls ΓÇö pre-hooks run before any LLM execution begins (hooks/overview).
+2. PageIndex tool ΓÇö your own custom tool (a Python function decorated with
+@tool) that retrieves chunks from your indexed corpus. The frontend supplies
+pre-filtration arguments (class, subject, chapter_id[], topic_id[],
+subtopic_id[], key_concept_id[]); the tool applies them before retrieval.
+AgnoΓÇÖs built-in knowledge_filters is not used ΓÇö you have your own indexer.
+Tool functions auto-receive the agentΓÇÖs run_context via AgnoΓÇÖs parameter
+injection (tools/creating-tools/python-functions).
+3. The Planner Contract ΓÇö a single typed PaperPlan Pydantic object that fully
+describes the paper before any question is drafted. It is the only thing the planner
+produces; the only thing subagents consume.
+4. Tiered ID staircase ΓÇö every entity carries a stable id: chapter_id ΓåÆ topic_id ΓåÆ
+subtopic_id ΓåÆ key_concept_id. Every emitted question carries the exact
+key_concept_id it tests. The frontend uses these IDs for ΓÇ£regenerate this
+questionΓÇ¥ requests, which are routed back to the same section agentΓÇÖs
+session_id.
+The orchestration topology is a Workflow with: - A custom-function planner step
+(streams Gemini 3 Pro reasoning), - A Parallel block of dynamically built custom-
+function section steps ΓÇö each yields its own event stream, all interleaved into the
+workflow stream tagged by step name (section_a, section_b, ΓÇª), - Each section step
+wrapped in a Loop(end_condition=ΓÇª, max_iterations=2) so under-produced sections
+get topped up, - A pure-Python stitcher step at the end.
+All wrapped in a single AgentOS streaming endpoint (POST /v1/papers/generate
+returning SSE).
+2. Why this shape ΓÇö Workflow with parallel custom-function steps
+(rationale + rejected alternatives)
+2.1 Rejected: a flat Team of section agents
+A Team with mode=TeamMode.broadcast would, in principle, dispatch the same input to all
+members in parallel. Two reasons not to use it:
+∩é╖ The team leader writes a synthesis pass by default. With output_schema set
+on the team, the leaderΓÇÖs job is to combine member outputs into one structured
+object. We do not want a leader to retype questions or re-synthesise ΓÇö we want
+each subagent to stream its section directly to the user, untouched (input-
+output/structured-output/team).
+
+--- PAGE 3 ---
+∩é╖ No native equivalent of per-member retry on under-production. Loop is a
+Workflow primitive, not a Team primitive (workflows/workflow-patterns/iterative-
+workflow).
+You can set respond_directly=True on a team to skip leader synthesis, but you still
+donΓÇÖt get per-member iterative retry, and the teamΓÇÖs coordination logic adds tokens for
+no benefit.
+2.2 Chosen: Workflow with Parallel(...) of custom-function steps
+The Agno docs include a fully-worked example of exactly this pattern: a Workflow
+whose Parallel(...) block contains custom Python functions, each of which
+arun(stream=True, stream_events=True)s an internal agent and yields
+WorkflowRunOutputEvents as they arrive. See workflow-with-parallel-and-custom-
+function-step-stream ΓÇö this is the pattern we are copying.
+Per the docs: > ΓÇ£The events from Agents and Teams used inside your workflow are
+automatically yielded during the streaming of a Workflow.ΓÇ¥ (workflows/running-
+workflows#streaming-all-events)
+This means parallel section streaming works natively. Every event (model token
+chunk, tool call, custom event) carries a step_name and the originating agentΓÇÖs id ΓÇö the
+SSE serializer demuxes by step_name so the UI can route to the correct section panel.
+2.3 If somehow this didnΓÇÖt work ΓÇö the websocket fallback (do not build
+unless needed)
+If a future Agno version changes the parallel-streaming semantics and we lose per-
+branch interleaving, the fallback is: - Drop the Parallel(...) workflow block. - The
+planner step finishes and returns a PaperPlan. - A custom-function step does await
+asyncio.gather(*[run_section_agent(sp) for sp in plan.section_plans]) itself. -
+Each run_section_agent publishes events directly to a Redis pub/sub channel keyed
+on paper_id:section_id. - The AgentOS endpoint upgrades to a websocket and
+forwards from those channels to the client.
+This is not the recommended path because it bypasses AgnoΓÇÖs tracing, retry, and
+event taxonomy. Build the native path first; only fall back if you observe loss of per-
+section ordering in events.
+
+--- PAGE 4 ---
+Diagram 1
+
+--- PAGE 5 ---
+3. High-Level Architecture
+Diagram 2
+
+--- PAGE 6 ---
+4. The Four Contracts in detail
+4.1 Education Data Map (education_data.yaml)
+Static curriculum hierarchy ΓÇö class ΓåÆ subject ΓåÆ chapter ΓåÆ topic ΓåÆ subtopic. Every
+node has a stable id (ch_8_math_mensuration_001, tp_8_math_surfacearea_002, etc.).
+Loaded once at AgentOS startup (agent-os/lifespan).
+Used to: - Validate user input (does this (class, subject, chapter) exist?). -
+Enumerate candidates when the user has under-specified. - Provide the canonical id
+system the planner refers to in PaperPlan.
+4.2 Pedagogical Analysis YAML (pedagogical_analysis.yaml)
+The systemΓÇÖs brain. Built by the offline workflow described in Section 6. YAML is
+preferred over JSON for this file because itΓÇÖs hand-edited by curriculum designers ΓÇö
+humans maintain pedagogy.
+Schema (per leaf subtopic)
+# pedagogical_analysis.yaml ΓÇö one entry per leaf subtopic
+- subtopic_id: st_8_math_surfacearea_cuboid # stable id, kebab-cased
+parent_topic_id: tp_8_math_surfacearea_002
+parent_chapter_id: ch_8_math_mensuration_001
+class_level: 8
+subject: math
+display_name: "Surface area of a cuboid"
+source_pages: # back-references for trac
+e
+- { source: "ncert_class8_ch11", pages: [194, 195, 196] }
+- { source: "rd_sharma_class8", pages: [22, 23] }
+key_concepts:
+- id: kc_sa_cuboid_lsa_formula
+label: "Lateral surface area formula 2h(l+b)"
+atomic: true # cannot be split further
+depends_on: []
+supports:
+bloom: [Remember, Understand, Apply]
+question_types: [MCQ, AR, VSAQ, SAQ, Numerical]
+difficulty_bands: [E, M]
+forbidden_combos:
+- [Create, MCQ]
+- [Evaluate, MCQ]
+modulation_recipes:
+- bloom: Apply
+question_type: Numerical
+recipe: |
+Give two of {length, breadth, height}; ask for LSA.
+Use whole-number dimensions for class 8.
+difficulty_calibration: M
+
+--- PAGE 7 ---
+example_seed: "Find LSA of a cuboid with l=8, b=5, h=3."
+- id: kc_sa_cuboid_tsa_formula
+label: "Total surface area formula 2(lb+bh+hl)"
+atomic: true
+depends_on: [kc_sa_cuboid_lsa_formula] # don't ask Apply here be
+fore LSA
+supports:
+bloom: [Remember, Understand, Apply, Analyse]
+question_types: [MCQ, AR, VSAQ, SAQ, LAQ, Numerical]
+difficulty_bands: [E, M, H]
+forbidden_combos: [[Create, MCQ]]
+modulation_recipes:
+- bloom: Analyse
+question_type: LAQ
+recipe: |
+Compose with kc_sa_cuboid_lsa_formula. Ask student to compute bot
+h
+LSA and TSA and reason about why TSA > LSA, then apply to a real
+scenario (paint coverage). 5 marks; expect 3-step working.
+difficulty_calibration: H
+- id: kc_sa_cuboid_painting_application
+label: "Surface area in painting/wrapping problems"
+atomic: false # composite of two atomi
+cs
+depends_on: [kc_sa_cuboid_tsa_formula]
+supports:
+bloom: [Apply, Analyse, Evaluate]
+question_types: [SAQ, LAQ, CaseBased]
+difficulty_bands: [M, H]
+forbidden_combos: [[Remember, LAQ], [Understand, LAQ]]
+modulation_recipes: [...]
+notes_for_planner: |
+This subtopic supports up to 3 distinct question lines without repetition:
+LSA-only, TSA-only, and painting-application. If a section asks for >3
+questions on this subtopic alone, the planner must add an adjacent subtop
+ic.
+The forbidden_combos field is the explicit guard: the planner never asks for a (bloom,
+question_type) pair that the subtopic cannot sustain. The depends_on graph prevents
+asking ΓÇ£ApplyΓÇ¥ before ΓÇ£RememberΓÇ¥ on the dependent concept.
+Why YAML, why per-subtopic, why per-key-concept
+∩é╖ YAML, not JSON: curriculum designers will edit this; YAML is friendlier to hand-
+editing and supports comments.
+
+--- PAGE 8 ---
+∩é╖ Per-subtopic, not per-topic: questions get written about subtopic-level detail
+(how a class-8 student should be asked the surface-area-of-a-cuboid formula),
+not topic-level abstractions.
+∩é╖ Per-key-concept inside subtopic: this is the atomic unit of question-content
+uniqueness. Two questions on different key_concept_ids in the same subtopic
+are not duplicates; two questions on the same key_concept_id are duplicates
+regardless of phrasing. This is the precise property the user asked for: ΓÇ£none of
+them while running parallelly on same topic even will create a question on same
+conceptΓÇ¥.
+4.3 Tiered ID Staircase (the plannerΓÇÖs output uses these everywhere)
+# How a subagent's scope looks after planning
+section_id: A
+class_level: 8
+subject: math
+scope:
+chapter_ids: [ch_8_math_mensuration_001]
+topic_ids: [tp_8_math_surfacearea_002]
+subtopic_ids:
+- st_8_math_surfacearea_cuboid
+- st_8_math_surfacearea_cube
+key_concept_ids: # ΓåÉ partition assigned to this section
+- kc_sa_cuboid_lsa_formula
+- kc_sa_cuboid_painting_application
+- kc_sa_cube_tsa_formula
+Every emitted question carries key_concept_id_used. Two parallel sections cannot
+share a key_concept_id (planner partitions them disjointly).
+4.4 PaperPlan (the plannerΓÇÖs only output)
+class SectionPlan(BaseModel):
+section_id: str # "A", "B", "C"
+section_title: str
+instructions_to_student: str # "Answer all", "Answer any 4 of 5"
+question_type: Literal["MCQ", "AR", "VSAQ", "SAQ", "LAQ", "Numerical", "C
+aseBased"]
+total_questions_to_generate: int # may exceed answerable_count for "
+any X of Y"
+answerable_count: int
+or_groups: list[list[int]] = [] # alternatives, e.g., [[3,4]] = Q3
+OR Q4
+marks_per_question: int
+parts_per_question: int = 1 # for "4 questions ├ù 3 parts each"
+bloom_distribution: dict[str, int] # {"Apply": 2, "Analyse": 2}
+difficulty_distribution: dict[str, int] # {"E":1, "M":2, "H":1}
+# The tiered scope (4.3 above)
+scope_chapter_ids: list[str]
+
+--- PAGE 9 ---
+scope_topic_ids: list[str]
+scope_subtopic_ids: list[str]
+key_concept_partition: list[str] # disjoint from other sections' par
+titions
+rationale: str # why this shape
+class PaperPlan(BaseModel):
+paper_id: str
+class_level: int
+subject: str
+total_marks: int
+duration_minutes: int
+section_plans: list[SectionPlan]
+# The planner's narrative on how it allocated key_concepts across section
+s
+partition_rationale: str
+On the previous draftΓÇÖs global_constraints: dict field ΓÇö removed. It was vague.
+Hard rules belong in code (the validator step in section 5.3); soft preferences belong in
+the plannerΓÇÖs own instructions, not in the schema.
+The planner must produce this by raw model structured output. Planning model: Gemini
+3 Pro with max_output_tokens=65536 (models/providers/native/google/overview ΓÇö
+Gemini supports max_output_tokens and native structured output).
+POC plan: YAML output vs JSON output
+We will first attempt YAML output because the pedagogy file the planner reads is
+YAML and YAMLΓÇÖs lower token weight (no escaped quotes) is meaningful at 65k output.
+Approach:
+1. Configure planner agent with no output_schema ΓÇö instead, instructions say
+ΓÇ£emit YAML matching the PaperPlan schema between <plan> and </plan> tagsΓÇ¥.
+2. After streaming completes, parse YAML with ruamel.yaml, validate against
+PaperPlan Pydantic model.
+3. If parse or validation fails ΓåÆ fallback: re-run with output_schema=PaperPlan and
+use_json_mode=True (input-output/structured-output/agent).
+4. Track success rate per (class, subject) over a 200-paper test sweep. Drop YAML
+POC if success rate < 95%.
+5. Module-by-Module Design
+5.1 Pre-hook: Pedagogical YAML Loader
+Why a hook, not a tool. Pre-hooks run before any LLM execution begins
+(hooks/overview). The pedagogy slice is non-optional for every run, so a tool round-trip
+is wasted latency. Inject up-front into session_state and dependencies; reference via
+
+--- PAGE 10 ---
+{ped_for_section} in instructions with add_dependencies_to_context=True
+(dependencies/overview).
+# Pseudocode ΓÇö registered on the planner agent and on each section agent fact
+ory
+def load_pedagogy(run_input: RunInput, run_context: RunContext) -> None:
+paper_req: PaperRequest = run_input.input_content
+slice_ = pedagogy_slice_for(
+class_level=paper_req.class_level,
+subject=paper_req.subject,
+chapter_ids=paper_req.chapter_hints or all_chapters_for(...)
+)
+run_context.session_state["ped_yaml"] = slice_ # full slice for pla
+nner
+run_context.session_state["edu_map"] = edu_slice_for(paper_req.class_lev
+el, paper_req.subject)
+For section agents, the same hook narrows the slice further to just scope_subtopic_ids
+from the sectionΓÇÖs plan (passed via dependencies at agent construction time).
+The hook is not marked run_in_background=True. Background hooks cannot modify
+run inputs/context (hooks/overview) and we need the data before LLM execution.
+5.2 The Planner Agent
+A single agent with one tool ΓÇö your PageIndex tool ΓÇö and Gemini 3 Pro as the model.
+Has no Agno knowledge object at all; PageIndex is a plain Python function tool
+(tools/creating-tools/python-functions).
+@tool
+def page_index_search(
+class_level: int,
+subject: str,
+chapter_ids: list[str] | None = None,
+topic_ids: list[str] | None = None,
+subtopic_ids: list[str] | None = None,
+key_concept_ids: list[str] | None = None,
+query: str = "",
+top_k: int = 8,
+run_context: RunContext = None, # auto-injected by Agno
+) -> list[Chunk]:
+"""
+Retrieve chunks from PageIndex. Filters are applied BEFORE retrieval.
+The frontend always supplies (class_level, subject); the agent supplies
+the rest based on its current scope.
+"""
+return page_index_client.search(
+class_level=class_level, subject=subject,
+chapter_ids=chapter_ids, topic_ids=topic_ids,
+subtopic_ids=subtopic_ids, key_concept_ids=key_concept_ids,
+
+--- PAGE 11 ---
+query=query, top_k=top_k,
+)
+The frontend passes class_level and subject in the initial request, and they end up
+baked into the plannerΓÇÖs dependencies so even if the planner hallucinates the tool args,
+the wrapper enforces them. The planner can scope deeper but cannot scope outside.
+5.2.1 Two operating modes
+Mode Trigger Behaviour
+Steered User has supplied per- Planner reads the
+section topic mappings pedagogy YAML for those
+(e.g., ΓÇ£Section A ΓåÆ exact topics, enumerates all
+Mensuration, Section C ΓåÆ key_concept_ids under
+AlgebraΓÇ¥) them, and bin-packs the
+concepts into the user-
+specified sections.
+PageIndex is queried
+granularly per concept to
+confirm enough source
+material exists per partition.
+Autonomous User provided only class, Planner reads the
+subject, sections, marks pedagogy YAML for the
+entire class+subject,
+enumerates eligible
+subtopics weighted by
+(question_type ├ù bloom)
+support coverage, builds a
+balanced partition, and
+assigns to sections to
+satisfy the section spec.
+5.2.2 Planner algorithm
+INPUT: PaperRequest, ped_yaml (slice), edu_map (slice)
+OUTPUT: PaperPlan
+1. Marks math sanity check on PaperRequest.
+For each section, expected_marks = answerable_count ├ù marks_per_question
+├ù parts_per_question.
+Sum must equal total_marks. If not, return PartitionInfeasibleError.
+2. Topic candidate enumeration:
+if user.topic_hints is per-section:
+section.candidate_subtopics = expand_to_leaves(user.topic_hints[secti
+on_id], edu_map)
+elif user.topic_hints is global:
+all_candidate_subtopics = expand_to_leaves(user.topic_hints, edu_map)
+else:
+all_candidate_subtopics = all_leaves(edu_map)
+
+--- PAGE 12 ---
+3. Eligibility filter (from ped_yaml):
+For each candidate subtopic, drop if:
+- section.question_type Γêë subtopic.supported_question_types
+- any required bloom Γêë subtopic.supported_blooms
+- (any (bloom, qtype) Γêê subtopic.forbidden_combos)
+4. Bloom distribution synthesis (only if user did not specify):
+Default mix per question type:
+MCQ ΓåÆ 60% Remember, 30% Understand, 10% Apply
+VSAQ/SAQ ΓåÆ 30% Understand, 50% Apply, 20% Analyse
+LAQ ΓåÆ 20% Apply, 40% Analyse, 30% Evaluate, 10% Create
+CaseBasedΓåÆ 60% Apply/Analyse, 40% Evaluate
+5. Key-concept partitioning (the critical step):
+Pool all key_concept_ids under section-eligible subtopics.
+Filter to only concepts that support the section's bloom distribution.
+Greedy FFD bin-packing:
+bins = sections
+items = key_concepts, weighted by (bloom-support breadth ├ù question-typ
+e fitness)
+constraint: each item assigned to exactly one bin (DISJOINTNESS)
+constraint: respect concept_dependencies (don't put dependent concept i
+n
+bin if its prerequisite is in another bin AND that bin
+isn't earlier in the paper)
+single swap-improvement pass:
+for each pair of items in different bins, swap if it improves
+bloom-distribution feasibility for both target sections.
+6. PageIndex deepening (steered mode only ΓÇö Section 8.1):
+For each section partition, call page_index_search with key_concept_ids
+filter to verify ΓëÑ section.total_questions_to_generate ├ù 1.5 distinct
+chunks exist. If not, request planner LLM to expand subtopic_ids.
+7. Emit PaperPlan with full section_plans[] and partition_rationale.
+5.2.3 Planner step is a custom function (for streaming)
+The planner step is wrapped in a Loop(end_condition=is_valid, max_iterations=3)
+so a malformed plan retries with the validatorΓÇÖs error injected (workflows/workflow-
+patterns/iterative-workflow).
+async def planner_step_fn(step_input: StepInput) -> AsyncIterator[Union[Workf
+lowRunOutputEvent, StepOutput]]:
+"""Streams the planner agent's reasoning to the UI live."""
+response_iter = planner_agent.arun(
+step_input.input,
+
+--- PAGE 13 ---
+stream=True,
+stream_events=True,
+session_id=step_input.session_id,
+)
+async for event in response_iter:
+yield event # forwarded straight to the workflow's event stream
+raw_output = planner_agent.get_last_run_output().content
+plan = parse_yaml_then_pydantic(raw_output) # YAML POC fallback to
+JSON
+yield StepOutput(content=plan.model_dump_json(), metadata={"plan": plan})
+(Pattern lifted directly from AgnoΓÇÖs own example: workflow-with-parallel-and-custom-
+function-step-stream.)
+5.3 Plan Validator Step (pure Python, no LLM)
+A second, pure-Python step verifies the plan before fan-out:
+Check On failure
+Pydantic validates against PaperPlan StepOutput(success=False) with parse
+error ΓåÆ loop retries planner
+sum(answerable_count ├ù Same
+marks_per_question ├ù
+parts_per_question) == total_marks
+Disjointness: every key_concept_id Same
+appears in exactly one sectionΓÇÖs
+key_concept_partition
+Per-section: len(key_concept_partition) Same
+ΓëÑ total_questions_to_generate
+Per-section: every conceptΓÇÖs Same
+forbidden_combos does not block the
+sectionΓÇÖs (bloom ├ù qtype) matrix
+This is a separate step (not a hook) because: - It needs to gate the workflow (return
+stop=True if unrecoverable) (workflows/early-stop). - It must be visible to the user via
+SSE (a ΓÇ£plan rejected, retryingΓÇ¥ event).
+5.4 Dynamic Section-Step Builder (custom function, no LLM)
+This is the dynamic-spawning-from-JSON piece you asked about. After validation, a
+custom-function step reads PaperPlan from step_input.previous_step_content and
+constructs a Parallel(...) block of section steps at runtime.
+def build_parallel_section_block(step_input: StepInput) -> StepOutput:
+plan: PaperPlan = step_input.metadata["plan"]
+section_steps = []
+for sp in plan.section_plans:
+# Each section is itself a Loop(custom_fn, end_condition=full_count)
+section_loop = Loop(
+
+--- PAGE 14 ---
+name=f"section_{sp.section_id}",
+steps=[Step(
+name=f"draft_section_{sp.section_id}",
+executor=make_section_executor(sp), # async generator
+)],
+end_condition=make_completion_check(sp), # see 5.6
+max_iterations=2,
+forward_iteration_output=True, # so retry sees pr
+evious attempt
+)
+section_steps.append(section_loop)
+parallel_block = Parallel(*section_steps, name="generate_all_sections")
+# The trick: we yield the Parallel into the workflow by returning it as t
+he
+# next step. Agno workflow doesn't natively support "step returns a step",
+# so instead we execute the Parallel inline in this same custom function,
+# streaming its events out:
+return parallel_block
+Important nuance. Agno workflow steps donΓÇÖt natively ΓÇ£produce next stepsΓÇ¥ the way a
+Router does. Two practical options (workflows/workflow-patterns/branching-workflow ΓÇö
+Routers can return List[Step]):
+∩é╖ Option A ΓÇö Router that returns the dynamically built Parallel block. A
+Router selector function can return Step | List[Step]. Wrap the Parallel(...)
+in a Steps(...) container and return it from the selector. This is the cleanest fit
+for the dynamic-spawn-from-JSON pattern.
+∩é╖ Option B ΓÇö A custom-function step that internally executes the Parallel
+block by await asyncio.gather(*[step.arun(...) for step in
+section_steps]) and re-yields all events.
+Choose Option A. It keeps the workflow shape declarative and Agno-native.
+def section_block_router(step_input: StepInput, step_choices: list) -> List[S
+tep]:
+plan: PaperPlan = step_input.metadata["plan"]
+section_steps = [build_section_loop(sp) for sp in plan.section_plans]
+return [Parallel(*section_steps, name="generate_all_sections"), stitcher_
+step]
+A Router supports returning List[Step] for chaining (workflows/workflow-
+patterns/branching-workflow). This gives us truly dynamic spawning from the plannerΓÇÖs
+JSON, which was your explicit requirement.
+5.5 Section Subagent Factory
+def make_section_agent(sp: SectionPlan, planner_session_id: str) -> Agent:
+return Agent(
+id=f"section-{sp.section_id}-agent",
+
+--- PAGE 15 ---
+name=f"Section {sp.section_id} Question Writer",
+model=OpenAIResponses(id="gpt-5.2"), # cheaper than planner; sp
+ecialised task
+# Custom PageIndex tool ΓÇö not Agno's knowledge_filters
+tools=[page_index_search],
+# Pedagogy + section plan injected via dependencies, no extra LLM rou
+nd-trip
+dependencies={
+"section_plan": sp.model_dump(),
+"ped_for_section": pedagogy_slice_for(sp.scope_subtopic_ids),
+},
+add_dependencies_to_context=True,
+instructions=SECTION_AGENT_INSTRUCTION_TEMPLATE,
+output_schema=SectionOutput, # see 5.5.1
+# Stable session_id makes regenerate-question possible (see 7.2)
+session_id=f"{planner_session_id}::section_{sp.section_id}",
+db=mongo_db, # for tracing + history
+)
+5.5.1 SectionOutput schema
+class Question(BaseModel):
+question_index: int # 1..N within section
+stem: str
+options: list[str] | None = None # MCQ/AR
+answer_key: str
+marks: int
+parts: list[QuestionPart] = [] # for multi-part questions
+bloom_level: str
+difficulty: Literal["E", "M", "H"]
+# Γåô The id traceability that powers regenerate
+key_concept_id_used: str
+subtopic_id: str
+source_chunk_ids: list[str] # PageIndex chunks the agent grounde
+d in
+class SectionOutput(BaseModel):
+section_id: str
+questions: list[Question]
+Per-agent structured output + streaming is supported ΓÇö the team-streaming example in
+structured-output-streaming shows output_schema set on individual members streaming
+live.
+5.6 Section instruction template
+You are writing Section {section_id} of a class {class_level} {subject} paper.
+YOUR PLAN (authoritative ΓÇö do not deviate):
+{section_plan}
+
+--- PAGE 16 ---
+PEDAGOGICAL DIRECTION (per subtopic, including modulation_recipes):
+{ped_for_section}
+HARD CONSTRAINTS (violations will trigger regeneration):
+1. Generate exactly {total_questions_to_generate} questions of type {question
+_type}.
+2. Marks per question: {marks_per_question}. Parts per question: {parts_per_q
+uestion}.
+3. Bloom distribution must match exactly: {bloom_distribution}.
+4. Each question must reference exactly ONE key_concept_id from your assigned
+partition.
+5. No two questions may share a key_concept_id (uniqueness within section).
+6. Use the modulation_recipe from the pedagogical direction for each (bloom ├ù
+qtype ├ù concept) tuple.
+7. Difficulty must match difficulty_distribution; do not exceed the band decl
+ared
+supportable for that subtopic in the pedagogical analysis.
+8. Use page_index_search(...) with EXACT scope filters (your subtopic_ids and
+key_concept_partition only) to retrieve worked examples and authentic phra
+sing.
+Do NOT invent factual content.
+9. Every emitted question MUST carry key_concept_id_used and source_chunk_ids
+[].
+DO NOT generate the section header, instructions to student, or OR-grouping m
+arkers ΓÇö
+those come from the plan and are added by the stitcher.
+OUTPUT: SectionOutput JSON object.
+5.7 Why we are NOT using post-hooks for validation
+Per the Agno docs: > ΓÇ£In streaming responses, [post-hooks] run after each chunk of the
+response is generated.ΓÇ¥ (hooks/overview)
+This means a post-hook that wants to reject the output cannot reliably do so in a
+streaming scenario ΓÇö chunks have already been sent to the client. Two failure modes:
+∩é╖ The user sees partial content that the post-hook would have rejected.
+∩é╖ A OutputCheckError from the post-hook arrives mid-stream, breaking the SSE
+contract.
+Post-hooks are fine for non-blocking observation (logging to Mongo, sending a
+metric), and even better when marked run_in_background=True (hooks/overview). But
+validation that drives retry must live elsewhere.
+Where validation actually lives in this design: - Loop end_condition wraps each
+section. The end_condition callback receives the iterationΓÇÖs StepOutputs and returns
+True (done) or False (retry) (workflows/workflow-patterns/iterative-workflow). This is the
+
+--- PAGE 17 ---
+right primitive: it runs after the agent has finished, sees the full output, and can dispatch
+a retry that targets only the missing questions.
+def make_completion_check(sp: SectionPlan):
+def check(outputs: list[StepOutput]) -> bool:
+last = outputs[-1].content # SectionOutput JSON
+section: SectionOutput = SectionOutput.model_validate_json(last)
+return (
+len(section.questions) == sp.total_questions_to_generate
+and len({q.key_concept_id_used for q in section.questions}) == le
+n(section.questions)
+and all(q.key_concept_id_used in sp.key_concept_partition for q i
+n section.questions)
+and bloom_distribution_matches(section, sp)
+)
+return check
+Top-up retry, not full re-draft
+When end_condition returns False, the second iterationΓÇÖs prompt is rewritten by the
+section custom-fn to only generate the missing questions, not the whole section.
+Algorithm:
+On retry iteration:
+prev_section = parse(previous iteration output)
+produced_concept_ids = {q.key_concept_id_used for q in prev_section.questio
+ns}
+remaining_partition = sp.key_concept_partition - produced_concept_ids
+remaining_count = sp.total_questions_to_generate - len(prev_section.questio
+ns)
+if remaining_count <= 0 and bloom mismatch only:
+# Replace the worst-bloom-fit question
+retry_prompt = "Replace question N with a question on key_concept_id
+X..."
+else:
+retry_prompt = f"""
+You previously produced {len(prev_section.questions)} of {sp.total_qu
+estions_to_generate}
+questions. Generate ONLY the remaining {remaining_count} questions, e
+ach on one of:
+{remaining_partition}. Maintain {missing_bloom_distribution}.
+"""
+Send to same Agent (same session_id) ΓåÆ answer accumulates in session histor
+y.
+The section is then reassembled by merging the original Question objects with the top-
+up ones. Because forward_iteration_output=True is set on the Loop
+
+--- PAGE 18 ---
+(workflows/workflow-patterns/iterative-workflow), each iteration sees the previous oneΓÇÖs
+output as input.
+Should each section be a sub-Workflow instead of an Agent?
+You asked: ΓÇ£we might need to spawn workflows rather than agents ΓÇö iΓÇÖm not sure, you
+do your researchΓÇ¥. Answer:
+An Agent wrapped in a Loop step is sufficient. A sub-Workflow buys nothing here
+because: - The section task is a single LLM call (or short sequence of calls) per iteration.
+ThereΓÇÖs no internal multi-step orchestration that would require its own workflow shape. -
+Loop already provides the retry / top-up primitive (workflows/workflow-patterns/iterative-
+workflow). - Nested workflows are supported but add complexity
+(examples/workflows/advanced-concepts/nested-workflows/nested-workflow-with-loop).
+Use them only when a section needs more than retry ΓÇö for example, if a sectionΓÇÖs
+question types vary internally and need their own internal pipeline.
+Decision rule: keep it as Agent + Loop for v1. Promote to sub-Workflow only if a
+section type emerges (e.g., CaseBased) that needs internal sub-stages.
+5.8 Stitcher Step
+A pure Python custom function. No LLM. Receives all section SectionOutputs from the
+parallel block, assembles the final paper:
+∩é╖ Section headers and student instructions from section_plan.section_title /
+instructions_to_student.
+∩é╖ OR-group markers (Q3. / OR / Q4.).
+∩é╖ Global numbering.
+∩é╖ Marks-totalling cross-check (assert against total_marks).
+Emits PaperDocument and a terminal WorkflowCompleted event.
+6. Pedagogical Analysis YAML ΓÇö the offline build workflow
+This is the one-time, can-run-for-days workflow you asked for. It is its own AgentOS
+workflow, not part of the per-paper request flow. Output: pedagogical_analysis.yaml.
+6.1 Why a workflow, not an agent
+Per-subtopic analysis requires multiple bounded steps with clear contracts: extract
+content ΓåÆ identify key concepts ΓåÆ analyse Bloom support ΓåÆ derive modulation recipes
+ΓåÆ cross-reference question banks. A workflow with explicit steps gives:
+∩é╖ Resumability (failures donΓÇÖt restart the whole class+subject sweep).
+∩é╖ Per-step tracing (we can audit which subtopic, which step failed).
+∩é╖ Rate-limit-friendly fan-out (a Parallel over subtopics, capped via concurrency).
+
+--- PAGE 19 ---
+6.2 Schema (extended from 4.2)
+The YAML schema is exactly the one in 4.2. The build process populates each field
+from its own data source.
+6.3 Build workflow shape
+Diagram 3
+6.4 Per-subtopic sub-workflow (detail)
+Step Agent / function Tool What it produces
+E1: Extract subtopic Extractor agent page_index_search Raw paragraphs
+prose filtered to
+subtopic_id,
+content_kind=textb
+ook_prose
+E2: Identify key Concept-spotter (none ΓÇö pure LLM) List of {label,
+concepts agent atomic,
+depends_on}
+E3: Per-concept Pedagogy analyst page_index_search supports.bloom,
+Bloom support agent for similar concepts supports.question_
+in adjacent grades types,
+to calibrate forbidden_combos
+E4: Modulation Recipe miner agent page_index_search modulation_recipes
+recipes filtered to [] with
+content_kind=quest example_seeds
+
+--- PAGE 20 ---
+Step Agent / function Tool What it produces
+ion_bank filtered by
+concept text
+similarity
+E5: Validate Validator agent (none) Pass/fail + rationale
+(judge) per (bloom ├ù
+qtype) cell
+E6: Emit Pure Python (none) YAML fragment
+The Parallel(...) block at L2 is bounded by a concurrency semaphore (e.g., 8
+subtopics in flight) so we donΓÇÖt burn provider tokens. The whole sweep across class 6ΓÇô
+12 ├ù all subjects might take 2ΓÇô7 days of wall-clock time depending on rate limits ΓÇö
+thatΓÇÖs fine because this is one-time.
+6.5 Human review gate (E5 ΓåÆ L4)
+After every batch of N subtopics, an HITL gate (workflows/hitl/overview) pauses the
+workflow for a curriculum designer to spot-check the YAML. Workflow runs can pause
+and resume; this is native.
+6.6 Versioning
+Every published pedagogical_analysis.yaml is tagged: pedagogy_v_{date}_{git_sha}.
+The runtime workflow embeds the version into every PaperPlan.partition_rationale
+for trace.
+7. Streaming Contract & Per-Question Regenerate
+7.1 Live streaming flow
+Agno workflows natively emit WorkflowRunOutputEvents when run with stream=True,
+stream_events=True (workflows/running-workflows#streaming-all-events). For the
+parallel block, every event from every section custom-function step is interleaved into
+the workflowΓÇÖs event stream, tagged with the originating stepΓÇÖs name.
+Event Carries Frontend action
+WorkflowStarted workflow_run_id, paper_id Show paper skeleton
+RunContent (planner) reasoning chunks Render plan rationale
+(optional)
+StepCompleted PaperPlan Render section panels with
+(planner_step) titles, marks, instructions
+StepStarted (section_X) section_id Mark panel X as ΓÇ£draftingΓÇ¥
+RunContent (section_X) per-question token chunks Stream into panel XΓÇÖs
+question slots in order
+
+--- PAGE 21 ---
+Event Carries Frontend action
+CustomEvent: full question JSON + Lock question card in UI
+QuestionEmittedEvent key_concept_id_used +
+question_index
+StepCompleted (section_X) full SectionOutput Mark panel X as ΓÇ£completeΓÇ¥
+WorkflowCompleted full PaperDocument + all Reveal save / regenerate-
+session_ids question controls
+QuestionEmittedEvent extends CustomEvent (agents/running-agents#custom-events)
+and is yielded from the section custom-function step after each question is parsed out of
+the streaming model output. This gives the UI question-level granularity instead of
+section-level.
+Diagram 4
+7.2 Per-question regenerate (the session_id flow)
+You asked: ΓÇ£the user will be able to see [duplicate concept] in frontend and re-request
+for any particular question in a section to be re-generated, for which we will use the
+same session id of the sub agent.ΓÇ¥
+Implementation:
+1. Every section agent is constructed with a deterministic session_id:
+{paper_run_id}::section_{section_id} (5.5).
+
+--- PAGE 22 ---
+2. The session_ids are returned to the frontend in WorkflowCompleted.metadata.
+3. Frontend calls a separate endpoint: POST /v1/papers/{paper_id}/regenerate-
+question with {section_id, question_index, reason}.
+4. The endpoint instantiates the section agent with the same session_id and
+db=mongo_db. The agentΓÇÖs session history is loaded automatically
+(sessions/persisting-sessions/overview) ΓÇö it remembers what it generated
+before.
+5. The endpoint sends a delta-prompt:
+Regenerate question {question_index} only. The previous version used
+key_concept_id={X}. Use a DIFFERENT key_concept_id from the unused
+subset of your section's partition: {available_kcs}. Do not change othe
+r
+questions. Maintain bloom={B}, difficulty={D}, marks={M}.
+6. Stream the agentΓÇÖs arun(...) directly ΓÇö single agent run, no workflow needed.
+This mechanism uses AgnoΓÇÖs native session continuation via session_id reuse
+(sessions/session-management ΓÇö ΓÇ£Use your own session IDΓÇ¥ + cache_session for
+performance). No custom history layer required.
+7.3 Tracing & DB
+Use AgnoΓÇÖs native OpenTelemetry tracing with MongoDB as the dedicated tracing db
+(agent-os/tracing/overview, database/providers/mongo). This gives:
+∩é╖ One trace_id per paper, with span tree covering: pre-hook, planner agent,
+validator, every section iteration of every sectionΓÇÖs loop, stitcher.
+∩é╖ Free correlation across paper_id ΓåÆ section_id ΓåÆ question_index ΓåÆ
+key_concept_id ΓåÆ source_chunk_ids.
+∩é╖ Tracing data stored in your db, not third party (tracing/overview).
+agent_os = AgentOS(
+workflows=[paper_generation_workflow],
+db=mongo_db, # session storage + history
+tracing=True, # OTel traces stored in mongo_db
+)
+Setup adds from agno.tracing import setup_tracing; setup_tracing(db=mongo_db)
+at boot (tracing/overview#quick-start).
+We do not layer our own MongoDB persistence on top; AgnoΓÇÖs built-in db integration
+writes session messages, run outputs, and traces to mongo automatically. Our
+application code reads directly from mongo by paper_id (mapped from the workflow
+run_id) when serving the regenerate endpoint.
+
+--- PAGE 23 ---
+8. The disjointness guarantee ΓÇö three layers
+The userΓÇÖs hardest property: ΓÇ£none of them while running parallelly on same topic even
+will create a question on same concept.ΓÇ¥
+Diagram 5
+
+--- PAGE 24 ---
+8.1 Steered vs Autonomous detail (your specific request)
+
+--- PAGE 25 ---
+(no text extracted)
+
+--- PAGE 26 ---
+Diagram 6
+In steered mode the planner does deeper, granular PageIndex sweeps (per-concept)
+because the partition shape is constrained by the userΓÇÖs mapping. In autonomous
+mode it does broader sweeps because it has freedom to reshape the partition.
+In both cases, every emitted question carries key_concept_id_used and the frontend
+can spot a collision instantly ΓÇö even if our planner partitioning failed (it shouldnΓÇÖt), Layer
+3 (Loop end_condition) would reject the section and retry with the corrected concept.
+9. Failure Modes & Recovery
+Failure Where caught Recovery
+Planner produces invalid Validator step (5.3) Loop(planner,
+PaperPlan (math, schema, end_condition=is_valid,
+partition) max_iterations=3) re-runs
+the planner with the
+validatorΓÇÖs error appended
+to its instructions
+Section produces 3 of 5 Loop end_condition for that Top-up retry: same agent,
+questions section same session_id, prompt
+asks only for the missing 2
+(5.7)
+Section produces 5 Same Retry replaces the duplicate
+questions but two share with a question on a
+key_concept_id different concept from the
+partition
+YAML output from planner YAML POC parser Fallback to
+fails to parse output_schema=PaperPlan
++ use_json_mode=True re-
+run
+page_index_search returns Section agentΓÇÖs tool Agent surfaces a
+nothing under filters SectionGenerationError
+event; section is flagged for
+HITL review and the rest of
+the paper continues
+Provider rate limit during The Parallel(...) itself A semaphore inside
+parallel fan-out make_section_executor
+caps in-flight model calls;
+queued ones wait
+User cancels mid-stream Frontend disconnects SSE Workflow.cancel_run()
+(run-cancellation/workflow-
+cancel-run). Already-
+emitted sections persist in
+
+--- PAGE 27 ---
+Failure Where caught Recovery
+mongo via session storage
+Plan is fundamentally Validator step Returns
+infeasible (not enough StepOutput(stop=True,
+concepts in pool to satisfy content=PartitionInfeasi
+section spec) bleError(...))
+(workflows/early-stop). API
+returns 422 with
+explanation
+10. Assembly View
+Diagram 7
+11. Module Build Order
+# Module Why first Depends on
+1 education_data.yam Every other module ΓÇö
+l schema validator references it
++ loader
+
+--- PAGE 28 ---
+# Module Why first Depends on
+2 PageIndex tool All agents depend (1)
+wrapper on it
+(page_index_search
+@tool)
+3 pedagogical_analys Pre-hook + planner (1)
+is.yaml schema + section agents
+definition need it
+4 Pedagogy build Without pedagogy (1)(2)(3)
+workflow (Section YAML the paper-
+6) ΓÇö start running gen system is non-
+this in parallel with functional
+everything else; it
+takes days
+5 PaperPlan Pydantic Planner contract (1)(3)
+models + plan
+validator
+6 Planner agent Brain of the system; (2)(3)(5)
+(Gemini 3 Pro) + testable in isolation
+custom-fn step + with synthetic
+YAML POC parser PaperRequests
+7 Section agent Reusable across (2)(3)(5)
+factory + Loop sections
+end_condition +
+top-up retry
+8 Section block router Glue (6)(7)
+(dynamic spawn
+from JSON)
+9 Stitcher Last-mile, no LLM, (5)
+easy
+10 AgentOS endpoint + Surface (8)
+SSE serialiser +
+regenerate-question
+endpoint
+11 UI integration ΓÇö (10)
+Critical scheduling note: start (4) on day 1. The pedagogy build is a multi-day offline
+run, and every downstream module is blocked behind a usable v0 of the YAML for at
+least one (class, subject) pair. Build the pedagogy workflow first against a single chapter
+to validate shape, then start the long sweep while the runtime system is being built.
+
+--- PAGE 29 ---
+12. Open Design Questions
+1. Difficulty calibration feedback loop. Pedagogy YAML is currently static.
+Should student-outcome data update difficulty_calibration on
+modulation_recipes? If yes, thatΓÇÖs a separate offline workflow that updates the
+YAML on a schedule.
+2. Cross-section thematic coherence vs strict disjointness. Strict
+key_concept_id disjointness can produce papers that feel ΓÇ£scatteredΓÇ¥. Should we
+permit thematic chaining (MCQ on definition of concept X in Section A, LAQ on
+application of X in Section C)? If yes, the planner needs an explicit ΓÇ£thematic
+chainΓÇ¥ primitive in PaperPlan.
+3. Plan caching. A (class, subject, marks, section_spec) tuple may repeat
+across teachers. Caching the plan (not the questions) gives consistent structure
+but fresh content. v2 candidate.
+4. Multi-language papers. Bilingual (English + regional language). Section agent
+emits both, or post-step translation? Affects token budgets significantly.
+5. Where does ΓÇ£ORΓÇ¥ inside a single question (e.g., 4a OR 4b at the part level)
+live in SectionPlan? Currently or_groups is at the question level only. May need
+a parts_or_groups extension.
+These do not block v1 but should be settled before v2.
+13. Hard Constraints ΓÇö quick reference
+These are the non-negotiables. Any change to them requires a new design review.
+1. No team-leader synthesis pass over question text. Sections stream their own
+output; no agent rewrites another agentΓÇÖs questions.
+2. No Agno knowledge_filters. PageIndex is your own indexer; access it through
+one custom @tool function. Pre-filter args come from the planner / agent scope.
+3. No post-hooks for validation that gates the stream. Validation lives in Loop
+end_condition callbacks (after generation completes) or in dedicated workflow
+steps.
+4. Every question carries key_concept_id_used and source_chunk_ids[]. Not
+optional.
+5. Disjoint key_concept_id partitions across sections. Enforced at three layers
+(planner, tool filter, end_condition).
+6. Stable session_id per section agent. Format:
+{paper_run_id}::section_{section_id}. Used by the regenerate-question flow.
+7. MongoDB is the single persistence + tracing target. No layered custom DB
+on top; we read AgnoΓÇÖs tables directly.
+8. Pedagogy YAML is the only source of pedagogical truth. Section agents do
+not infer pedagogy; they execute against it.
+
+--- PAGE 30 ---
+9. Per-section streaming is mandatory. If AgnoΓÇÖs Parallel ever loses per-branch
+interleaving, fall back to the WebSocket+Redis path (Section 2.3) ΓÇö but build the
+native path first.
+10. Loop over each section, not over the whole paper. Top-up retry is per-section
+so other sections arenΓÇÖt re-run.
+End of document.

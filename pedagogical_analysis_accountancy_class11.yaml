@@ -1,0 +1,6139 @@
+metadata:
+  class_level: 11
+  subject: Accountancy
+  total_subtopics: 47
+  processed: 47
+  failed: 0
+subtopics:
+- subtopic_id: st_11_accountancy_001_001
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.1 Meaning of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_identifying_transactions
+    label: identifying financial transactions
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_process
+    - identification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+      - - Long Answer
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:TransactionID][Attr:Internal vs External][Trk:CashExchangedBias]'
+      parts: 1
+      example_seed: 'Which of the following is considered an accounting transaction:
+        (a) Appointing a new manager (b) Charging depreciation on machinery (c) Planning
+        a future sales strategy?'
+  - id: kc_measuring_transactions
+    label: measuring in monetary units
+    atomic: true
+    depends_on:
+    - kc_identifying_transactions
+    tags:
+    - measurement
+    - monetary_unit
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:MoneyMeasurement][Attr:Qualitative Factors][Trk:IgnoreManagerSkill]'
+      parts: 1
+      example_seed: Why is the high skill level of the workforce not recorded in the
+        books of accounts? Explain in context of the money measurement principle.
+  - id: kc_recording_data
+    label: recording financial data
+    atomic: true
+    depends_on:
+    - kc_measuring_transactions
+    tags:
+    - journaling
+    - bookkeeping
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:Bookkeeping vs Accounting][Attr:Chronological Entry][Trk:JournalProcessConfusion]'
+      parts: 1
+      example_seed: Differentiate between the process of recording in the Journal
+        and the overall scope of accounting.
+  - id: kc_classifying_data
+    label: classifying financial data
+    atomic: true
+    depends_on:
+    - kc_recording_data
+    tags:
+    - ledger
+    - classification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:AccountingCycle][Attr:Classification vs Summarization][Trk:LedgerSummaryOverlap]'
+      parts: 2
+      example_seed: Compare the function of classification in the Ledger with the
+        process of summarization. Why are these distinct steps in the accounting process?
+  - id: kc_communicating_results
+    label: communicating results to users
+    atomic: true
+    depends_on:
+    - kc_classifying_data
+    tags:
+    - accounting_function
+    - users
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Assess][Ctx:StakeholderNeeds][Attr:Internal vs External][Trk:OneWayCommunicationBias]'
+      parts: 2
+      example_seed: Evaluate how the information needs of an internal investor differ
+        from those of an external government regulator when communicating accounting
+        results.
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: (Identifying/Measuring),
+    (Recording/Classifying), and (Communicating). Ensure the flow follows the accounting
+    cycle chronological order: Identification -> Measurement -> Recording -> Classification
+    -> Communication.'
+- subtopic_id: st_11_accountancy_001_002
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.2 Accounting as a Source of Information
+  source_pages: []
+  key_concepts:
+  - id: kc_internal_users
+    label: Internal users of accounting information
+    atomic: true
+    depends_on: []
+    tags:
+    - users
+    - accounting_information
+    - internal_stakeholders
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:ManagementControl][Attr:InternalUsers][Trk:EmploymentVsAccessTrap]'
+      parts: 1
+      example_seed: 'Which of the following is considered an internal user of accounting
+        information: Employees, Government, or Potential Investors?'
+  - id: kc_external_users
+    label: External users of accounting information
+    atomic: true
+    depends_on: []
+    tags:
+    - users
+    - accounting_information
+    - external_stakeholders
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:RegulatoryBodies][Attr:ExternalUsers][Trk:AuthorityNotInternal]'
+      parts: 2
+      example_seed: Why are tax authorities classified as external users despite their
+        power to audit company accounts?
+  - id: kc_information_needs
+    label: Accounting information needs of stakeholders
+    atomic: true
+    depends_on:
+    - kc_internal_users
+    - kc_external_users
+    tags:
+    - decision_making
+    - financial_analysis
+    - utility
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Compare][Ctx:StakeholderNeeds][Attr:SolvencyVsGrowth][Trk:ConfuseSolvencyProfitability]'
+      parts: 2
+      example_seed: Compare the information needs of a trade creditor interested in
+        solvency vs. a potential shareholder interested in long-term growth.
+  - id: kc_accounting_reports
+    label: Accounting reports as communication tools
+    atomic: true
+    depends_on:
+    - kc_information_needs
+    tags:
+    - financial_statements
+    - communication
+    - reporting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - Long Answer
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:AccountingReporting][Attr:DecisionSupport][Trk:ReportUtilityComplianceTrap]'
+      parts: 3
+      example_seed: Justify that accounting reports serve as decision-making tools
+        rather than merely satisfying tax compliance mandates.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_internal_users,
+    kc_external_users, kc_information_needs, kc_accounting_reports. Concepts should
+    be introduced sequentially based on dependency order: internal/external users
+    -> information needs -> reporting functions.'
+- subtopic_id: st_11_accountancy_001_003
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.3 Objectives of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_record_transactions
+    label: systematic recording of financial transactions
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_process
+    - bookkeeping
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - VSA
+        - H
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AccountingCycle][Attr:BookkeepingVsAccounting][Trk:RecordingIsFoundation]'
+      parts: 1
+      example_seed: Explain why systematic recording of transactions is considered
+        the foundation of the accounting cycle rather than the final objective.
+  - id: kc_calculate_profit_loss
+    label: determination of profit or loss
+    atomic: true
+    depends_on:
+    - kc_record_transactions
+    tags:
+    - financial_performance
+    - accounting_objective
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:IncomeStatement][Attr:OperatingVsNonOperating][Trk:PeriodPerformanceMetrics]'
+      parts: 2
+      example_seed: How does the distinction between operating and non-operating income
+        affect the objective of determining profit? Explain with reference to a business
+        period.
+  - id: kc_financial_position
+    label: ascertaining financial position status
+    atomic: true
+    depends_on:
+    - kc_record_transactions
+    tags:
+    - balance_sheet
+    - financial_health
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Compare][Ctx:FinancialStatements][Attr:PLvsBalanceSheet][Trk:PositionVsFlow]'
+      parts: 1
+      example_seed: Differentiate between the objective of measuring profitability
+        and the objective of ascertaining the financial position of a business.
+  - id: kc_communicate_info
+    label: communicating information to users
+    atomic: true
+    depends_on:
+    - kc_calculate_profit_loss
+    - kc_financial_position
+    tags:
+    - stakeholders
+    - reporting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Assess][Ctx:StakeholderGroups][Attr:ConflictingInformationNeeds][Trk:RelevanceAndReliability]'
+      parts: 3
+      example_seed: Accounting provides information to diverse stakeholders. Assess
+        how the conflicting interests of creditors and investors impact the requirement
+        for reliable accounting data.
+  - id: kc_protect_assets
+    label: safeguarding business assets
+    atomic: true
+    depends_on: []
+    tags:
+    - assets
+    - stewardship
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:InternalControl][Attr:LedgerVerification][Trk:AccountControlMechanism]'
+      parts: 1
+      example_seed: 'Which of the following describes the objective of ''safeguarding
+        assets'' in accounting terms: (a) Physical security of premises, (b) Regular
+        reconciliation of ledgers, (c) Hiring security guards, (d) Installing CCTV
+        cameras?'
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: systematic
+    recording of financial transactions, determination of profit or loss, ascertaining
+    financial position status, communicating information to users, and safeguarding
+    business assets. Suggested progression follows the logical flow from transactional
+    recording to performance calculation, position status, asset control, and finally
+    the overarching stakeholder communication objective.'
+- subtopic_id: st_11_accountancy_001_004
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.4 Role of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_record_maintenance
+    label: systematic record maintenance
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_process
+    - record_keeping
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - SAQ
+        - H
+      - - LAQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AccountingProcess][Attr:BookkeepingVsAccounting][Trk:InputVsDiagnosticRole]'
+      parts: 1
+      example_seed: Distinguish between the act of recording transactions and the
+        broader role of accounting in management.
+  - id: kc_performance_evaluation
+    label: financial performance evaluation
+    atomic: true
+    depends_on:
+    - kc_record_maintenance
+    tags:
+    - financial_analysis
+    - profitability
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:ProfitLoss][Attr:PerformanceBenchmarks][Trk:ProfitVsGoalAchievement]'
+      parts: 2
+      example_seed: Why is simple profit calculation insufficient for performance
+        evaluation? Explain the role of benchmarks.
+  - id: kc_financial_position
+    label: assessing financial position
+    atomic: true
+    depends_on:
+    - kc_record_maintenance
+    tags:
+    - balance_sheet
+    - financial_health
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:FinancialStatements][Attr:PLvsBalanceSheet][Trk:PositionVsPerformanceConfusion]'
+      parts: 3
+      example_seed: Compare the function of P&L accounts and Balance Sheets in representing
+        the health of a business.
+  - id: kc_stakeholder_information
+    label: providing information to users
+    atomic: true
+    depends_on:
+    - kc_performance_evaluation
+    - kc_financial_position
+    tags:
+    - communication
+    - stakeholders
+    - decision_making
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:StakeholderNeeds][Attr:ManagementVsExternalUsers][Trk:NeglectInternalUsers]'
+      parts: 1
+      example_seed: How does the accounting information required by the management
+        differ from the information provided to external creditors?
+  - id: kc_legal_compliance
+    label: legal evidence and compliance
+    atomic: true
+    depends_on:
+    - kc_record_maintenance
+    tags:
+    - legal
+    - audit
+    - compliance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LAQ
+        - H
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Justify][Ctx:CourtLitigation][Attr:AccountingEvidence][Trk:LegalDocumentaryValue]'
+      parts: 2
+      example_seed: Justify the statement that 'systematic accounting records serve
+        as valid legal evidence' in the event of a business dispute.
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: systematic
+    record maintenance, operational analysis (performance/position), and compliance/stakeholder
+    communication. Adhere to the dependency order: establish records first, then branch
+    into performance/position analysis, and finally synthesis via stakeholder needs
+    or legal compliance.'
+- subtopic_id: st_11_accountancy_001_005
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.5 Basic Terms in Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_entity
+    label: Business Entity Definition
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_basics
+    - entities
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - H
+        - Long Answer
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:BusinessEntity][Attr:ProprietorPersonalAsset][Trk:LegalVsAccountingSeparation]'
+      parts: 1
+      example_seed: Which of the following is excluded from a business entity's books
+        despite being owned by the proprietor?
+  - id: kc_assets
+    label: Classification of Business Assets
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_basics
+    - assets
+    - classification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:AssetClassification][Attr:FictitiousAssets][Trk:DeferredExpenditureConfusion]'
+      parts: 2
+      example_seed: Why is 'Debit balance in Profit & Loss A/c' classified as a fictitious
+        asset rather than an intangible asset?
+  - id: kc_liabilities
+    label: Nature of Business Liabilities
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_basics
+    - liabilities
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - H
+        - MCQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:Liabilities][Attr:InternalVsExternal][Trk:OwnerEquityVsLiability]'
+      parts: 2
+      example_seed: Explain why Capital is considered a liability of the business
+        entity despite being provided by the owner.
+  - id: kc_expenditure
+    label: Capital vs Revenue Expenditure
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_basics
+    - expenditure
+    - classification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:ExpenditureAccounting][Attr:MaintenanceCosts][Trk:ReadyForUseThreshold]'
+      parts: 3
+      example_seed: Differentiate between Capital and Revenue expenditure with specific
+        reference to costs incurred during and after the acquisition of a machine.
+  - id: kc_revenue
+    label: Revenue and Income Recognition
+    atomic: true
+    depends_on:
+    - kc_expenditure
+    tags:
+    - accounting_basics
+    - revenue
+    - income
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - E
+        - Long Answer
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:ReceiptsRecognition][Attr:CashInflowClassification][Trk:ReceiptsVsRevenue]'
+      parts: 1
+      example_seed: Which of the following is a 'Receipt' but not 'Revenue' for a
+        business?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: Business
+    Entity Definition, Classification of Business Assets, Nature of Business Liabilities,
+    Capital vs Revenue Expenditure, Revenue and Income Recognition. Follow the dependency
+    chain: Capital vs Revenue Expenditure must precede Revenue and Income Recognition.'
+- subtopic_id: st_11_accountancy_002_001
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.1 Generally Accepted Accounting Principles
+  source_pages: []
+  key_concepts:
+  - id: kc_gaap_definition
+    label: Definition of Accounting Principles
+    atomic: true
+    depends_on: []
+    tags:
+    - theory
+    - gaap
+    - principles
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - SA
+        - H
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:GAAP][Attr:Flexibility vs Statutes][Trk:NotRigidLaw]'
+      parts: 1
+      example_seed: Why are accounting principles referred to as guidelines rather
+        than absolute legal statutes?
+  - id: kc_accounting_assumptions
+    label: Fundamental Accounting Assumptions
+    atomic: true
+    depends_on:
+    - kc_gaap_definition
+    tags:
+    - gaap
+    - assumptions
+    - going_concern
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:Liquidation][Attr:GoingConcern vs Accrual][Trk:CessationConflict]'
+      parts: 2
+      example_seed: A company decides to cease operations permanently. How does this
+        impact the applicability of the Going Concern and Accrual assumptions?
+  - id: kc_accounting_concepts
+    label: Core Accounting Concepts
+    atomic: true
+    depends_on:
+    - kc_gaap_definition
+    tags:
+    - gaap
+    - concepts
+    - accounting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:BalanceSheet][Attr:Cost Concept vs Realization][Trk:HistoricalValuationBias]'
+      parts: 3
+      example_seed: Discuss why assets are recorded at historical cost despite fluctuations
+        in current market value, citing the relevant accounting concept.
+  - id: kc_accounting_conventions
+    label: Accounting Conventions
+    atomic: true
+    depends_on:
+    - kc_gaap_definition
+    tags:
+    - gaap
+    - conventions
+    - consistency
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:Reporting][Attr:Conservatism vs Disclosure][Trk:ContingentLiabilityPriority]'
+      parts: 2
+      example_seed: When reporting a highly probable contingent liability, how does
+        the Convention of Conservatism interact with the Principle of Full Disclosure?
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_gaap_definition,
+    kc_accounting_assumptions, kc_accounting_concepts, kc_accounting_conventions.
+    Order concepts from definition to specific assumptions, concepts, and finally
+    conventions to ensure foundational understanding before complex trade-offs.'
+- subtopic_id: st_11_accountancy_002_002
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.2 Basic Accounting Concepts
+  source_pages: []
+  key_concepts:
+  - id: kc_going_concern
+    label: Going concern assumption
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_principles
+    - assumptions
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+      - - Numerical
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:GoingConcern][Attr:CapitalVsRevenue][Trk:NotEternalLife]'
+      parts: 2
+      example_seed: How does the Going Concern concept influence the classification
+        of expenditures as Capital or Revenue? Does it assume the business will last
+        forever?
+  - id: kc_consistency_concept
+    label: Consistency accounting principle
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_principles
+    - financial_statements
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Justify][Ctx:AccountingMethods][Attr:ChangeInLaw][Trk:RigidityTrap]'
+      parts: 2
+      example_seed: Is the consistency principle an absolute rule against changing
+        accounting methods? Justify why a change might be permitted under law.
+  - id: kc_accrual_basis
+    label: Accrual basis of accounting
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_basis
+    - revenue_recognition
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Calculate][Ctx:AccrualBasis][Attr:PrepaidExpense][Trk:CashVsAccrualMismatch]'
+      parts: 2
+      example_seed: A firm paid rent of Rs 12,000 for 15 months. Calculate the expense
+        for the current year. Explain why cash-basis logic fails here.
+  - id: kc_business_entity
+    label: Business entity concept
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_principles
+    - reporting_entity
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Identify][Ctx:EntityConcept][Attr:PersonalVsBusiness][Trk:OwnerAsCreditor]'
+      parts: 1
+      example_seed: 'Which transaction reflects the Business Entity concept: Owner
+        pays personal medical bills from business cash?'
+  - id: kc_accounting_period
+    label: Accounting period concept
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_principles
+    - time_period
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Compare][Ctx:ReportingPeriods][Attr:AccrualsRequirement][Trk:LifetimeVsPeriodic]'
+      parts: 2
+      example_seed: Why does the Accounting Period concept make Accruals necessary?
+        Distinguish between total business life and interim reporting periods.
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: kc_going_concern,
+    kc_consistency_concept, kc_accrual_basis, kc_business_entity, kc_accounting_period.
+    No strict adjacency required, though Accrual basis and Accounting period concepts
+    should ideally be placed sequentially due to their logical overlap in adjustments.'
+- subtopic_id: st_11_accountancy_002_003
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.3 Systems of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_single_entry_system
+    label: Single entry system characteristics
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_systems
+    - single_entry
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:SingleEntry][Attr:MathematicalAccuracy][Trk:UndetectedErrorNature]'
+      parts: 2
+      example_seed: Why does the single entry system fail to provide a trial balance?
+        Explain the nature of errors that remain undetected under this system.
+  - id: kc_double_entry_system
+    label: Double entry system principles
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_systems
+    - double_entry
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: H
+      aaak: '[Act:Apply][Ctx:DoubleEntryPrinciple][Attr:DualAspect][Trk:AccountEquivalenceTrap]'
+      parts: 1
+      example_seed: Which statement correctly describes the double entry system? A)
+        Recording two transactions for the same amount, B) Debiting and crediting
+        specific accounts to maintain accounting equation balance, C) Simple cash
+        tracking, D) Elimination of manual errors.
+  - id: kc_comparative_advantage
+    label: System comparative advantages
+    atomic: true
+    depends_on:
+    - kc_single_entry_system
+    - kc_double_entry_system
+    tags:
+    - accounting_systems
+    - comparison
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - SAQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Compare][Ctx:AccountingSystems][Attr:CostBenefitTradeoff][Trk:ConstraintRelevance]'
+      parts: 3
+      example_seed: Compare the advantages of double entry versus single entry. Evaluate
+        why a small shop owner might prefer single entry despite the lack of systematic
+        internal checks.
+  - id: kc_incompleteness_implication
+    label: Implications of incomplete records
+    atomic: true
+    depends_on:
+    - kc_single_entry_system
+    tags:
+    - single_entry
+    - analysis
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Evaluate][Ctx:IncompleteRecords][Attr:EstimationMethodology][Trk:NonLedgerProfitCalc]'
+      parts: 2
+      example_seed: Can business profit be reliably determined from incomplete records?
+        Justify your answer by discussing how estimation methods are used when ledger
+        accounts are missing.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: Single
+    Entry characteristics, Double Entry principles, Comparative advantages, and Implications
+    of incompleteness. Follow the dependency chain: Single/Double entry foundations
+    should precede comparative analysis, and incomplete records analysis should follow
+    Single Entry concepts.'
+- subtopic_id: st_11_accountancy_002_004
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.4 Basis of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_cash_basis_accounting
+    label: cash basis of accounting
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_basis
+    - cash_receipts
+    - cash_payments
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:CashBasis][Attr:DepreciationHandling][Trk:NonCashExclusionMistake]'
+      parts: 2
+      example_seed: Why is depreciation generally not considered an expense in the
+        cash basis of accounting? Does it affect the tax liability calculation for
+        such entities?
+  - id: kc_accrual_basis_accounting
+    label: accrual basis of accounting
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_basis
+    - revenue_recognition
+    - matching_principle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Distinguish][Ctx:AccrualBasis][Attr:AccruedVsDue][Trk:PaymentTimeConfusion]'
+      parts: 2
+      example_seed: Differentiate between an 'accrued expense' and a 'due expense'
+        under the accrual basis of accounting. How does the matching principle dictate
+        their treatment?
+  - id: kc_comparison_accounting_bases
+    label: comparison of accounting bases
+    atomic: true
+    depends_on:
+    - kc_cash_basis_accounting
+    - kc_accrual_basis_accounting
+    tags:
+    - accounting_basis
+    - financial_reporting
+    - analysis
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:AccountingBases][Attr:TrueAndFairView][Trk:CashMovementBias]'
+      parts: 3
+      example_seed: Evaluate why the Companies Act mandates the accrual basis of accounting.
+        Justify its superiority in presenting a true and fair view compared to the
+        cash basis.
+  - id: kc_hybrid_basis_accounting
+    label: hybrid basis of accounting
+    atomic: true
+    depends_on:
+    - kc_cash_basis_accounting
+    - kc_accrual_basis_accounting
+    tags:
+    - accounting_basis
+    - mixed_approach
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - HOTS
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Apply][Ctx:HybridBasis][Attr:IncomeExpenseRules][Trk:ChaosAssumptionTrap]'
+      parts: 1
+      example_seed: Under the hybrid basis of accounting, how are incomes and expenses
+        recognized? (a) Both on accrual (b) Both on cash (c) Income on cash, expenses
+        on accrual (d) Arbitrary selection
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_cash_basis_accounting,
+    kc_accrual_basis_accounting, kc_comparison_accounting_bases, kc_hybrid_basis_accounting.
+    Adjacency: Start with cash and accrual bases, then compare them, and conclude
+    with the hybrid approach.'
+- subtopic_id: st_11_accountancy_002_005
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.5 Accounting Standards
+  source_pages: []
+  key_concepts:
+  - id: kc_meaning_of_accounting_standards
+    label: Meaning of Accounting Standards
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_theory
+    - standards
+    - foundations
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - H
+        - Long Answer
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AccountingStandards][Attr:WrittenPolicyDocument][Trk:ConfuseWithPrinciples]'
+      parts: 1
+      example_seed: Which of the following best describes Accounting Standards? A)
+        Fixed accounting principles, B) Written policy documents, C) Mandatory internal
+        laws, D) Manual of accounting cycles.
+  - id: kc_need_for_accounting_standards
+    label: Need for Accounting Standards
+    atomic: true
+    depends_on:
+    - kc_meaning_of_accounting_standards
+    tags:
+    - importance
+    - accounting_theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:NeedForAS][Attr:ComparabilityConsistency][Trk:GenericBenefitTrap]'
+      parts: 1
+      example_seed: Explain how Accounting Standards enhance the comparability and
+        consistency of financial statements.
+  - id: kc_role_of_ifrs
+    label: Role of IFRS
+    atomic: true
+    depends_on:
+    - kc_meaning_of_accounting_standards
+    tags:
+    - ifrs
+    - global_accounting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:IFRS][Attr:GlobalConsistency][Trk:IFRSNotLocalLawSubstitute]'
+      parts: 2
+      example_seed: Critically analyze the role of IFRS in global financial reporting.
+        Does IFRS replace domestic accounting laws? Discuss.
+  - id: kc_objectives_of_accounting_standards
+    label: Objectives of Accounting Standards
+    atomic: true
+    depends_on:
+    - kc_meaning_of_accounting_standards
+    tags:
+    - objectives
+    - accounting_theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:AccountingStandards][Attr:EliminateAmbiguity][Trk:ProcessVsObjective]'
+      parts: 1
+      example_seed: How do accounting standards help in eliminating ambiguity in financial
+        reporting?
+  - id: kc_significance_of_as
+    label: Significance of Accounting Standards
+    atomic: true
+    depends_on:
+    - kc_objectives_of_accounting_standards
+    tags:
+    - significance
+    - accounting_theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:StakeholderReliability][Attr:ExternalReporting][Trk:InternalVsExternalFocus]'
+      parts: 3
+      example_seed: Why are accounting standards significant for external stakeholders?
+        Distinguish this from internal managerial efficiency.
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: (1)
+    Conceptual Foundations (Meaning, Need, Objectives, Significance), (2) Global Accounting
+    Standards (IFRS), and (3) Comparative analysis of Stakeholder perspectives. The
+    flow should progress from meaning to objectives, then to significance, with IFRS
+    as an independent advanced module.'
+- subtopic_id: st_11_accountancy_002_006
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: Goods and Services Tax
+  source_pages: []
+  key_concepts:
+  - id: kc_gst_definition
+    label: Meaning of Goods and Services Tax
+    atomic: true
+    depends_on: []
+    tags:
+    - gst
+    - indirect_tax
+    - theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - MCQ
+        - H
+      - - Case-Study
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:TaxTheory][Attr:GSTvsIncomeTax][Trk:DirectvsIndirect]'
+      parts: 1
+      example_seed: Explain why GST is classified as an indirect tax and not a direct
+        tax on income.
+  - id: kc_gst_nature
+    label: Nature of GST as Indirect Tax
+    atomic: true
+    depends_on:
+    - kc_gst_definition
+    tags:
+    - taxation
+    - indirect_tax
+    - accounting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - M
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Identify][Ctx:TaxCollection][Attr:UltimateBurden][Trk:CollectorvsBearer]'
+      parts: 1
+      example_seed: Who bears the ultimate economic burden of GST in a transaction?
+  - id: kc_gst_destination_based
+    label: Destination Based Tax Principle
+    atomic: true
+    depends_on:
+    - kc_gst_definition
+    tags:
+    - gst
+    - consumption_tax
+    - principle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:SupplyChain][Attr:OriginvsDestination][Trk:InterstateRevenueFlow]'
+      parts: 3
+      example_seed: Analyse the impact of moving from an origin-based tax to a destination-based
+        tax system in the context of interstate trade.
+  - id: kc_gst_input_tax_credit
+    label: Concept of Input Tax Credit
+    atomic: true
+    depends_on:
+    - kc_gst_definition
+    tags:
+    - itc
+    - gst
+    - accounting_treatment
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:TaxChain][Attr:ValueAddedPortion][Trk:IgnoringCreditChain]'
+      parts: 2
+      example_seed: Calculate the tax liability of a manufacturer who buys raw materials
+        for 1000 and sells finished goods for 1500, assuming a 10% GST rate.
+  - id: kc_gst_tax_slabs
+    label: GST Tax Structure and Slabs
+    atomic: true
+    depends_on:
+    - kc_gst_definition
+    tags:
+    - tax_slabs
+    - gst_rates
+    - compliance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - Case-Study
+        - H
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:List][Ctx:GSTStructure][Attr:SlabCategories][Trk:ExemptedGoodsAssumption]'
+      parts: 1
+      example_seed: Which of the following is true regarding the GST tax structure
+        in India?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: Meaning
+    of Goods and Services Tax, Nature of GST as Indirect Tax, Destination Based Tax
+    Principle, Concept of Input Tax Credit, GST Tax Structure and Slabs. Flow should
+    follow the logical progression from Definition -> Nature/Principle -> Mechanism
+    (ITC) -> Structure.'
+- subtopic_id: st_11_accountancy_003_001
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.1 Business Transactions and Source Document
+  source_pages: []
+  key_concepts:
+  - id: kc_business_transaction_definition
+    label: Definition of business transactions
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting
+    - basics
+    - transaction
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:BusinessEvent][Attr:InternalVsExternal][Trk:NonMonetaryDecisionsIgnored]'
+      parts: 1
+      example_seed: 'Which of the following is considered a business transaction for
+        accounting purposes: (a) Appointment of a manager (b) Sale of goods on credit
+        (c) Discussing a new project (d) Planning a marketing strategy?'
+  - id: kc_source_document_function
+    label: Function of source documents
+    atomic: true
+    depends_on:
+    - kc_business_transaction_definition
+    tags:
+    - evidence
+    - accounting_cycle
+    - documentation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:SourceDocument][Attr:AuditTrailEvidence][Trk:DocNotEntrySubstitution]'
+      parts: 1
+      example_seed: Why is a source document considered the most vital component of
+        an accounting record? Explain its role in the audit process.
+  - id: kc_types_source_documents
+    label: Types of source documents
+    atomic: true
+    depends_on:
+    - kc_source_document_function
+    tags:
+    - invoices
+    - vouchers
+    - receipts
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Identify][Ctx:Returns][Attr:DebitCreditNote][Trk:OriginatorVsRecipientConfusion]'
+      parts: 1
+      example_seed: Which source document is prepared by a business when goods are
+        returned to a supplier?
+  - id: kc_voucher_preparation
+    label: Preparation of accounting vouchers
+    atomic: true
+    depends_on:
+    - kc_types_source_documents
+    tags:
+    - vouchers
+    - recording
+    - bookkeeping
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Create
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Design][Ctx:AccountingVoucher][Attr:SupportingDocumentation][Trk:VoucherSourceDocHierarchy]'
+      parts: 2
+      example_seed: Draft the structure of a cash payment voucher and explain the
+        mandatory requirement of attaching a source document for verification.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_business_transaction_definition,
+    kc_source_document_function, kc_types_source_documents, kc_voucher_preparation.
+    Follow the dependency chain provided: definition -> function -> types -> preparation.'
+- subtopic_id: st_11_accountancy_003_002
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.2 Accounting Equation
+  source_pages: []
+  key_concepts:
+  - id: kc_accounting_equation_definition
+    label: Accounting equation mathematical structure
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_equation
+    - fundamentals
+    - duality
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Explain][Ctx:AccountingEquation][Attr:RevenueExpenseEffect][Trk:EquityImpactConfusing]'
+      parts: 1
+      example_seed: Explain why revenue is added to capital while expenses are deducted
+        in the accounting equation.
+  - id: kc_assets_liabilities_capital_relation
+    label: Asset liability capital relationship
+    atomic: true
+    depends_on:
+    - kc_accounting_equation_definition
+    tags:
+    - accounting_equation
+    - balance_sheet
+    - equation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - SA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Calculate][Ctx:EquationBalance][Attr:CapitalResidualInterest][Trk:EndOfYearFallacy]'
+      parts: 1
+      example_seed: If assets are Rs 5,00,000 and liabilities are Rs 2,00,000, calculate
+        the capital balance immediately after a cash purchase of furniture.
+  - id: kc_dual_aspect_effect
+    label: Dual aspect of transactions
+    atomic: true
+    depends_on:
+    - kc_accounting_equation_definition
+    tags:
+    - duality
+    - transaction_analysis
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:TransactionClassification][Attr:SingleSideDualSideShift][Trk:ForcedDualSideTrap]'
+      parts: 3
+      example_seed: Analyze how purchasing machinery for cash differs from purchasing
+        it on credit regarding their impact on the two sides of the accounting equation.
+  - id: kc_transaction_impact_analysis
+    label: Impact of transactions on equation
+    atomic: true
+    depends_on:
+    - kc_assets_liabilities_capital_relation
+    - kc_dual_aspect_effect
+    tags:
+    - transaction_analysis
+    - problem_solving
+    - accounting_equation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Rectify][Ctx:OutstandingAccruals][Attr:NonCashAdjustment][Trk:IgnoreOutstandingNature]'
+      parts: 2
+      example_seed: Show the impact of 'Outstanding Salary' on the accounting equation
+        if salary due is Rs 5000.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: accounting
+    equation fundamentals, asset-liability-capital relationships, dual aspect analysis,
+    and complex transaction adjustments. The planner should follow the order: kc_accounting_equation_definition
+    -> (kc_assets_liabilities_capital_relation, kc_dual_aspect_effect) -> kc_transaction_impact_analysis
+    to ensure foundational knowledge before complex application.'
+- subtopic_id: st_11_accountancy_003_003
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.3 Using Debit and Credit
+  source_pages: []
+  key_concepts:
+  - id: kc_dual_aspect_principle
+    label: Dual Aspect Principle
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_principles
+    - double_entry
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:AccountingEquation][Attr:DualAspect][Trk:MaintainEqBalance]'
+      parts: 2
+      example_seed: State the Dual Aspect Principle and explain how a transaction
+        of purchasing furniture for cash affects the accounting equation.
+  - id: kc_debit_credit_rules_assets
+    label: Debit Credit Rules Assets
+    atomic: true
+    depends_on:
+    - kc_dual_aspect_principle
+    tags:
+    - rules_of_debit_credit
+    - assets
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Identify][Ctx:AssetAccount][Attr:AssetDecrease][Trk:CreditSideLogic]'
+      parts: 1
+      example_seed: When an asset is sold for cash, the asset account should be credited.
+        Why?
+  - id: kc_debit_credit_rules_liabilities
+    label: Debit Credit Rules Liabilities
+    atomic: true
+    depends_on:
+    - kc_dual_aspect_principle
+    tags:
+    - rules_of_debit_credit
+    - liabilities
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:LedgerRules][Attr:LiabilityCredit][Trk:InverseBalanceTrap]'
+      parts: 1
+      example_seed: Explain why an increase in liabilities is credited, while an increase
+        in assets is debited.
+  - id: kc_debit_credit_rules_revenue_expense
+    label: Debit Credit Rules Revenue Expense
+    atomic: true
+    depends_on:
+    - kc_dual_aspect_principle
+    tags:
+    - rules_of_debit_credit
+    - revenue
+    - expense
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:AccrualBasis][Attr:OutstandingExpense][Trk:CreditLiabilityLogic]'
+      parts: 3
+      example_seed: Analyze the impact of outstanding rent on the ledger. Show the
+        entry and classify the accounts involved.
+  - id: kc_debit_credit_rules_capital
+    label: Debit Credit Rules Capital
+    atomic: true
+    depends_on:
+    - kc_dual_aspect_principle
+    tags:
+    - rules_of_debit_credit
+    - capital
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:Drawings][Attr:CapitalReduction][Trk:DrawingsAsNegative]'
+      parts: 1
+      example_seed: How does the withdrawal of cash by the proprietor for personal
+        use affect the capital account?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: Dual
+    Aspect Principle, Debit Credit Rules Assets, Debit Credit Rules Liabilities, Debit
+    Credit Rules Revenue Expense, and Debit Credit Rules Capital. Concepts should
+    be introduced in the order of the Dual Aspect Principle followed by the specific
+    account rules, as all sub-rules depend on the Dual Aspect Principle.'
+- subtopic_id: st_11_accountancy_003_004
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.4 Books of Original Entry
+  source_pages: []
+  key_concepts:
+  - id: kc_meaning_original_entry
+    label: Meaning of Books of Original Entry
+    atomic: true
+    depends_on: []
+    tags:
+    - journal
+    - transactions
+    - accounting_cycle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - VSA
+        - H
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:OriginalEntryBooks][Attr:CashBookInclusion][Trk:JournalIsNotOnlySource]'
+      parts: 1
+      example_seed: 'Which of the following is considered a book of original entry:
+        (a) Ledger, (b) Cash Book, (c) Trial Balance, (d) Balance Sheet?'
+  - id: kc_role_of_journal
+    label: Role of Journal as Primary Book
+    atomic: true
+    depends_on:
+    - kc_meaning_original_entry
+    tags:
+    - journal
+    - recording
+    - chronological
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:SubsidiaryBooks][Attr:VolumeEfficiency][Trk:JournalVersusSubsidiary]'
+      parts: 1
+      example_seed: Why are subsidiary books preferred over a single general Journal
+        for a business with high transaction volumes?
+  - id: kc_source_documents
+    label: Use of Source Documents
+    atomic: true
+    depends_on: []
+    tags:
+    - vouchers
+    - evidence
+    - supporting_documents
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:SourceDocs][Attr:InternalVoucherEvidence][Trk:ExternalVsInternalSource]'
+      parts: 1
+      example_seed: 'Which of the following is an example of an internal source document:
+        (a) Cash Memo received, (b) Invoice received, (c) Debit Note prepared by firm,
+        (d) Bank Statement?'
+  - id: kc_chronological_recording
+    label: Chronological Recording of Transactions
+    atomic: true
+    depends_on:
+    - kc_role_of_journal
+    tags:
+    - journal
+    - recording_process
+    - dates
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - SA
+        - H
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:List][Ctx:JournalFunction][Attr:TimeSequence][Trk:ChronologicalVsSystematic]'
+      parts: 1
+      example_seed: 'Transactions are recorded in the Journal in which order: (a)
+        Alphabetical, (b) Systematic, (c) Chronological, (d) Analytical?'
+  - id: kc_subsidiary_books
+    label: Need for Subsidiary Books
+    atomic: true
+    depends_on:
+    - kc_role_of_journal
+    tags:
+    - subsidiary_books
+    - specialization
+    - efficiency
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:SpecializedJournals][Attr:CreditTransactionAllocation][Trk:NonCreditInSubsidiary]'
+      parts: 3
+      example_seed: 'Classify the following transactions into proper subsidiary books:
+        (i) Cash purchase, (ii) Credit purchase of office furniture, (iii) Return
+        of goods sold on credit.'
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: (Meaning
+    & Source Documentation), (Role & Chronological Sequence), (Subsidiary Book Specialization).
+    Order the concepts logically starting with Meaning/Source Documents, then Journal/Chronological
+    flow, and finally Subsidiary Books for advanced application.'
+- subtopic_id: st_11_accountancy_003_005
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.5 The Ledger
+  source_pages: []
+  key_concepts:
+  - id: kc_ledger_definition
+    label: Definition of ledger account
+    atomic: true
+    depends_on: []
+    tags:
+    - ledger
+    - book_keeping
+    - basics
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - VSA
+        - M
+      - - VSA
+        - H
+      - - LA
+        - E
+      - - LA
+        - M
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AccountingProcess][Attr:JournalVsLedger][Trk:PrimaryVsSecondaryBook]'
+      parts: 1
+      example_seed: Differentiate between a Journal and a Ledger in terms of their
+        role in the accounting process.
+  - id: kc_ledger_purpose
+    label: Purpose of maintaining ledgers
+    atomic: true
+    depends_on:
+    - kc_ledger_definition
+    tags:
+    - ledger
+    - accounting_cycle
+    - summary
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:AccountingCycle][Attr:LedgerClassification][Trk:ClassificationNotSummarization]'
+      parts: 2
+      example_seed: How does ledger classification facilitate the preparation of a
+        trial balance? Discuss the importance of grouping similar transactions.
+  - id: kc_ledger_format
+    label: Standard ledger account format
+    atomic: true
+    depends_on:
+    - kc_ledger_definition
+    tags:
+    - format
+    - journal_posting
+    - practice
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - LA
+        - E
+      - - LA
+        - M
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:State][Ctx:LedgerStructure][Attr:AccountColumns][Trk:DebitCreditSwap]'
+      parts: 1
+      example_seed: Which of the following columns appears on the credit side of a
+        standard ledger account? A) Date B) Particulars C) J.F. D) All of the above.
+  - id: kc_posting_process
+    label: Journal to ledger posting
+    atomic: true
+    depends_on:
+    - kc_ledger_format
+    tags:
+    - posting
+    - journal
+    - transactions
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:JournalPosting][Attr:TransactionEntry][Trk:ToByPrefixError]'
+      parts: 3
+      example_seed: 'Post the following transactions into the Ledger: 1. Cash received
+        from Ram. 2. Goods sold to Shyam. 3. Salary paid.'
+  - id: kc_ledger_balancing
+    label: Balancing of ledger accounts
+    atomic: true
+    depends_on:
+    - kc_posting_process
+    tags:
+    - balancing
+    - ledger
+    - closing
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Calculate][Ctx:LedgerBalancing][Attr:AccountBalance][Trk:CDvsBDPlacement]'
+      parts: 2
+      example_seed: 'Balance the following accounts at the end of the year: 1. Cash
+        Account. 2. Capital Account.'
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: (1)
+    Theory/Definitions (kc_ledger_definition, kc_ledger_purpose), (2) Ledger Mechanics
+    (kc_ledger_format, kc_posting_process), (3) Closing and Balancing (kc_ledger_balancing).
+    Adhere to the dependency chain: Ledger format must be grasped before attempting
+    complex posting, and posting must precede balancing exercises.'
+- subtopic_id: st_11_accountancy_003_006
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.6 Posting from Journal
+  source_pages: []
+  key_concepts:
+  - id: kc_journal_posting_process
+    label: process of journal posting
+    atomic: true
+    depends_on: []
+    tags:
+    - journal
+    - ledger
+    - posting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:LedgerPost][Attr:ParticularsCol][Trk:OppositeSideEntry]'
+      parts: 2
+      example_seed: Why is the opposite account name recorded in the Particulars column
+        during posting? Explain with an example.
+  - id: kc_ledger_account_rules
+    label: rules for ledger posting
+    atomic: true
+    depends_on:
+    - kc_journal_posting_process
+    tags:
+    - ledger
+    - debit
+    - credit
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Construct][Ctx:LedgerAc][Attr:ToByPrefix][Trk:WrongColumnUsage]'
+      parts: 1
+      example_seed: Draft a ledger account format and indicate where the 'To' and
+        'By' prefixes must be applied.
+  - id: kc_journal_folio_cross_referencing
+    label: journal folio cross referencing
+    atomic: true
+    depends_on:
+    - kc_journal_posting_process
+    tags:
+    - reference
+    - audit
+    - journal_folio
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - SAQ
+        - H
+      - - LAQ
+        - H
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:FolioSystem][Attr:JFLFColumns][Trk:CrossReferenceSwap]'
+      parts: 1
+      example_seed: 'The column in the Ledger that records the Journal page number
+        is known as: (A) L.F. (B) J.F. (C) Serial No. (D) Date.'
+  - id: kc_posting_compound_journal_entries
+    label: posting compound journal entries
+    atomic: true
+    depends_on:
+    - kc_ledger_account_rules
+    tags:
+    - compound_entry
+    - ledger
+    - posting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:CompoundEntry][Attr:MultipleAccounts][Trk:OmitLineItem]'
+      parts: 3
+      example_seed: Post a compound journal entry involving three accounts into the
+        respective ledger accounts showing clear cross-references.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_journal_posting_process,
+    kc_ledger_account_rules, kc_journal_folio_cross_referencing, kc_posting_compound_journal_entries.
+    Suggest teaching in order of process definition, then rules, then cross-referencing
+    mechanics, and finally the complex application of compound entries.'
+- subtopic_id: st_11_accountancy_004_001
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.1 Cash Book
+  source_pages: []
+  key_concepts:
+  - id: kc_cash_book_definition
+    label: definition of cash book
+    atomic: true
+    depends_on: []
+    tags:
+    - introduction
+    - books_of_prime_entry
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - MCQ
+        - H
+      - - Long Answer
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:JournalLedger][Attr:BookOfOriginalEntry][Trk:DualRoleConfusion]'
+      parts: 1
+      example_seed: Why is the cash book considered both a book of original entry
+        and a principal book?
+  - id: kc_types_of_cash_book
+    label: types of cash books
+    atomic: true
+    depends_on:
+    - kc_cash_book_definition
+    tags:
+    - classification
+    - accounting_records
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Identify][Ctx:TransactionType][Attr:PettyCashScope][Trk:AnalyticalPettyConfusion]'
+      parts: 1
+      example_seed: Which of the following is typically recorded in the analytical
+        petty cash book but NOT in the main double-column cash book?
+  - id: kc_simple_cash_book
+    label: single column cash book
+    atomic: true
+    depends_on:
+    - kc_types_of_cash_book
+    tags:
+    - single_column
+    - cash_transactions
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - M
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Prepare][Ctx:SingleColumnCashBook][Attr:CreditTransaction][Trk:NonCashExclusion]'
+      parts: 1
+      example_seed: Given a list of transactions including credit sales and cash purchases,
+        explain which items should be ignored in a single-column cash book.
+  - id: kc_double_column_cash_book
+    label: double column cash book
+    atomic: true
+    depends_on:
+    - kc_simple_cash_book
+    tags:
+    - double_column
+    - bank_transactions
+    - discount_columns
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Evaluate][Ctx:BankColumnEntry][Attr:InterestDebited][Trk:BankStatementPerspective]'
+      parts: 2
+      example_seed: A company received a bank statement showing interest charged.
+        How should this be recorded in the double-column cash book? Explain the logic
+        behind the entry.
+  - id: kc_contra_entries
+    label: accounting for contra entries
+    atomic: true
+    depends_on:
+    - kc_double_column_cash_book
+    tags:
+    - contra_entry
+    - bank
+    - cash
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Rectify][Ctx:ContraEntry][Attr:CashToBankDeposit][Trk:MissingCIndicator]'
+      parts: 1
+      example_seed: Define a contra entry and state the specific marking required
+        in the ledger folio column when cash is deposited into the bank.
+  - id: kc_petty_cash_book
+    label: petty cash book maintenance
+    atomic: true
+    depends_on:
+    - kc_cash_book_definition
+    tags:
+    - petty_cash
+    - imprest_system
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - M
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Design][Ctx:ImprestSystem][Attr:ReimbursementAmount][Trk:BalanceToZeroTrap]'
+      parts: 3
+      example_seed: Explain the Imprest System of petty cash. How is the reimbursement
+        amount determined at the end of the month? Why should the petty cash book
+        not be balanced to zero?
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: (1)
+    Conceptual foundations and classifications of cash books, (2) Procedural recording
+    of cash, bank, and contra transactions, and (3) Operational maintenance of the
+    petty cash book using the imprest system. Proceed in the order defined by dependencies,
+    ensuring that single-column transactions precede double-column and contra-entry
+    scenarios.'
+- subtopic_id: st_11_accountancy_004_002
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.2 Purchases (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_purchases_book_definition
+    label: definition of purchases book
+    atomic: true
+    depends_on: []
+    tags:
+    - books_of_prime_entry
+    - accounting_records
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - VSA
+        - M
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:PurchasesBook][Attr:ResaleGoods][Trk:ExcludeGeneralAssets]'
+      parts: 1
+      example_seed: 'Which of the following is recorded in the Purchases Book: Purchase
+        of raw materials for resale or purchase of office furniture?'
+  - id: kc_credit_purchase_recording
+    label: recording credit purchases
+    atomic: true
+    depends_on:
+    - kc_purchases_book_definition
+    tags:
+    - credit_transactions
+    - purchases
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:JournalEntry][Attr:CreditVsCash][Trk:CashTxnInsertion]'
+      parts: 2
+      example_seed: Why are cash purchases of goods excluded from the Purchases Book?
+        Explain with an example.
+  - id: kc_purchase_book_exclusions
+    label: exclusions from purchases book
+    atomic: true
+    depends_on:
+    - kc_credit_purchase_recording
+    tags:
+    - cash_purchases
+    - asset_purchases
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:AssetVsGoods][Attr:FixedAssetPurchase][Trk:MachineryRecording]'
+      parts: 3
+      example_seed: Differentiate between recording a purchase of machinery on credit
+        and a purchase of goods on credit in the books of accounts.
+  - id: kc_purchases_book_posting
+    label: posting to ledger accounts
+    atomic: true
+    depends_on:
+    - kc_credit_purchase_recording
+    tags:
+    - ledger_posting
+    - account_maintenance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:LedgerPosting][Attr:PeriodicTotal][Trk:IndividualEntryFallacy]'
+      parts: 2
+      example_seed: Explain the process of posting the total of the Purchases Book
+        to the Purchases Account in the ledger.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: definition
+    of purchases book, recording credit purchases, exclusions from purchases book,
+    posting to ledger accounts. Follow the sequence: definition -> credit recording
+    -> (exclusions OR ledger posting).'
+- subtopic_id: st_11_accountancy_004_003
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.3 Purchases Return (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_purchases_return_book_purpose
+    label: Purpose of purchases return book
+    atomic: true
+    depends_on: []
+    tags:
+    - journal
+    - subsidiary_books
+    - accounting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - M
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:SubsidiaryBooks][Attr:CreditVsCash][Trk:CashReturnsExcluded]'
+      parts: 1
+      example_seed: 'Which of the following is recorded in the Purchases Return Book:
+        (a) Cash return to a supplier, (b) Return of goods purchased on credit, (c)
+        Return of fixed assets, (d) Return of goods sold.'
+  - id: kc_debit_note_issuance
+    label: Issuance of debit note
+    atomic: true
+    depends_on:
+    - kc_purchases_return_book_purpose
+    tags:
+    - source_document
+    - accounting
+    - returns
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:PurchasesReturnProcedure][Attr:DebitNoteIssuance][Trk:BuyerVsSellerRole]'
+      parts: 1
+      example_seed: Explain why a buyer issues a Debit Note to the supplier when returning
+        goods purchased on credit.
+  - id: kc_recording_returns_procedure
+    label: Procedure for recording returns
+    atomic: true
+    depends_on:
+    - kc_debit_note_issuance
+    tags:
+    - recording
+    - journal
+    - transaction
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Calculate][Ctx:PurchasesReturnBook][Attr:NetValueCalculation][Trk:ExcludeTradeDiscount]'
+      parts: 3
+      example_seed: Goods worth Rs 10,000 were returned to X & Co. A 10% trade discount
+        was allowed at the time of purchase. Show the calculation of the amount to
+        be recorded.
+  - id: kc_posting_to_ledger
+    label: Posting returns to ledger
+    atomic: true
+    depends_on:
+    - kc_recording_returns_procedure
+    tags:
+    - ledger
+    - posting
+    - accounting_cycle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:LedgerPosting][Attr:PurchasesReturnAccount][Trk:DebitCreditorCreditReturn]'
+      parts: 2
+      example_seed: Describe the ledger posting process for the total of the Purchases
+        Return Book at the end of the month.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: Purpose
+    of purchases return book, Issuance of debit note, Procedure for recording returns,
+    Posting returns to ledger. Follow the logical flow from identification (purpose/debit
+    note) to calculation (recording) and finalization (ledger posting).'
+- subtopic_id: st_11_accountancy_004_004
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.4 Sales (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_sales_journal_definition
+    label: purpose of sales book
+    atomic: true
+    depends_on: []
+    tags:
+    - sales_book
+    - recording
+    - transactions
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - VSA
+        - M
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:JournalEntry][Attr:OriginalEntryVsLedger][Trk:AccountVsBook]'
+      parts: 1
+      example_seed: 'Which of the following describes the Sales Book correctly: A)
+        It is a ledger account, B) It is a book of original entry for credit sales,
+        C) It records cash sales, D) It is a summary of all business assets.'
+  - id: kc_credit_sales_criteria
+    label: criteria for credit sales recording
+    atomic: true
+    depends_on:
+    - kc_sales_journal_definition
+    tags:
+    - credit_transactions
+    - bookkeeping
+    - sales_journal
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:SalesBook][Attr:CreditVsCashSales][Trk:CashSalesExcluded]'
+      parts: 1
+      example_seed: Why are cash sales of goods not recorded in the Sales Book? Provide
+        the governing rule.
+  - id: kc_sales_book_exclusions
+    label: transactions excluded from sales book
+    atomic: true
+    depends_on:
+    - kc_sales_journal_definition
+    tags:
+    - exclusions
+    - cash_sales
+    - assets
+    - bookkeeping
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:SalesBook][Attr:AssetVsGoodsSales][Trk:NonTradeAssetTrap]'
+      parts: 2
+      example_seed: Distinguish between the treatment of 'sale of goods' and 'sale
+        of furniture' in a furniture dealer's books.
+  - id: kc_sales_book_posting
+    label: posting to ledger accounts
+    atomic: true
+    depends_on:
+    - kc_credit_sales_criteria
+    tags:
+    - posting
+    - ledger
+    - accounting_cycle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:SalesBookLedger][Attr:MonthlyTotalPosting][Trk:IndividualPostingError]'
+      parts: 3
+      example_seed: Prepare a sample Sales Book for April, identify the monthly total,
+        and demonstrate the correct posting to the Sales Ledger.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_sales_journal_definition,
+    kc_credit_sales_criteria, kc_sales_book_exclusions, kc_sales_book_posting. Order
+    the concepts logically following the accounting cycle flow: definition first,
+    then entry criteria and exclusions, concluding with posting procedures.'
+- subtopic_id: st_11_accountancy_004_005
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.5 Sales Return (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_sales_return_purpose
+    label: Purpose of sales return book
+    atomic: true
+    depends_on: []
+    tags:
+    - journal
+    - sales_return
+    - accounting_records
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - MCQ
+        - H
+      - - VSA
+        - M
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:SalesReturnBook][Attr:AssetReturnVsGoods][Trk:ConfuseWithSalesBook]'
+      parts: 1
+      example_seed: Why are returns of fixed assets not recorded in the Sales Return
+        Book? Explain.
+  - id: kc_debit_note_usage
+    label: Usage of credit note
+    atomic: true
+    depends_on:
+    - kc_sales_return_purpose
+    tags:
+    - source_document
+    - sales_return
+    - bookkeeping
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Define][Ctx:SourceDocument][Attr:CreditNotePurpose][Trk:SwappingDebitCreditNote]'
+      parts: 1
+      example_seed: Which document is issued by the seller to a customer upon receiving
+        back goods sold on credit? (A) Debit Note (B) Credit Note (C) Cash Memo (D)
+        Invoice
+  - id: kc_recording_criteria
+    label: Criteria for recording sales return
+    atomic: true
+    depends_on:
+    - kc_sales_return_purpose
+    tags:
+    - rules
+    - transactions
+    - credit_sales
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:TransactionCriteria][Attr:CashSalesReturn][Trk:CashReturnIgnored]'
+      parts: 2
+      example_seed: A customer returns goods purchased for cash. Explain if this transaction
+        enters the Sales Return Book and identify the correct book of original entry.
+  - id: kc_posting_to_ledger
+    label: Posting to ledger accounts
+    atomic: true
+    depends_on:
+    - kc_recording_criteria
+    tags:
+    - ledger
+    - posting
+    - summarization
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Analyze][Ctx:LedgerPosting][Attr:BookTotalSide][Trk:PostingToWrongSide]'
+      parts: 3
+      example_seed: Describe the process of posting the Sales Return Book total to
+        the Sales Return A/c and the individual entries to the customer's personal
+        accounts. What side of the account is affected in both cases?
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_sales_return_purpose,
+    kc_debit_note_usage, kc_recording_criteria, kc_posting_to_ledger. Follow the dependency
+    chain: Purpose -> Criteria -> Posting, with Source Document usage integrated as
+    an illustrative bridge between Purpose and Criteria.'
+- subtopic_id: st_11_accountancy_004_006
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.6 Journal Proper
+  source_pages: []
+  key_concepts:
+  - id: kc_journal_proper_definition
+    label: Definition of Journal Proper
+    atomic: true
+    depends_on: []
+    tags:
+    - journal
+    - basic_concepts
+    - accounting_records
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - SA
+        - H
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:JournalProper][Attr:ResidualFunction][Trk:NotPrimaryBook]'
+      parts: 1
+      example_seed: Which of the following transactions is specifically recorded in
+        the Journal Proper rather than a specialized subsidiary book?
+  - id: kc_opening_entries
+    label: Recording opening entries
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    tags:
+    - journal_proper
+    - opening_entry
+    - accounting_cycle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Construct][Ctx:OpeningEntry][Attr:BalanceSheetCarryForward][Trk:PreviousYearBalances]'
+      parts: 2
+      example_seed: Explain the significance of an opening entry and show how assets
+        and liabilities from the previous year's Balance Sheet are recorded at the
+        start of the new financial year.
+  - id: kc_adjustment_entries
+    label: Recording adjustment entries
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    tags:
+    - journal_proper
+    - adjustments
+    - final_accounts
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:AdjustmentEntries][Attr:AccrualsVsPrepayments][Trk:MisclassifyingCashDebit]'
+      parts: 3
+      example_seed: Differentiate between accruals and prepayments in year-end adjustments
+        and justify why cash or bank accounts are not utilized in these specific journal
+        entries.
+  - id: kc_rectification_entries
+    label: Recording rectification of errors
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    tags:
+    - journal_proper
+    - errors
+    - rectification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:RectificationEntries][Attr:ErrorNullification][Trk:OverwriteVsEntry]'
+      parts: 2
+      example_seed: Critically analyze why accountancy principles forbid the overwriting
+        of entries and demonstrate the procedure for passing a rectifying entry to
+        correct an error.
+  - id: kc_miscellaneous_entries
+    label: Other miscellaneous journal entries
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    tags:
+    - journal_proper
+    - non_cash
+    - accounting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:CreditAssetPurchase][Attr:AssetAccount][Trk:AssetVsPurchase]'
+      parts: 1
+      example_seed: When a firm purchases machinery on credit, which account should
+        be debited in the journal proper?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: kc_journal_proper_definition,
+    kc_opening_entries, kc_adjustment_entries, kc_rectification_entries, kc_miscellaneous_entries.
+    Follow the logical flow from definition to specific entry types (opening, adjustment,
+    rectification, miscellaneous).'
+- subtopic_id: st_11_accountancy_004_007
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.7 Balancing the Accounts
+  source_pages: []
+  key_concepts:
+  - id: kc_ledger_balancing_process
+    label: process of ledger balancing
+    atomic: true
+    depends_on: []
+    tags:
+    - ledger
+    - balancing
+    - accounts
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:LedgerAccount][Attr:BalanceCD][Trk:SideConfusion]'
+      parts: 2
+      example_seed: Explain the significance of 'Balance c/d' in an account. Why is
+        it written on the side with the smaller total?
+  - id: kc_debit_balance
+    label: identification of debit balance
+    atomic: true
+    depends_on:
+    - kc_ledger_balancing_process
+    tags:
+    - ledger
+    - debit
+    - balance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:LedgerAccount][Attr:DebitBalance][Trk:GainFallacy]'
+      parts: 1
+      example_seed: 'Which of the following best describes an account with a debit
+        balance: (a) It always indicates a profit, (b) It indicates total debits exceed
+        total credits, (c) It represents a liability, (d) It means the account is
+        closed.'
+  - id: kc_credit_balance
+    label: identification of credit balance
+    atomic: true
+    depends_on:
+    - kc_ledger_balancing_process
+    tags:
+    - ledger
+    - credit
+    - balance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Analyse][Ctx:PersonalAccount][Attr:CreditBalance][Trk:LiabilityIdentity]'
+      parts: 3
+      example_seed: Critically evaluate the implications of a credit balance in a
+        personal account versus an asset account. How do these balances affect the
+        trial balance?
+  - id: kc_nil_balance
+    label: meaning of nil balance
+    atomic: true
+    depends_on:
+    - kc_ledger_balancing_process
+    tags:
+    - ledger
+    - nil_balance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - LA
+        - H
+      - - LA
+        - M
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:AccountClosure][Attr:NilBalance][Trk:ClosureMisconception]'
+      parts: 1
+      example_seed: 'What does a nil balance in an account indicate: (a) The account
+        is permanently closed, (b) Total of debit equals total of credit, (c) No transactions
+        occurred, (d) The account cannot accept future entries.'
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: process
+    of ledger balancing, identification of debit balance, identification of credit
+    balance, meaning of nil balance. Ensure conceptual understanding of the balancing
+    process is established before evaluating the specific implications of debit/credit
+    balances in varying account types.'
+- subtopic_id: st_11_accountancy_005_001
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: 5.1 Need for Reconciliation
+  source_pages: []
+  key_concepts:
+  - id: kc_purpose_of_brs
+    label: purpose of bank reconciliation
+    atomic: true
+    depends_on: []
+    tags:
+    - reconciliation
+    - banking
+    - purpose
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+      - - Long Answer
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:BRS_Statement][Attr:Legal_Status][Trk:NotDoubleEntry]'
+      parts: 1
+      example_seed: Which of the following describes the Bank Reconciliation Statement?
+        (a) A ledger account (b) A memorandum statement (c) A journal (d) A primary
+        book of entry.
+  - id: kc_cashbook_vs_passbook
+    label: cashbook and passbook comparison
+    atomic: true
+    depends_on: []
+    tags:
+    - banking
+    - accounts
+    - records
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Case Study
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:BankBook][Attr:Perspective_Mismatch][Trk:DebitCreditInversion]'
+      parts: 1
+      example_seed: Why does a credit balance in the passbook represent a favorable
+        balance, whereas a credit balance in the cash book represents a bank overdraft?
+  - id: kc_causes_of_discrepancies
+    label: causes of bank balance differences
+    atomic: true
+    depends_on:
+    - kc_cashbook_vs_passbook
+    tags:
+    - errors
+    - timing_differences
+    - banking
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:BankStatement][Attr:TimeGapVsDirectEntry][Trk:TimingVsStandingOrder]'
+      parts: 3
+      example_seed: Compare the treatment of 'cheques issued but not presented' and
+        'direct interest credited by the bank' in BRS, highlighting the difference
+        in firm awareness.
+  - id: kc_identification_of_errors
+    label: identifying accounting discrepancies
+    atomic: true
+    depends_on:
+    - kc_causes_of_discrepancies
+    tags:
+    - auditing
+    - errors
+    - accounting_records
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Rectify][Ctx:AccountingCycle][Attr:ClericalError][Trk:EntryVsReconciliation]'
+      parts: 2
+      example_seed: A clerk recorded a payment of Rs 500 as Rs 50 in the cash book.
+        Should this be reconciled in the BRS or rectified via journal entry? Explain.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: purpose
+    of bank reconciliation, cashbook and passbook comparison, causes of bank balance
+    differences, identifying accounting discrepancies. Order of concept presentation
+    should follow the hierarchy of identification: definition, then mechanism, then
+    causative analysis, then error management.'
+- subtopic_id: st_11_accountancy_005_002
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: 5.1.1 Timing Differences
+  source_pages: []
+  key_concepts:
+  - id: kc_timing_difference_concept
+    label: Nature of timing differences
+    atomic: true
+    depends_on: []
+    tags:
+    - brs
+    - timing_differences
+    - bank_reconciliation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:BankReconciliation][Attr:TimeLagVersusError][Trk:MismatchVsOmission]'
+      parts: 2
+      example_seed: Distinguish between a timing difference and an accounting error
+        in the context of bank reconciliation.
+  - id: kc_cheques_issued_not_presented
+    label: Cheques issued but not presented
+    atomic: true
+    depends_on:
+    - kc_timing_difference_concept
+    tags:
+    - brs
+    - cheques
+    - accounting_entries
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Calculate][Ctx:PassBookBalance][Attr:ChequesIssuedNotCleared][Trk:ReverseBalanceSign]'
+      parts: 1
+      example_seed: Starting from a debit balance as per Pass Book, how should cheques
+        issued but not yet presented be treated to reach the Cash Book balance?
+  - id: kc_cheques_deposited_not_cleared
+    label: Cheques deposited but not cleared
+    atomic: true
+    depends_on:
+    - kc_timing_difference_concept
+    tags:
+    - brs
+    - deposits
+    - clearing_process
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:CashBookRecord][Attr:ChequesDepositedPreClearing][Trk:BankBookMismatch]'
+      parts: 3
+      example_seed: Why does a difference arise between the cash book and pass book
+        when a cheque is deposited but not yet cleared? Explain with the sequence
+        of entries.
+  - id: kc_direct_bank_entries
+    label: Direct bank transactions
+    atomic: true
+    depends_on:
+    - kc_timing_difference_concept
+    tags:
+    - brs
+    - bank_charges
+    - interest
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Identify][Ctx:BankStatement][Attr:DirectInterestCredit][Trk:BlindCalculationTrap]'
+      parts: 1
+      example_seed: Interest credited by the bank directly in the pass book is a/an
+        ________ in the bank reconciliation statement when starting from the cash
+        book balance.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: Nature
+    of timing differences, Cheques issued but not presented, Cheques deposited not
+    cleared, Direct bank transactions. Follow a logical flow starting from the conceptual
+    definition to specific item adjustments, ensuring the reconciliation direction
+    is clarified before moving to complex LAQ scenarios.'
+- subtopic_id: st_11_accountancy_005_003
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: 5.1.2 Differences Caused by Errors
+  source_pages: []
+  key_concepts:
+  - id: kc_cash_book_errors
+    label: Errors in cash book
+    atomic: true
+    depends_on: []
+    tags:
+    - cash_book
+    - bank_reconciliation
+    - accounting_errors
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:BankReconciliation][Attr:CashBookError][Trk:NotTimingDiff]'
+      parts: 2
+      example_seed: Why is an error in the Cash Book recorded differently than a timing
+        difference in the BRS? Explain with an example.
+  - id: kc_pass_book_errors
+    label: Errors in bank passbook
+    atomic: true
+    depends_on: []
+    tags:
+    - pass_book
+    - bank_reconciliation
+    - accounting_errors
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:BankPassBook][Attr:BankMistake][Trk:NoCashBookAdjustment]'
+      parts: 3
+      example_seed: When the bank wrongly debits the firm's account, how is it reflected
+        in the BRS? Should the Cash Book be adjusted? Justify your answer.
+  - id: kc_reconciliation_impact
+    label: Impact on bank balance
+    atomic: true
+    depends_on:
+    - kc_cash_book_errors
+    - kc_pass_book_errors
+    tags:
+    - reconciliation
+    - bank_balance
+    - analysis
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:BankReconciliation][Attr:BalanceImpact][Trk:PerspectiveConfusion]'
+      parts: 1
+      example_seed: An amount deposited by the firm was wrongly credited by the bank
+        as a debit. How does this impact the BRS balance if starting from a Cash Book
+        credit balance?
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: Errors
+    in cash book, Errors in bank passbook, Impact on bank balance. Errors in cash
+    book and Errors in bank passbook should be covered before Impact on bank balance
+    as it relies on both.'
+- subtopic_id: st_11_accountancy_005_004
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: 5.2 Preparation of Bank Reconciliation Statement
+  source_pages: []
+  key_concepts:
+  - id: kc_brs_purpose
+    label: Purpose of bank reconciliation statement
+    atomic: true
+    depends_on: []
+    tags:
+    - introduction
+    - reconciliation
+    - basics
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:BRS_Definition][Attr:InternalControlVsLegalRequirement][Trk:MandatoryToolFallacy]'
+      parts: 2
+      example_seed: Distinguish between a BRS as a mandatory legal requirement and
+        an internal control tool. Why is it prepared?
+  - id: kc_bank_column_cashbook
+    label: Bank column of cash book
+    atomic: true
+    depends_on: []
+    tags:
+    - cashbook
+    - ledger
+    - bank_account
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Apply][Ctx:CashBook_BankCol][Attr:DebitVsCreditEntries][Trk:PerspectiveReversalError]'
+      parts: 1
+      example_seed: Which of the following describes a bank deposit from the firm's
+        perspective in the cash book?
+  - id: kc_passbook_entries
+    label: Pass book recording process
+    atomic: true
+    depends_on: []
+    tags:
+    - bank
+    - passbook
+    - recording
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:PassBookStmt][Attr:BankChargesInterest][Trk:AutomaticEntryMistake]'
+      parts: 2
+      example_seed: Why must the passbook be reviewed before adjusting bank charges
+        and interest in the firm's cash book?
+  - id: kc_reconciliation_process
+    label: Reconciliation process steps
+    atomic: true
+    depends_on:
+    - kc_bank_column_cashbook
+    - kc_passbook_entries
+    tags:
+    - process
+    - accounting
+    - reconciliation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Analyse][Ctx:BRS_Reconciliation][Attr:IssuedNotClearedCheck][Trk:RecordingDateAmbiguity]'
+      parts: 3
+      example_seed: Examine the effect of a check issued on 28th March but cleared
+        on 3rd April on the BRS as of 31st March.
+  - id: kc_adjusting_differences
+    label: Adjusting bank balance differences
+    atomic: true
+    depends_on:
+    - kc_reconciliation_process
+    tags:
+    - adjustment
+    - errors
+    - differences
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      difficulty_calibration: H
+      aaak: '[Act:Calculate][Ctx:BRS_Overdraft][Attr:AdjustingBankBalance][Trk:SignMappingTrap]'
+      parts: 3
+      example_seed: Prepare a BRS starting from an overdraft balance, given specific
+        entries for checks issued but not presented.
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: Purpose
+    of bank reconciliation statement, Bank column of cash book, Pass book recording
+    process, Reconciliation process steps, Adjusting bank balance differences. It
+    is recommended to follow the order provided, as reconciliation process and adjusting
+    differences rely heavily on understanding the mechanics of the cash book and pass
+    book entries.'
+- subtopic_id: st_11_accountancy_005_005
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: Illustrations
+  source_pages: []
+  key_concepts:
+  - id: kc_brs_purpose
+    label: Purpose of bank reconciliation
+    atomic: true
+    depends_on: []
+    tags:
+    - brs
+    - intro
+    - theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - M
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Explain][Ctx:BRS][Attr:Purpose][Trk:ConfuseLedgerCorrection]'
+      parts: 1
+      example_seed: Why is a Bank Reconciliation Statement prepared? Does it correct
+        errors in the ledger?
+  - id: kc_reasons_for_disagreement
+    label: Reasons for bank balance discrepancy
+    atomic: true
+    depends_on:
+    - kc_brs_purpose
+    tags:
+    - discrepancies
+    - accounting
+    - reconciliation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:BRSDiscrepancy][Attr:TimingDifferenceVsClericalError][Trk:ClericalVersusTiming]'
+      parts: 2
+      example_seed: Distinguish between timing differences and clerical errors in
+        the context of BRS.
+  - id: kc_cheques_issued_not_presented
+    label: Treatment of cheques issued not presented
+    atomic: true
+    depends_on:
+    - kc_reasons_for_disagreement
+    tags:
+    - reconciliation
+    - adjustment
+    - cheques
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      difficulty_calibration: H
+      aaak: '[Act:Calculate][Ctx:PassbookBalance][Attr:ChequesIssuedNotPresented][Trk:ReverseBalanceLogic]'
+      parts: 1
+      example_seed: If starting with Passbook debit balance, how should cheques issued
+        but not presented be treated in the BRS?
+  - id: kc_cheques_deposited_not_cleared
+    label: Treatment of cheques deposited not cleared
+    atomic: true
+    depends_on:
+    - kc_reasons_for_disagreement
+    tags:
+    - reconciliation
+    - adjustment
+    - cheques
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Analyse][Ctx:BankTransit][Attr:ChequesDepositedNotCleared][Trk:TransitPeriodNeglect]'
+      parts: 3
+      example_seed: A company deposited cheques of 50000 on 28th March which cleared
+        on 3rd April. Analyze the impact on Passbook balance as of 31st March.
+  - id: kc_direct_bank_entries
+    label: Direct bank adjustments and entries
+    atomic: true
+    depends_on:
+    - kc_reasons_for_disagreement
+    tags:
+    - bank_charges
+    - interest
+    - adjustments
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Rectify][Ctx:CashbookAdjustments][Attr:DirectBankCollections][Trk:DirectEntryCashbookUpdate]'
+      parts: 2
+      example_seed: How should direct bank charges debited by the bank be handled
+        in the Cashbook before preparing the BRS?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: Purpose
+    of bank reconciliation, Reasons for bank balance discrepancy, Treatment of cheques
+    issued not presented, Treatment of cheques deposited not cleared, Direct bank
+    adjustments and entries. Follow dependency order: proceed from BRS theory to specific
+    reconciliation adjustments.'
+- subtopic_id: st_11_accountancy_006_001
+  parent_topic_id: tp_11_accountancy_006
+  parent_chapter_id: ch_11_accountancy_006
+  class_level: 11
+  subject: Accountancy
+  display_name: 6.1 Meaning of Trial Balance
+  source_pages: []
+  key_concepts:
+  - id: kc_tb_definition
+    label: Definition of Trial Balance
+    atomic: true
+    depends_on: []
+    tags:
+    - introduction
+    - basics
+    - trial_balance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - VSA
+        - H
+      - - Long Answer
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Explain][Ctx:TrialBalance][Attr:WorkingPaperStatus][Trk:NotFinalStatement]'
+      parts: 1
+      example_seed: Is a Trial Balance a final account statement or a part of the
+        final accounts? Explain your answer.
+  - id: kc_tb_purpose
+    label: Objectives of Trial Balance
+    atomic: true
+    depends_on:
+    - kc_tb_definition
+    tags:
+    - objectives
+    - accounting_cycle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:Objectives][Attr:ArithmeticalEquality][Trk:NotAllErrorsDetected]'
+      parts: 1
+      example_seed: 'Which of the following is the primary purpose of a Trial Balance:
+        (a) To identify all accounting errors (b) To check arithmetical accuracy (c)
+        To prepare financial statements (d) To prove absolute accuracy.'
+  - id: kc_tb_arithmetical_accuracy
+    label: Checking Arithmetical Accuracy
+    atomic: true
+    depends_on:
+    - kc_tb_definition
+    tags:
+    - verification
+    - accuracy
+    - ledger
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:AccountingAccuracy][Attr:CompensatingErrors][Trk:EqualityNotGuaranteed]'
+      parts: 2
+      example_seed: Does a balanced Trial Balance guarantee the absence of all errors?
+        Examine the role of compensating errors in this context.
+  - id: kc_tb_ledger_summary
+    label: Summary of Ledger Accounts
+    atomic: true
+    depends_on:
+    - kc_tb_definition
+    tags:
+    - summarization
+    - ledger_balances
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Long Answer
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Prepare][Ctx:LedgerSummary][Attr:ZeroBalanceAccounts][Trk:OmissionRequirement]'
+      parts: 1
+      example_seed: Explain why ledger accounts with zero balances are typically omitted
+        from the Trial Balance.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_tb_definition,
+    kc_tb_purpose, kc_tb_arithmetical_accuracy, kc_tb_ledger_summary. Proceed with
+    definitions first, then address the limitations (arithmetical accuracy) before
+    summarizing the ledger role.'
+- subtopic_id: st_11_accountancy_006_002
+  parent_topic_id: tp_11_accountancy_006
+  parent_chapter_id: ch_11_accountancy_006
+  class_level: 11
+  subject: Accountancy
+  display_name: 6.2 Objectives of Preparing the Trial Balance
+  source_pages: []
+  key_concepts:
+  - id: kc_arithmetical_accuracy
+    label: Verifying arithmetical accuracy
+    atomic: true
+    depends_on: []
+    tags:
+    - trial_balance
+    - accuracy
+    - ledger
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Evaluate][Ctx:TrialBalance][Attr:AgreementCriteria][Trk:CompensatingErrorsIgnored]'
+      parts: 2
+      example_seed: Does the agreement of a Trial Balance prove the absolute accuracy
+        of books of accounts? Justify by citing types of errors that remain hidden
+        despite a tallied TB.
+  - id: kc_ledger_balancing
+    label: Checking ledger account balances
+    atomic: true
+    depends_on:
+    - kc_arithmetical_accuracy
+    tags:
+    - trial_balance
+    - ledger
+    - balancing
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:LedgerPosting][Attr:DualSidedErrors][Trk:EqualImpactOverlooked]'
+      parts: 1
+      example_seed: Explain why an error of posting a transaction to the correct side
+        but with an incorrect amount on both accounts does not disturb the Trial Balance
+        agreement.
+  - id: kc_summary_preparation
+    label: Preparation of financial statements
+    atomic: true
+    depends_on:
+    - kc_ledger_balancing
+    tags:
+    - trial_balance
+    - financial_statements
+    - reporting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:TrialBalance][Attr:PurposeFunction][Trk:SummarizationVsFinalReporting]'
+      parts: 1
+      example_seed: 'Which of the following describes the primary objective of preparing
+        a Trial Balance: A) Assessing financial position B) Summarizing ledger balances
+        C) Replacing the Balance Sheet D) Calculating gross profit?'
+  - id: kc_error_detection
+    label: Detection of clerical errors
+    atomic: true
+    depends_on:
+    - kc_arithmetical_accuracy
+    tags:
+    - trial_balance
+    - errors
+    - rectification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:TrialBalance][Attr:DetectionLimitations][Trk:PrincipleErrorsUndetected]'
+      parts: 3
+      example_seed: An accountant notices the Trial Balance matches. Analyze why this
+        does not ensure the absence of (i) Errors of Principle, (ii) Complete Omission,
+        and (iii) Compensating Errors.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_arithmetical_accuracy,
+    kc_ledger_balancing, kc_summary_preparation, kc_error_detection. Order them based
+    on dependency: start with arithmetic accuracy and ledger balancing before moving
+    to summary preparation and error limitations.'
+- subtopic_id: st_11_accountancy_006_003
+  parent_topic_id: tp_11_accountancy_006
+  parent_chapter_id: ch_11_accountancy_006
+  class_level: 11
+  subject: Accountancy
+  display_name: 6.3 Preparation of Trial Balance
+  source_pages: []
+  key_concepts:
+  - id: kc_trial_balance_definition
+    label: definition of trial balance
+    atomic: true
+    depends_on: []
+    tags:
+    - fundamentals
+    - basics
+    - accounting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - SAQ
+        - H
+      - - LAQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:TrialBalance][Attr:WorkingPaper][Trk:NotFinalStatement]'
+      parts: 1
+      example_seed: Which of the following best describes the nature of a Trial Balance?
+        (a) A final financial statement (b) A ledger account (c) A summary list of
+        account balances (d) A journal entry.
+  - id: kc_trial_balance_purpose
+    label: purpose and significance
+    atomic: true
+    depends_on:
+    - kc_trial_balance_definition
+    tags:
+    - objectives
+    - accuracy
+    - ledger
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Justify][Ctx:TrialBalance][Attr:ArithmeticAccuracy][Trk:ErrorsPrincipleIgnored]'
+      parts: 2
+      example_seed: Does a balanced Trial Balance guarantee the absolute accuracy
+        of books of accounts? Discuss the types of errors that may still exist.
+  - id: kc_methods_preparation
+    label: methods of preparing trial balance
+    atomic: true
+    depends_on:
+    - kc_trial_balance_definition
+    tags:
+    - methods
+    - balancing
+    - process
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:BalanceMethod][Attr:ContraAccounts][Trk:ProvisionForDepreciationLiability]'
+      parts: 3
+      example_seed: Prepare a Trial Balance from the following ledger balances including
+        Provision for Depreciation and Capital. Justify the treatment of the contra-account.
+  - id: kc_limitations_trial_balance
+    label: limitations of trial balance
+    atomic: true
+    depends_on:
+    - kc_trial_balance_definition
+    tags:
+    - errors
+    - limitations
+    - consistency
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Compare][Ctx:Limitations][Attr:CompensatingErrors][Trk:BalanceStillMatches]'
+      parts: 2
+      example_seed: Analyse how compensating errors or errors of omission can exist
+        even when the Trial Balance is perfectly balanced.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_trial_balance_definition,
+    kc_trial_balance_purpose, kc_methods_preparation, kc_limitations_trial_balance.
+    Ensure conceptual understanding (definition) precedes procedural application (methods),
+    while error identification (limitations) and checking accuracy (purpose) follow.'
+- subtopic_id: st_11_accountancy_006_004
+  parent_topic_id: tp_11_accountancy_006
+  parent_chapter_id: ch_11_accountancy_006
+  class_level: 11
+  subject: Accountancy
+  display_name: 6.4. Significance of Agreement of Trial Balance
+  source_pages: []
+  key_concepts:
+  - id: kc_trial_balance_agreement
+    label: Meaning of trial balance agreement
+    atomic: true
+    depends_on: []
+    tags:
+    - trial_balance
+    - accounting_basics
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:TrialBalance][Attr:ArithmeticalVsAccountingAccuracy][Trk:AgreementNotAbsenceOfErrors]'
+      parts: 1
+      example_seed: Does the agreement of a trial balance guarantee that the books
+        of accounts are free from all types of errors? Explain briefly.
+  - id: kc_limitations_of_trial_balance
+    label: Limitations of trial balance agreement
+    atomic: true
+    depends_on:
+    - kc_trial_balance_agreement
+    tags:
+    - errors
+    - trial_balance
+    - accounting_theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:TrialBalance][Attr:AgreementLimitations][Trk:BalancedDoesNotMeanErrorFree]'
+      parts: 2
+      example_seed: Even when the trial balance agrees, certain errors might persist.
+        Discuss two such categories of errors and explain why they remain undetected.
+  - id: kc_errors_not_affecting_agreement
+    label: Errors not affecting trial balance
+    atomic: true
+    depends_on:
+    - kc_trial_balance_agreement
+    tags:
+    - errors
+    - rectification
+    - accounting_accuracy
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:AccountingCycle][Attr:CompensatingErrors][Trk:EqualityMaintainedByCompensatingError]'
+      parts: 2
+      example_seed: Classify errors into those that affect the trial balance and those
+        that do not. Explain why an error of principle does not impact the trial balance.
+  - id: kc_errors_affecting_agreement
+    label: Errors affecting trial balance agreement
+    atomic: true
+    depends_on:
+    - kc_trial_balance_agreement
+    tags:
+    - errors
+    - rectification
+    - accounting_accuracy
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Evaluate][Ctx:AccountingCycle][Attr:OneSidedErrors][Trk:OneSidedErrorsCauseMismatch]'
+      parts: 3
+      example_seed: A trial balance fails to agree when a specific error is made during
+        posting. Identify and describe three types of one-sided errors that cause
+        such a mismatch.
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: Meaning
+    of trial balance agreement, Limitations of trial balance agreement, and Error
+    classification based on trial balance impact. It is recommended to sequence conceptual
+    understanding of trial balance agreement first, followed by the distinction between
+    errors that affect vs. do not affect the trial balance, and finally, exploring
+    the limitations regarding error detection.'
+- subtopic_id: st_11_accountancy_006_005
+  parent_topic_id: tp_11_accountancy_006
+  parent_chapter_id: ch_11_accountancy_006
+  class_level: 11
+  subject: Accountancy
+  display_name: 6.5 Searching of Errors
+  source_pages: []
+  key_concepts:
+  - id: kc_trial_balance_disagreement
+    label: disagreement of trial balance
+    atomic: true
+    depends_on: []
+    tags:
+    - trial_balance
+    - accounting_errors
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:TrialBalance][Attr:AgreementCriteria][Trk:ErrorsNotAffected]'
+      parts: 1
+      example_seed: 'Which of the following errors is not revealed by the agreement
+        of a Trial Balance: Error of Omission or Error of Casting?'
+  - id: kc_locating_errors_process
+    label: process of locating errors
+    atomic: true
+    depends_on:
+    - kc_trial_balance_disagreement
+    tags:
+    - error_detection
+    - accounting_procedure
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:ErrorDetectionSteps][Attr:ProceduralSequence][Trk:IncorrectOrdering]'
+      parts: 2
+      example_seed: Differentiate between the sequence of checking casting of original
+        books versus ledger postings while locating a missing difference.
+  - id: kc_checking_ledger_balances
+    label: verification of ledger balances
+    atomic: true
+    depends_on:
+    - kc_locating_errors_process
+    tags:
+    - ledger
+    - balancing
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:LedgerAccount][Attr:CastingVsCarryForward][Trk:TotalingError]'
+      parts: 1
+      example_seed: Explain why a correct ledger balance might hide an underlying
+        casting error in the subsidiary book.
+  - id: kc_suspense_account_usage
+    label: use of suspense account
+    atomic: true
+    depends_on:
+    - kc_trial_balance_disagreement
+    tags:
+    - suspense_account
+    - temporary_balance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - VSA
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:SuspenseAccount][Attr:TemporaryClearing][Trk:FinalityTrap]'
+      parts: 3
+      example_seed: Justify why the suspense account is a temporary measure and must
+        be closed once errors are identified.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: kc_trial_balance_disagreement,
+    kc_locating_errors_process, kc_checking_ledger_balances, kc_suspense_account_usage.
+    The flow should proceed logically from identifying disagreement to procedural
+    location of errors, verification of balances, and finally the temporary use of
+    a suspense account.'
+- subtopic_id: st_11_accountancy_006_006
+  parent_topic_id: tp_11_accountancy_006
+  parent_chapter_id: ch_11_accountancy_006
+  class_level: 11
+  subject: Accountancy
+  display_name: 6.6 Rectification of Errors
+  source_pages: []
+  key_concepts:
+  - id: kc_types_of_errors
+    label: Classification of accounting errors
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting
+    - errors
+    - theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:JournalEntry][Attr:PrincipleVsOmission][Trk:TrialBalanceImpact]'
+      parts: 2
+      example_seed: Distinguish between an error of principle and an error of omission.
+        Why does an error of principle not affect the Trial Balance?
+  - id: kc_errors_not_affecting_tb
+    label: Errors not affecting trial balance
+    atomic: true
+    depends_on:
+    - kc_types_of_errors
+    tags:
+    - trial_balance
+    - errors
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:TrialBalance][Attr:CompensatingErrors][Trk:NoSuspenseRequired]'
+      parts: 1
+      example_seed: Why should a Suspense Account not be opened for compensating errors?
+        Analyze the effect on the Trial Balance.
+  - id: kc_errors_affecting_tb
+    label: Errors affecting trial balance
+    atomic: true
+    depends_on:
+    - kc_types_of_errors
+    tags:
+    - trial_balance
+    - errors
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Identify][Ctx:LedgerPost][Attr:SingleSidedErrors][Trk:MistakenAllEncompassing]'
+      parts: 1
+      example_seed: Which of the following errors affects only the debit side of an
+        account and thus requires a Suspense Account?
+  - id: kc_suspense_account
+    label: Use of suspense account
+    atomic: true
+    depends_on:
+    - kc_errors_affecting_tb
+    tags:
+    - suspense_account
+    - rectification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:SuspenseAcct][Attr:MultipleErrors][Trk:FinalZeroBalance]'
+      parts: 3
+      example_seed: Journalize the following errors and prepare a Suspense Account
+        to locate the final difference.
+  - id: kc_rectification_entries
+    label: Journal entry rectification process
+    atomic: true
+    depends_on:
+    - kc_errors_not_affecting_tb
+    - kc_suspense_account
+    tags:
+    - journal
+    - rectification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Rectify][Ctx:LedgerPosting][Attr:IncorrectLedgerAmount][Trk:RectificationVsCorrectEntry]'
+      parts: 2
+      example_seed: Pass the necessary rectification entries for the following errors
+        identified after the posting stage.
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: Classification
+    of accounting errors, Errors not affecting trial balance, Errors affecting trial
+    balance, Use of suspense account, Journal entry rectification process. Ensure
+    a logical flow from error identification to rectification, concluding with the
+    suspense account reconciliation.'
+- subtopic_id: st_11_accountancy_007_001
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.1 Depreciation
+  source_pages: []
+  key_concepts:
+  - id: kc_definition_of_depreciation
+    label: Definition of Depreciation
+    atomic: true
+    depends_on: []
+    tags:
+    - theory
+    - depreciation
+    - accounting_principles
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - M
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AssetValueLoss][Attr:TangibleVersusMarket][Trk:ExcludeMarketFluct]'
+      parts: 1
+      example_seed: 'Which of the following is considered ''Depreciation'' in accounting:
+        A) Fall in market value of land B) Physical wear and tear of a machine C)
+        Inflation affecting asset cost D) Permanent loss in value of intangible assets?'
+  - id: kc_causes_of_depreciation
+    label: Causes of Depreciation
+    atomic: true
+    depends_on:
+    - kc_definition_of_depreciation
+    tags:
+    - theory
+    - causes
+    - assets
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:AssetDiscard][Attr:ObsolescenceVsUsage][Trk:CategorizeTechRedundancy]'
+      parts: 2
+      example_seed: Differentiate between 'Wear and Tear' and 'Obsolescence'. Categorize
+        the introduction of a more efficient robotic arm in a factory as which cause
+        of depreciation.
+  - id: kc_need_for_depreciation
+    label: Need for Depreciation
+    atomic: true
+    depends_on:
+    - kc_definition_of_depreciation
+    tags:
+    - theory
+    - financial_statements
+    - matching_principle
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:FinancialReporting][Attr:MatchingConcept][Trk:RevenueExpenseLink]'
+      parts: 3
+      example_seed: Justify why depreciation is provided as a charge against profit
+        even if the asset value is not being replaced immediately, focusing on the
+        Accrual Principle.
+  - id: kc_factors_affecting_depreciation
+    label: Factors Affecting Depreciation Amount
+    atomic: true
+    depends_on:
+    - kc_definition_of_depreciation
+    tags:
+    - calculation
+    - cost_determination
+    - residual_value
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:DepreciationSchedule][Attr:ResidualValueEstimates][Trk:ProspectiveAdjustmentOnly]'
+      parts: 2
+      example_seed: An asset cost Rs 1,00,000 with a 10-year life. If after 3 years,
+        the residual value estimate is changed from Rs 10,000 to Rs 5,000, calculate
+        the new annual depreciation.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: Definition
+    of Depreciation, Causes of Depreciation, Need for Depreciation, Factors Affecting
+    Depreciation Amount. Concepts should be introduced in the order of Definition,
+    followed by Causes and Need (linked to Definition), and finally Factors (Application/Numerical).'
+- subtopic_id: st_11_accountancy_007_002
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.2 Depreciation and Other Similar Terms
+  source_pages: []
+  key_concepts:
+  - id: kc_depreciation_definition
+    label: definition of depreciation
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - accounting_principles
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:FixedAssets][Attr:MarketFluctuationsvsUsage][Trk:ExcludeLandExcludeResale]'
+      parts: 1
+      example_seed: Why is the gradual decline in the market value of land not considered
+        depreciation under accounting standards?
+  - id: kc_depreciation_vs_amortization
+    label: depreciation versus amortization
+    atomic: true
+    depends_on:
+    - kc_depreciation_definition
+    tags:
+    - comparisons
+    - valuation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:IntangibleAssets][Attr:GoodwillPatents][Trk:TangibilityConstraint]'
+      parts: 1
+      example_seed: Differentiate between depreciation and amortization, specifically
+        regarding the nature of assets to which they apply.
+  - id: kc_depreciation_vs_depletion
+    label: depreciation versus depletion
+    atomic: true
+    depends_on:
+    - kc_depreciation_definition
+    tags:
+    - comparisons
+    - natural_resources
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - SA
+        - H
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:WastingAssets][Attr:MiningRights][Trk:ResourceExhaustionVsWearAndTear]'
+      parts: 1
+      example_seed: 'The process of allocating the cost of an oil well over its production
+        life is called: A) Depreciation B) Depletion C) Amortization D) Obsolescence'
+  - id: kc_depreciation_vs_obsolescence
+    label: depreciation versus obsolescence
+    atomic: true
+    depends_on:
+    - kc_depreciation_definition
+    tags:
+    - comparisons
+    - asset_valuation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - VSA
+        - M
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:AssetValueLoss][Attr:InnovationvsUsage][Trk:ExternalVsInternalFactors]'
+      parts: 2
+      example_seed: Distinguish between depreciation and obsolescence. How does technological
+        advancement impact an asset's book value compared to its physical wear and
+        tear?
+  - id: kc_depreciation_vs_repairs
+    label: depreciation versus repairs and renewals
+    atomic: true
+    depends_on:
+    - kc_depreciation_definition
+    tags:
+    - maintenance
+    - accounting_treatment
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:Expenditure][Attr:RevenuevsCapital][Trk:MaintenanceVsExhaustion]'
+      parts: 2
+      example_seed: Why is routine repair expenditure treated as a revenue expense
+        while depreciation is treated as a systemic allocation of capital cost?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: definition
+    of depreciation, depreciation versus amortization, depreciation versus depletion,
+    depreciation versus obsolescence, depreciation versus repairs and renewals. Order
+    the definition first as it is a foundational dependency, followed by comparative
+    analyses.'
+- subtopic_id: st_11_accountancy_007_003
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.3 Causes of Depreciation
+  source_pages: []
+  key_concepts:
+  - id: kc_wear_and_tear
+    label: Physical wear and tear
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - physical_causes
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AssetDepreciation][Attr:MarketPriceVsUsage][Trk:UsageNotMarketValue]'
+      parts: 1
+      example_seed: 'Which of the following causes of a decrease in asset value is
+        classified as depreciation: decrease due to market demand or decrease due
+        to physical wear and tear?'
+  - id: kc_effluxion_of_time
+    label: Effluxion of time
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - time_factor
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:DepreciationCauses][Attr:IdleAssetLoss][Trk:PassageVsUsage]'
+      parts: 1
+      example_seed: Explain why an asset may be considered depreciated even if it
+        remains idle throughout the financial year.
+  - id: kc_obsolescence
+    label: Obsolescence of assets
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - obsolescence
+    - technology
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:AssetViability][Attr:TechObsolescence][Trk:FunctionalVsTechViability]'
+      parts: 2
+      example_seed: A company possesses a machine that is in perfect working condition
+        but is replaced due to new technology. Examine why this loss is treated as
+        depreciation and distinguish it from physical wear and tear.
+  - id: kc_accident_damage
+    label: Accidental asset damage
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - accidents
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Define][Ctx:DepreciationNature][Attr:AccidentalLoss][Trk:GradualVsAbrupt]'
+      parts: 1
+      example_seed: Why is a loss incurred due to a fire or accident not considered
+        part of normal depreciation?
+  - id: kc_depletion
+    label: Depletion of natural resources
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - extraction
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:ResourceAccounting][Attr:DepletionVsDepreciation][Trk:ExtractionVsWear]'
+      parts: 1
+      example_seed: Differentiate between the terms 'depletion' and 'depreciation'
+        in the context of business assets and natural resources.
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: kc_wear_and_tear,
+    kc_effluxion_of_time, kc_obsolescence, kc_accident_damage, kc_depletion. No specific
+    ordering is required as all concepts are atomic and independent; however, transitioning
+    from internal physical causes to external obsolescence and finally to specific
+    extraction contexts (depletion) provides a logical pedagogical flow.'
+- subtopic_id: st_11_accountancy_007_004
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.4 Need for Depreciation
+  source_pages: []
+  key_concepts:
+  - id: kc_depreciation_definition
+    label: meaning of depreciation
+    atomic: true
+    depends_on: []
+    tags:
+    - accounting_concepts
+    - depreciation_theory
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - H
+        - MCQ
+      - - H
+        - SA
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AssetValuation][Attr:LandVsMachinery][Trk:NonDepreciableAssets]'
+      parts: 1
+      example_seed: Why is depreciation not charged on land? Distinguish it from market
+        value fluctuations.
+  - id: kc_matching_principle
+    label: application of matching principle
+    atomic: true
+    depends_on:
+    - kc_depreciation_definition
+    tags:
+    - accounting_principles
+    - expense_recognition
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:ProfitLoss][Attr:MatchingPrinciple][Trk:AllocationNotLoss]'
+      parts: 2
+      example_seed: Explain why depreciation is a matching principle application rather
+        than a mere loss. How does it relate capital expenditure to revenue?
+  - id: kc_true_financial_position
+    label: ascertaining true financial position
+    atomic: true
+    depends_on:
+    - kc_matching_principle
+    tags:
+    - financial_reporting
+    - asset_valuation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - H
+        - MCQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: M
+      aaak: '[Act:Assess][Ctx:BalanceSheet][Attr:OverstatedAssets][Trk:ProfitInflationTrap]'
+      parts: 2
+      example_seed: Assess the impact on net profit and asset values if a firm decides
+        not to provide for depreciation in the current year.
+  - id: kc_asset_replacement
+    label: provision for asset replacement
+    atomic: true
+    depends_on: []
+    tags:
+    - capital_expenditure
+    - asset_management
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:ProvisionPolicy][Attr:CashFundingVsBookkeeping][Trk:ProvisionNotFunding]'
+      parts: 1
+      example_seed: Does the creation of a provision for depreciation ensure cash
+        availability for buying a new asset? Select the correct rationale.
+  - id: kc_legal_compliance
+    label: compliance with legal requirements
+    atomic: true
+    depends_on: []
+    tags:
+    - legal_provisions
+    - companies_act
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - H
+        - MCQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:State][Ctx:CompaniesAct][Attr:CapitalDistribution][Trk:MandatoryCompliance]'
+      parts: 1
+      example_seed: Why does the Companies Act mandate charging depreciation before
+        declaring dividends?
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: (Theoretical/Conceptual:
+    Depreciation Meaning & Matching, Reporting Accuracy: Financial Position, and Compliance/Capital
+    Management: Replacement & Legal). Start with depreciation definition and matching
+    principles before moving to financial statement impacts, and treat asset replacement
+    vs legal compliance as independent functional applications.'
+- subtopic_id: st_11_accountancy_007_005
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.5 Factors Affecting the Amount of Depreciation
+  source_pages: []
+  key_concepts:
+  - id: kc_cost_of_asset
+    label: Total cost of asset
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - valuation
+    - acquisition_cost
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:AssetAcquisition][Attr:InstallationFreightCharges][Trk:IgnoreInvoiceOnly]'
+      parts: 2
+      example_seed: A machine was purchased for Rs 5,00,000. Additionally, Rs 50,000
+        was paid for freight and Rs 20,000 for installation. Calculate the total cost
+        of the asset for depreciation purposes.
+  - id: kc_estimated_useful_life
+    label: Estimated useful life
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - asset_duration
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - SAQ
+        - H
+      - - LAQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:AssetLifespan][Attr:TechnologicalObsolescence][Trk:PhysicalVsUsefulLife]'
+      parts: 1
+      example_seed: Why is the estimated useful life of a computer system often shorter
+        than its physical life?
+  - id: kc_estimated_scrap_value
+    label: Estimated scrap value
+    atomic: true
+    depends_on:
+    - kc_cost_of_asset
+    tags:
+    - depreciation
+    - residual_value
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:DepreciationBase][Attr:ResidualValueDeduction][Trk:NonZeroAssumption]'
+      parts: 1
+      example_seed: If an asset costs Rs 10,00,000 and has a residual value of Rs
+        50,000, how does the inclusion of residual value impact the annual depreciation
+        amount compared to assuming a zero residual value?
+  - id: kc_depreciation_determination
+    label: Determination of depreciation amount
+    atomic: false
+    depends_on:
+    - kc_cost_of_asset
+    - kc_estimated_useful_life
+    - kc_estimated_scrap_value
+    tags:
+    - depreciation
+    - calculation
+    - accounting_principles
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:CapitalExpenditureEffect][Attr:NetBookValueAdjustment][Trk:PostCAPEXCalculation]'
+      parts: 3
+      example_seed: Analyze how a major renovation costing Rs 2,00,000 performed in
+        the third year of an asset's life affects the subsequent annual depreciation
+        charge under the straight-line method.
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: Total
+    cost of asset, Estimated useful life, Estimated scrap value, Determination of
+    depreciation amount. It is recommended to follow the logical sequence from cost
+    components to residual value adjustments before applying the aggregate depreciation
+    determination calculation.'
+- subtopic_id: st_11_accountancy_007_006
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.6 Methods of Calculating Depreciation Amount
+  source_pages: []
+  key_concepts:
+  - id: kc_straight_line_method
+    label: Straight Line Method
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - methods
+    - fixed_installment
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:Depreciation][Attr:ResidualValue][Trk:IgnoreSalvageValue]'
+      parts: 1
+      example_seed: A machine costs Rs 1,00,000 with a scrap value of Rs 10,000 and
+        a 5-year life. Calculate the annual depreciation under SLM.
+  - id: kc_written_down_value_method
+    label: Written Down Value Method
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - methods
+    - diminishing_balance
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:DiminishingBalance][Attr:ReducedBookValue][Trk:FixedCostError]'
+      parts: 2
+      example_seed: Distinguish between SLM and WDV methods. Why does the depreciation
+        amount decrease every year under WDV?
+  - id: kc_depreciation_calculation_factors
+    label: Factors affecting depreciation calculation
+    atomic: true
+    depends_on: []
+    tags:
+    - cost
+    - salvage_value
+    - useful_life
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Explain][Ctx:AssetLife][Attr:UsefulLife][Trk:PhysicalLifeConfusion]'
+      parts: 1
+      example_seed: 'Which factor is most critical for calculating the depreciable
+        amount: physical life or useful life?'
+  - id: kc_method_suitability
+    label: Suitability of depreciation methods
+    atomic: true
+    depends_on:
+    - kc_straight_line_method
+    - kc_written_down_value_method
+    tags:
+    - choice
+    - accounting_policy
+    - management_decision
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:MethodChoice][Attr:AssetUtility][Trk:EaseVsUtilityBias]'
+      parts: 2
+      example_seed: Why is the Written Down Value method preferred for assets that
+        lose utility significantly in early years?
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: Straight
+    Line Method, Written Down Value Method, Factors affecting depreciation calculation,
+    Suitability of depreciation methods. Sequencing should begin with individual calculation
+    methods (SLM/WDV) and key influencing factors before advancing to the evaluative
+    analysis of method suitability.'
+- subtopic_id: st_11_accountancy_007_007
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: '7.7 Straight Line Method and Written Down Method: A Comparative Analysis'
+  source_pages: []
+  key_concepts:
+  - id: kc_slm_definition
+    label: Straight Line Method Concept
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - methods
+    - slm
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:Depreciation][Attr:MidYearPurchase][Trk:ProportionalApportionment]'
+      parts: 2
+      example_seed: An asset purchased on Oct 1 for Rs 1,00,000 with a 5-year life
+        and no scrap value. Calculate the depreciation for the first two years under
+        SLM.
+  - id: kc_wdv_definition
+    label: Written Down Value Method Concept
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - methods
+    - wdv
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:DiminishingBalance][Attr:BookValueApplication][Trk:AccumulatedDepreciationForget]'
+      parts: 3
+      example_seed: Why does the WDV method result in an exponentially declining charge?
+        Explain the calculation logic using a machine cost of 2 Lakhs and a 10% rate
+        for 3 years.
+  - id: kc_depreciation_base
+    label: Depreciation Calculation Base
+    atomic: true
+    depends_on:
+    - kc_slm_definition
+    - kc_wdv_definition
+    tags:
+    - calculation
+    - depreciation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Explain][Ctx:AssetCost][Attr:InstallationExpense][Trk:IgnoringInstallationCost]'
+      parts: 1
+      example_seed: Which component should be added to the invoice price to determine
+        the total depreciable base of a machine?
+  - id: kc_method_comparison
+    label: Comparative Analysis of Depreciation Methods
+    atomic: true
+    depends_on:
+    - kc_slm_definition
+    - kc_wdv_definition
+    tags:
+    - analysis
+    - comparison
+    - depreciation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Justify][Ctx:FinancialPolicy][Attr:TaxImplication][Trk:PolicyOverCalculation]'
+      parts: 2
+      example_seed: Evaluate why a firm might prefer WDV over SLM for tax purposes
+        even if the asset provides uniform service throughout its life.
+  - id: kc_suitability_criteria
+    label: Suitability of Depreciation Methods
+    atomic: true
+    depends_on:
+    - kc_method_comparison
+    tags:
+    - decision_making
+    - depreciation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Compare][Ctx:AssetNature][Attr:MaintenanceCostTrend][Trk:MaintenanceUtilityLink]'
+      parts: 2
+      example_seed: Why is the WDV method more suitable for assets like vehicles that
+        incur high repair costs in later years compared to the SLM?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: Straight
+    Line Method Concept, Written Down Value Method Concept, Depreciation Calculation
+    Base, Comparative Analysis of Depreciation Methods, Suitability of Depreciation
+    Methods. Adjacency: Ensure the definition concepts are presented prior to the
+    Comparative Analysis, and the Suitability criteria should follow the analysis.'
+- subtopic_id: st_11_accountancy_007_008
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.8 Methods of Recording Depreciation
+  source_pages: []
+  key_concepts:
+  - id: kc_depreciation_asset_account
+    label: Depreciation charged to asset account
+    atomic: true
+    depends_on: []
+    tags:
+    - depreciation
+    - asset_account
+    - journal_entry
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:AssetAccount][Attr:MidYearPurchase][Trk:ProportionalChargeOmission]'
+      parts: 2
+      example_seed: An asset is bought on Oct 1st for 100000. Calculate depreciation
+        for the first year if the rate is 10% p.a. on a straight-line basis.
+  - id: kc_provision_for_depreciation
+    label: Provision for depreciation account method
+    atomic: true
+    depends_on:
+    - kc_depreciation_asset_account
+    tags:
+    - depreciation
+    - provisions
+    - accounting_methods
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:ProvisionForDepreciation][Attr:DisposalOfAsset][Trk:WrongDeductionAccount]'
+      parts: 3
+      example_seed: How does the sale of an asset impact the Asset account and the
+        Provision for Depreciation account when the asset is maintained at original
+        cost?
+  - id: kc_accumulated_depreciation_balance
+    label: Accumulated depreciation account balance
+    atomic: true
+    depends_on:
+    - kc_provision_for_depreciation
+    tags:
+    - balance_sheet
+    - accumulated_depreciation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:LedgerBalance][Attr:ContraAsset][Trk:LiabilityClassification]'
+      parts: 1
+      example_seed: 'Which of the following is true regarding the balance of an Accumulated
+        Depreciation account: Is it a liability or a contra-asset account?'
+  - id: kc_asset_at_original_cost
+    label: Showing asset at original cost
+    atomic: true
+    depends_on:
+    - kc_provision_for_depreciation
+    tags:
+    - asset_reporting
+    - original_cost
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Prepare][Ctx:AssetAccount][Attr:CapitalAdditions][Trk:UpdatingStaticAssetValue]'
+      parts: 2
+      example_seed: If an existing machine is upgraded with a major capital addition,
+        how should it be recorded in the Asset account when using the original cost
+        method?
+  notes_for_planner: 'This subtopic supports up to 4 distinct question lines: Depreciation
+    charged to asset account, Provision for depreciation account method, Accumulated
+    depreciation account balance, Showing asset at original cost. Logical flow follows
+    the transition from direct reduction to the provision method, then addressing
+    balance sheet presentation.'
+- subtopic_id: st_11_accountancy_007_009
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.9 Disposal of Asset
+  source_pages: []
+  key_concepts:
+  - id: kc_disposal_procedure
+    label: Asset disposal accounting process
+    atomic: true
+    depends_on: []
+    tags:
+    - disposal
+    - asset_accounting
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Distinguish][Ctx:AssetDisposalAccount][Attr:OriginalCostVsWDV][Trk:IncorrectTransferValue]'
+      parts: 1
+      example_seed: 'When transferring an asset to the Asset Disposal Account, which
+        value is typically moved to the disposal ledger: Original Cost or Written
+        Down Value?'
+  - id: kc_depreciation_upto_date
+    label: Depreciation calculation until disposal
+    atomic: true
+    depends_on:
+    - kc_disposal_procedure
+    tags:
+    - depreciation
+    - calculation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: H
+      aaak: '[Act:Calculate][Ctx:DisposalProcess][Attr:PartYearDepreciation][Trk:IgnoreFullYearFallacy]'
+      parts: 2
+      example_seed: An asset purchased for Rs 1,00,000 on April 1 is sold on September
+        30. Calculate the depreciation to be charged before disposal if the rate is
+        10% p.a.
+  - id: kc_book_value_determination
+    label: Calculating asset book value
+    atomic: true
+    depends_on:
+    - kc_depreciation_upto_date
+    tags:
+    - book_value
+    - valuation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Short Answer
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Define][Ctx:AssetDisposal][Attr:BookValueCalculation][Trk:CostVsWDVConfusion]'
+      parts: 1
+      example_seed: The book value of an asset on the date of sale is defined as the
+        Original Cost minus what?
+  - id: kc_profit_loss_disposal
+    label: Profit or loss on disposal
+    atomic: true
+    depends_on:
+    - kc_book_value_determination
+    tags:
+    - profit
+    - loss
+    - disposal
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:AssetDisposalAccount][Attr:BalanceLedgerEffect][Trk:DebitLossCreditProfit]'
+      parts: 2
+      example_seed: If the Asset Disposal Account shows a credit balance of Rs 5,000
+        after all entries, does this indicate a profit or loss on the sale of the
+        asset?
+  - id: kc_asset_disposal_account
+    label: Asset disposal account preparation
+    atomic: true
+    depends_on:
+    - kc_profit_loss_disposal
+    tags:
+    - accounting_entries
+    - ledger
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:AssetDisposalAccount][Attr:ProvisionTransfer][Trk:DirectAssetAdjustmentError]'
+      parts: 3
+      example_seed: Pass the necessary journal entries to transfer an asset to the
+        Asset Disposal Account when a separate Provision for Depreciation account
+        is maintained.
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: {Asset
+    disposal accounting process, Depreciation calculation until disposal, Calculating
+    asset book value, Profit or loss on disposal, Asset disposal account preparation}.
+    Maintain dependency order: Disposal process -> Depreciation -> Book Value -> P&L
+    -> Account Ledger.'
+- subtopic_id: st_11_accountancy_007_010
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.10 Effect of any Addition or Extension to the Existing Asset
+  source_pages: []
+  key_concepts:
+  - id: kc_capital_expenditure_recognition
+    label: Recognition of capital expenditure
+    atomic: true
+    depends_on: []
+    tags:
+    - capital
+    - expenditure
+    - accounting_principles
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:FixedAssets][Attr:RevenueRepairsVsAddition][Trk:ProductiveCapacityRestoration]'
+      parts: 2
+      example_seed: Distinguish between a capital addition and a revenue repair in
+        terms of its impact on the machine's capacity versus its efficiency.
+  - id: kc_depreciation_on_additions
+    label: Depreciation on asset additions
+    atomic: true
+    depends_on:
+    - kc_capital_expenditure_recognition
+    tags:
+    - depreciation
+    - calculation
+    - additions
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Calculate][Ctx:AssetAccount][Attr:MidYearAddition][Trk:FullYearVsTimeWeighting]'
+      parts: 2
+      example_seed: A machine was bought on Jan 1st and an extension was added on
+        July 1st. Calculate the depreciation for both components at year-end.
+  - id: kc_asset_cost_adjustment
+    label: Adjustment of asset book value
+    atomic: true
+    depends_on:
+    - kc_capital_expenditure_recognition
+    tags:
+    - asset
+    - book_value
+    - accounting_treatment
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:DepreciationSchedule][Attr:RevisedCostBase][Trk:OriginalCostVersusAdjustedBookValue]'
+      parts: 3
+      example_seed: After a major addition to an existing plant, analyze why the depreciation
+        expense must be recalculated on the adjusted book value instead of the historical
+        cost.
+  - id: kc_pro_rata_depreciation
+    label: Pro rata depreciation calculation
+    atomic: true
+    depends_on:
+    - kc_depreciation_on_additions
+    tags:
+    - time_apportionment
+    - depreciation
+    - calculation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - MCQ
+        - E
+    modulation_recipes:
+    - bloom: Apply
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Construct][Ctx:AssetLedger][Attr:MultipleAdditions][Trk:ProRataTimeBlockDistinction]'
+      parts: 4
+      example_seed: Prepare an asset account showing two separate additions made at
+        different intervals, calculating depreciation for each on a pro-rata basis.
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: Recognition
+    of capital expenditure, Depreciation on asset additions, Pro rata depreciation
+    calculation. Start with the identification of capital vs revenue items, then proceed
+    to the time-apportionment calculation for additions, and finally conclude with
+    complex asset ledger construction involving multiple time-blocks.'
+- subtopic_id: st_11_accountancy_007_011
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.11 Provisions
+  source_pages: []
+  key_concepts:
+  - id: kc_provision_definition
+    label: Definition of accounting provisions
+    atomic: true
+    depends_on: []
+    tags:
+    - provisions
+    - accounting_theory
+    - principles
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Explain][Ctx:ProvisionAccounting][Attr:UncertainLiability][Trk:ExistingVsfutureLoss]'
+      parts: 1
+      example_seed: Differentiate between a provision and a contingent liability with
+        reference to the certainty of amount.
+  - id: kc_purpose_of_provisions
+    label: Purpose of creating provisions
+    atomic: true
+    depends_on:
+    - kc_provision_definition
+    tags:
+    - provisions
+    - accounting_objective
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - VSA
+        - M
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Remember][Ctx:AccountingPrinciples][Attr:PrudencePrinciple][Trk:NotTaxEvasion]'
+      parts: 1
+      example_seed: Which principle justifies the creation of a provision for doubtful
+        debts?
+  - id: kc_provision_creation_process
+    label: Process of creating provisions
+    atomic: true
+    depends_on:
+    - kc_provision_definition
+    tags:
+    - provisions
+    - accounting_entries
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Examine][Ctx:ProfitAndLoss][Attr:ChargeVsProfitAvailability][Trk:IgnoreLossAvailability]'
+      parts: 2
+      example_seed: Analyze why a provision must be created even if the business incurs
+        a net loss for the year.
+  - id: kc_provision_vs_reserve
+    label: Distinction between provisions and reserves
+    atomic: true
+    depends_on:
+    - kc_provision_definition
+    tags:
+    - provisions
+    - reserves
+    - classification
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Compare][Ctx:AccountingClassification][Attr:ChargeVsAppropriation][Trk:DistinguishTerms]'
+      parts: 1
+      example_seed: Distinguish between provisions and reserves based on their impact
+        on profit calculation.
+  - id: kc_examples_of_provisions
+    label: Examples of common provisions
+    atomic: true
+    depends_on:
+    - kc_provision_definition
+    tags:
+    - provisions
+    - application
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - LA
+        - E
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: M
+      aaak: '[Act:Identify][Ctx:FinancialStatements][Attr:ProvisionExamples][Trk:ExcludeProposedDividend]'
+      parts: 1
+      example_seed: Which of the following is not a provision but an appropriation
+        of profit?
+  notes_for_planner: 'This subtopic supports up to 5 distinct question lines: kc_provision_definition,
+    kc_purpose_of_provisions, kc_provision_creation_process, kc_provision_vs_reserve,
+    kc_examples_of_provisions. The definition and purpose should be foundational,
+    followed by the distinction between reserves and provisions, and concluding with
+    application-based examples and process analysis.'
+- subtopic_id: st_11_accountancy_007_012
+  parent_topic_id: tp_11_accountancy_007
+  parent_chapter_id: ch_11_accountancy_007
+  class_level: 11
+  subject: Accountancy
+  display_name: 7.12 Reserves
+  source_pages: []
+  key_concepts:
+  - id: kc_meaning_of_reserves
+    label: Meaning of reserves
+    atomic: true
+    depends_on: []
+    tags:
+    - reserves
+    - accounting_basics
+    - profit_appropriation
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      forbidden_combos:
+      - - MCQ
+        - H
+      - - Descriptive
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      difficulty_calibration: E
+      aaak: '[Act:Distinguish][Ctx:ProfitAppropriation][Attr:ReserveDefinition][Trk:ConfuseWithProvision]'
+      parts: 1
+      example_seed: Distinguish between a reserve and a provision in terms of its
+        nature as a charge or appropriation.
+  - id: kc_purpose_of_reserves
+    label: Purpose of maintaining reserves
+    atomic: true
+    depends_on:
+    - kc_meaning_of_reserves
+    tags:
+    - reserves
+    - financial_strength
+    - future_contingencies
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      difficulty_calibration: E
+      aaak: '[Act:Identify][Ctx:AccountingNature][Attr:LiquidityMyth][Trk:ReservesNotCash]'
+      parts: 1
+      example_seed: Which of the following is true regarding reserves? (a) Reserves
+        represent liquid cash, (b) Reserves are an allocation of profit, (c) Reserves
+        must be invested in securities, (d) Reserves are charges against profit.
+  - id: kc_revenue_vs_capital_reserve
+    label: Revenue versus capital reserves
+    atomic: true
+    depends_on:
+    - kc_meaning_of_reserves
+    tags:
+    - reserves
+    - classification
+    - profit_types
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Compare][Ctx:ProfitClassification][Attr:SourceOrigin][Trk:NonRecurringProfits]'
+      parts: 2
+      example_seed: Differentiate between revenue and capital reserves. Explain why
+        profit on the sale of a fixed asset cannot be credited to a general revenue
+        reserve.
+  - id: kc_general_vs_specific_reserve
+    label: General versus specific reserves
+    atomic: true
+    depends_on:
+    - kc_meaning_of_reserves
+    tags:
+    - reserves
+    - classification
+    - accounting_policy
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - MCQ
+        - H
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      difficulty_calibration: M
+      aaak: '[Act:Examine][Ctx:UsageConstraint][Attr:GeneralReserveUsage][Trk:SpecificReserveRestriction]'
+      parts: 1
+      example_seed: Can a company use a Workmen's Compensation Fund for paying regular
+        dividends? Justify your answer.
+  - id: kc_distinction_provision_reserve
+    label: Distinction between provision and reserve
+    atomic: true
+    depends_on:
+    - kc_meaning_of_reserves
+    tags:
+    - provisions
+    - reserves
+    - comparative_analysis
+    supports:
+      question_types:
+      - MCQ
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      difficulty_calibration: H
+      aaak: '[Act:Assess][Ctx:FinancialReporting][Attr:ChargeVsAppropriation][Trk:IgnorePlacementRules]'
+      parts: 3
+      example_seed: 'Compare provisions and reserves based on: (1) Purpose, (2) Impact
+        on Net Profit, and (3) Presentation in Financial Statements.'
+  notes_for_planner: 'This subtopic supports up to 3 distinct question lines: Meaning/Purpose,
+    Classification (Revenue/Capital/General/Specific), and Comparative Analysis (Provision
+    vs Reserve). Start with the conceptual definition of reserves, move to classification
+    logic, and conclude with the critical distinction between provisions and reserves.'

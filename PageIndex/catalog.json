@@ -1,0 +1,139 @@
+[
+  {
+    "id": "class_12_accountancy_question_bank_67-S-1-Accountancy",
+    "class_name": "12",
+    "subject": "Accountancy",
+    "chapter_number": "0",
+    "chapter_title": "Question Papers",
+    "content_kind": "question_bank",
+    "book_name": "NCERT class 12 accountancy chapter 0 Question Papers.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "4.1 Dissolution of Partnership",
+      "4.2 Dissolution of a Firm",
+      "4.3 Settlement of Accounts",
+      "4.4 Accounting Treatment"
+    ],
+    "pdf_path": "data\\Class 12\\Accountancy\\QuestionPapers\\67-S-1-Accountancy.pdf",
+    "tree_path": "trees\\NCERT class 12 accountancy chapter 0 Question Papers.json",
+    "image_dir": "images\\class_12_accountancy_question_bank_67-S-1-Accountancy",
+    "description": "This chapter provides a comprehensive collection of practice examination questions covering accounting for partnership firms and companies, financial statement analysis, and the application of spreadsheet functions in computerized accounting."
+  },
+  {
+    "id": "class_12_accountancy_question_bank_67-S-2-Accountancy",
+    "class_name": "12",
+    "subject": "Accountancy",
+    "chapter_number": "0",
+    "chapter_title": "Question Papers",
+    "content_kind": "question_bank",
+    "book_name": "NCERT class 12 accountancy chapter 0 Question Papers.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "4.1 Dissolution of Partnership",
+      "4.2 Dissolution of a Firm",
+      "4.3 Settlement of Accounts",
+      "4.4 Accounting Treatment"
+    ],
+    "pdf_path": "data\\Class 12\\Accountancy\\QuestionPapers\\67-S-2-Accountancy.pdf",
+    "tree_path": "trees\\NCERT class 12 accountancy chapter 0 Question Papers.json",
+    "image_dir": "images\\class_12_accountancy_question_bank_67-S-2-Accountancy",
+    "description": "This chapter provides a collection of practice question papers covering key topics such as accounting for partnership firms, analysis of financial statements, and computerized accounting."
+  },
+  {
+    "id": "class_12_accountancy_textbook_prose_leac101",
+    "class_name": "12",
+    "subject": "Accountancy",
+    "chapter_number": "1",
+    "chapter_title": "Accounting for Partnership Basic Concepts",
+    "content_kind": "textbook_prose",
+    "book_name": "NCERT class 12 accountancy chapter 1 Accounting for Partnership Basic Concepts.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "1.1 Nature of Partnership",
+      "1.2 Partnership Deed",
+      "1.3 Special Aspects of Partnership Accounts",
+      "1.4 Maintenance of Capital Accounts of Partners",
+      "1.5 Distribution of Profit among Partners",
+      "1.6 Guarantee of Profit to a Partner",
+      "1.7 Past Adjustments"
+    ],
+    "pdf_path": "data\\Class 12\\Accountancy\\TextBooks\\1.Accounting for Partnership Basic Concepts\\leac101.pdf",
+    "tree_path": "trees\\NCERT class 12 accountancy chapter 1 Accounting for Partnership Basic Concepts.json",
+    "image_dir": "images\\class_12_accountancy_textbook_prose_leac101",
+    "description": "This chapter covers the fundamental concepts of partnership accounting, focusing on the partnership deed, the maintenance of partners' capital accounts, and the distribution of profits through appropriation accounts and adjustments."
+  },
+  {
+    "id": "class_12_accountancy_textbook_prose_leac206",
+    "class_name": "12",
+    "subject": "Accountancy",
+    "chapter_number": "10",
+    "chapter_title": "Cash Flow Statement",
+    "content_kind": "textbook_prose",
+    "book_name": "NCERT class 12 accountancy chapter 10 Cash Flow Statement.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "6.1 Objectives of Cash Flow Statement",
+      "6.2 Benefits of Cash Flow Statement",
+      "6.3 Cash and Cash Equivalents",
+      "6.4 Cash Flows",
+      "6.5 Classification of Activities for the Preparation of Cash Flow Statement",
+      "6.6 Ascertaining Cash Flow from Operating Activities",
+      "6.7 Ascertainment of Cash Flow from Investing and Financing Activities",
+      "6.8 Preparation of Cash Flow Statement"
+    ],
+    "pdf_path": "data\\Class 12\\Accountancy\\TextBooks\\10.Cash Flow Statement\\leac206.pdf",
+    "tree_path": "trees\\NCERT class 12 accountancy chapter 10 Cash Flow Statement.json",
+    "image_dir": "images\\class_12_accountancy_textbook_prose_leac206",
+    "description": "This chapter explains the preparation of a Cash Flow Statement by detailing the classification of cash flows into operating, investing, and financing activities."
+  },
+  {
+    "id": "class_12_accountancy_textbook_prose_leac102",
+    "class_name": "12",
+    "subject": "Accountancy",
+    "chapter_number": "2",
+    "chapter_title": "Reconstitution of a Partnership Firm – Admission of a Partner",
+    "content_kind": "textbook_prose",
+    "book_name": "NCERT class 12 accountancy chapter 2 Reconstitution of a Partnership Firm – Admission of a Partner.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "2.1 Modes of Reconstitution of a Partnership Firm",
+      "2.2 Admission of a New Partner",
+      "2.3 New Profit Sharing Ratio",
+      "2.4 Sacrificing Ratio",
+      "2.5 Goodwill",
+      "2.6 Adjustment for Accumulated Profits and Losses",
+      "2.7 Revaluation of Assets and Reassessment of Liabilities",
+      "2.8 Adjustment of Capitals",
+      "2.9 Change in Profit Sharing Ratio among the Existing Partners"
+    ],
+    "pdf_path": "data\\Class 12\\Accountancy\\TextBooks\\2.Reconstitution of a Partnership Firm – Admission of a Partner\\leac102.pdf",
+    "tree_path": "trees\\NCERT class 12 accountancy chapter 2 Reconstitution of a Partnership Firm – Admission of a Partner.json",
+    "image_dir": "images\\class_12_accountancy_textbook_prose_leac102",
+    "description": "This chapter explores the admission of a new partner into a firm, focusing on key accounting adjustments such as calculating new profit-sharing ratios, valuing and treating goodwill, and revaluing assets and liabilities."
+  },
+  {
+    "id": "class_12_accountancy_textbook_prose_leac103",
+    "class_name": "12",
+    "subject": "Accountancy",
+    "chapter_number": "3",
+    "chapter_title": "Reconstitution of a Partnership Firm – RetirementDeath of a Partner",
+    "content_kind": "textbook_prose",
+    "book_name": "NCERT class 12 accountancy chapter 3 Reconstitution of a Partnership Firm – RetirementDeath of a Partner.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "3.1 Ascertaining the Amount Due to Retiring/Deceased Partner",
+      "3.2 New Profit Sharing Ratio",
+      "3.3 Gaining Ratio",
+      "3.4 Treatment of Goodwill",
+      "3.5 Adjustment for Revaluation of Assets and Liabilities",
+      "3.6 Adjustment of Accumulated Profits and Losses",
+      "3.7 Disposal of Amount Due to Retiring Partner",
+      "3.8 Adjustment of Partners - Capitals",
+      "3.9 Death of a Partner"
+    ],
+    "pdf_path": "data\\Class 12\\Accountancy\\TextBooks\\3.Reconstitution of a Partnership Firm – RetirementDeath of a Partner\\leac103.pdf",
+    "tree_path": "trees\\NCERT class 12 accountancy chapter 3 Reconstitution of a Partnership Firm – RetirementDeath of a Partner.json",
+    "image_dir": "images\\class_12_accountancy_textbook_prose_leac103",
+    "description": "This chapter covers the reconstitution of a partnership firm upon the retirement or death of a partner, focusing on key areas such as the calculation of new profit-sharing and gaining ratios, the treatment of goodwill, and the final settlement of the retiring or deceased partner's capital account."
+  }
+]

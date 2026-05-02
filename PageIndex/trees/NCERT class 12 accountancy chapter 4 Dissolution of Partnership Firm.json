@@ -1,0 +1,117 @@
+{
+  "doc_name": "NCERT class 12 accountancy chapter 4 Dissolution of Partnership Firm.json",
+  "structure": [
+    {
+      "title": "Dissolution of Partnership",
+      "start_index": 1,
+      "end_index": 2,
+      "node_id": "0000",
+      "topics": [
+        "4.1 Meaning of Analysis of Financial Statements"
+      ]
+    },
+    {
+      "title": "Dissolution of a Firm",
+      "start_index": 2,
+      "end_index": 4,
+      "node_id": "0001",
+      "topics": [
+        "4.1 Meaning of Analysis of Financial Statements"
+      ]
+    },
+    {
+      "title": "Settlement of Accounts",
+      "start_index": 4,
+      "end_index": 5,
+      "node_id": "0002",
+      "topics": [
+        "4.1 Meaning of Analysis of Financial Statements"
+      ]
+    },
+    {
+      "title": "Accounting Treatment",
+      "start_index": 5,
+      "end_index": 9,
+      "nodes": [
+        {
+          "title": "Journal Entries",
+          "start_index": 9,
+          "end_index": 29,
+          "node_id": "0004",
+          "topics": [
+            "4.4 Tools of Analysis of Financial Statements"
+          ]
+        }
+      ],
+      "node_id": "0003",
+      "topics": [
+        "4.1 Meaning of Analysis of Financial Statements"
+      ]
+    },
+    {
+      "title": "Terms Introduced in the Chapter",
+      "start_index": 29,
+      "end_index": 29,
+      "node_id": "0005",
+      "topics": [
+        "4.4 Tools of Analysis of Financial Statements"
+      ]
+    },
+    {
+      "title": "Summary",
+      "start_index": 29,
+      "end_index": 29,
+      "node_id": "0006",
+      "topics": [
+        "4.4 Tools of Analysis of Financial Statements"
+      ]
+    },
+    {
+      "title": "Questions for Practice",
+      "start_index": 29,
+      "end_index": 29,
+      "nodes": [
+        {
+          "title": "Short Answer Questions",
+          "start_index": 29,
+          "end_index": 30,
+          "node_id": "0008",
+          "topics": [
+            "4.4 Tools of Analysis of Financial Statements"
+          ]
+        },
+        {
+          "title": "Long Answer Questions",
+          "start_index": 30,
+          "end_index": 30,
+          "node_id": "0009",
+          "topics": [
+            "4.4 Tools of Analysis of Financial Statements"
+          ]
+        },
+        {
+          "title": "Numerical Questions",
+          "start_index": 30,
+          "end_index": 37,
+          "node_id": "0010",
+          "topics": [
+            "4.4 Tools of Analysis of Financial Statements"
+          ]
+        }
+      ],
+      "node_id": "0007",
+      "topics": [
+        "4.4 Tools of Analysis of Financial Statements"
+      ]
+    },
+    {
+      "title": "Checklist to Check your Understanding",
+      "start_index": 37,
+      "end_index": 39,
+      "node_id": "0011",
+      "topics": [
+        "4.4 Tools of Analysis of Financial Statements"
+      ]
+    }
+  ]
+}

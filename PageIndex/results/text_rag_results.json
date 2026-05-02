@@ -1,0 +1,59 @@
+[
+  {
+    "query": "What is the difference between a scalar and a vector?",
+    "thinking": "The question asks for the difference between a scalar and a vector. Node '0001' (SCALARS AND VECTORS) is the primary section that defines these concepts and their differences. Its child nodes, '0002' (Position and Displacement Vectors) and '0003' (Equality of Vectors), provide the foundational definitions and properties that distinguish scalars from vectors. Therefore, these nodes are the most relevant.",
+    "retrieved_nodes": [
+      {
+        "node_id": "0001",
+        "title": "SCALARS AND VECTORS",
+        "start_page": 1,
+        "end_page": 2
+      },
+      {
+        "node_id": "0002",
+        "title": "Position and Displacement Vectors",
+        "start_page": 2,
+        "end_page": 2
+      },
+      {
+        "node_id": "0003",
+        "title": "Equality of Vectors",
+        "start_page": 2,
+        "end_page": 3
+      }
+    ],
+    "answer": "Based on the provided document, the difference between a scalar and a vector is as follows:\n\n*   **Scalar:** A scalar quantity is a quantity with magnitude only. It is specified completely by a single number along with the proper unit. The rules for combining scalars are those of ordinary algebra (they can be added, subtracted, multiplied, and divided just like ordinary numbers). Examples include distance, mass, temperature, and time.\n*   **Vector:** A vector quantity is a quantity that has both a magnitude and a direction. In addition to having magnitude and direction, a vector must obey the triangle law of addition or, equivalently, the parallelogram law of addition. Examples include displacement, velocity, acceleration, and force.\n\nIn summary, the fundamental difference is that a direction is associated with a vector but not with a scalar."
+  },
+  {
+    "query": "Explain projectile motion with the formula for range.",
+    "thinking": "The question asks for an explanation of projectile motion and the formula for range. Node 0011 ('PROJECTILE MOTION') explicitly covers the principles of projectile motion, the parabolic trajectory, and the derivation of equations for time of flight, maximum height, and horizontal range. Node 0010 ('MOTION IN A PLANE WITH CONSTANT ACCELERATION') provides the foundational context for analyzing projectile motion as two independent one-dimensional motions, which is essential for a complete explanation.",
+    "retrieved_nodes": [
+      {
+        "node_id": "0010",
+        "title": "MOTION IN A PLANE WITH CONSTANT ACCELERATION",
+        "start_page": 11,
+        "end_page": 12
+      },
+      {
+        "node_id": "0011",
+        "title": "PROJECTILE MOTION",
+        "start_page": 12,
+        "end_page": 14
+      }
+    ],
+    "answer": "Based on the provided document, **projectile motion** is the motion of an object in flight after being thrown or projected. It can be analyzed as the result of two separate, simultaneously occurring components of motion:\n*   **Horizontal direction:** Motion with no acceleration (constant velocity).\n*   **Vertical direction:** Motion with constant acceleration due to the force of gravity ($a_y = -g$).\n\nThis analysis assumes that air resistance has a negligible effect on the motion.\n\n### Horizontal Range\nThe horizontal range ($R$) of a projectile is defined as the horizontal distance traveled from its initial position ($x = y = 0$) to the position where it returns to the same vertical level ($y = 0$) during its fall. It is the distance traveled during the total time of flight ($T_f$).\n\nThe formula for the horizontal range is:\n$$R = \\frac{v_0^2 \\sin 2\\theta_0}{g}$$\n\nWhere:\n*   $v_0$ is the initial launch velocity.\n*   $\\theta_0$ is the angle of projection with the x-axis.\n*   $g$ is the acceleration due to gravity.\n\nThe document notes that for a given projection velocity $v_0$, the range is maximum when $\\theta_0 = 45^\\circ$."
+  },
+  {
+    "query": "What is uniform circular motion?",
+    "thinking": "The question asks for the definition and explanation of uniform circular motion. Node '0012' is explicitly titled 'UNIFORM CIRCULAR MOTION' and its summary confirms it covers the definition, centripetal acceleration, and related concepts. Node '0011' also mentions the introduction of uniform circular motion, but '0012' is the primary and most relevant section.",
+    "retrieved_nodes": [
+      {
+        "node_id": "0012",
+        "title": "UNIFORM CIRCULAR MOTION",
+        "start_page": 14,
+        "end_page": 22
+      }
+    ],
+    "answer": "Based on the provided document, uniform circular motion is defined as the motion of an object that follows a circular path at a constant speed. The word \"uniform\" refers to the speed, which remains constant throughout the motion.\n\nKey characteristics of uniform circular motion include:\n\n*   **Acceleration:** Although the speed is constant, the velocity of the object changes continuously in direction, meaning the object undergoes acceleration. This acceleration is always directed towards the centre of the circle and is called **centripetal acceleration** ($a_c$).\n*   **Magnitude of Acceleration:** The magnitude of the centripetal acceleration is given by the formula:\n    $$a_c = \\frac{v^2}{R}$$\n    where $v$ is the speed and $R$ is the radius of the circle.\n*   **Angular Speed:** The angular speed ($\\omega$) is the time rate of change of angular displacement ($\\Delta\\theta/\\Delta t$), and it is related to the linear speed ($v$) by the equation:\n    $$v = R\\omega$$\n*   **Acceleration in terms of Angular Speed:** The centripetal acceleration can also be expressed as:\n    $$a_c = \\omega^2 R$$"
+  }
+]

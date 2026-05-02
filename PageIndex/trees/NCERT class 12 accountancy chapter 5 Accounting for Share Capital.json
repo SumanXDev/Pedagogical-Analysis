@@ -1,0 +1,220 @@
+{
+  "doc_name": "NCERT class 12 accountancy chapter 5 Accounting for Share Capital.json",
+  "structure": [
+    {
+      "title": "Features of a Company",
+      "start_index": 1,
+      "end_index": 2,
+      "node_id": "0000",
+      "topics": [
+        "1.1 Features of a Company"
+      ]
+    },
+    {
+      "title": "Kinds of Companies",
+      "start_index": 2,
+      "end_index": 3,
+      "node_id": "0001",
+      "topics": [
+        "1.2 Kinds of Companies"
+      ]
+    },
+    {
+      "title": "Share Capital of a Company",
+      "start_index": 3,
+      "end_index": 4,
+      "nodes": [
+        {
+          "title": "Categories of Share Capital",
+          "start_index": 4,
+          "end_index": 6,
+          "node_id": "0003",
+          "topics": [
+            "1.3 Share Capital of a Company"
+          ]
+        }
+      ],
+      "node_id": "0002",
+      "topics": [
+        "1.3 Share Capital of a Company"
+      ]
+    },
+    {
+      "title": "Nature and Classes of Shares",
+      "start_index": 6,
+      "end_index": 6,
+      "nodes": [
+        {
+          "title": "Preference Shares",
+          "start_index": 6,
+          "end_index": 6,
+          "node_id": "0005",
+          "topics": [
+            "1.4 Nature and Classes of Shares"
+          ]
+        },
+        {
+          "title": "Equity Shares",
+          "start_index": 6,
+          "end_index": 7,
+          "node_id": "0006",
+          "topics": [
+            "1.4 Nature and Classes of Shares"
+          ]
+        }
+      ],
+      "node_id": "0004",
+      "topics": [
+        "1.4 Nature and Classes of Shares"
+      ]
+    },
+    {
+      "title": "Issue of Shares",
+      "start_index": 7,
+      "end_index": 9,
+      "node_id": "0007",
+      "topics": [
+        "1.5 Issue of Shares"
+      ]
+    },
+    {
+      "title": "Accounting Treatment",
+      "start_index": 9,
+      "end_index": 16,
+      "nodes": [
+        {
+          "title": "Calls in Arrears",
+          "start_index": 16,
+          "end_index": 18,
+          "node_id": "0009",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Calls in Advance",
+          "start_index": 18,
+          "end_index": 24,
+          "node_id": "0010",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Over Subscription",
+          "start_index": 24,
+          "end_index": 30,
+          "node_id": "0011",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Under Subscription",
+          "start_index": 30,
+          "end_index": 30,
+          "node_id": "0012",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Issue of Shares at a Premium",
+          "start_index": 30,
+          "end_index": 33,
+          "node_id": "0013",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Issue of Shares at a Discount",
+          "start_index": 33,
+          "end_index": 33,
+          "node_id": "0014",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Issue of Shares for Consideration other than Cash",
+          "start_index": 33,
+          "end_index": 36,
+          "node_id": "0015",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Private Placement of Shares",
+          "start_index": 36,
+          "end_index": 36,
+          "node_id": "0016",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        },
+        {
+          "title": "Employees Stock Option Plan (ESOP)",
+          "start_index": 36,
+          "end_index": 37,
+          "node_id": "0017",
+          "topics": [
+            "1.6 Accounting Treatment"
+          ]
+        }
+      ],
+      "node_id": "0008",
+      "topics": [
+        "1.6 Accounting Treatment"
+      ]
+    },
+    {
+      "title": "Forfeiture of Shares",
+      "start_index": 37,
+      "end_index": 49,
+      "nodes": [
+        {
+          "title": "Reissue of Forfeited Shares",
+          "start_index": 49,
+          "end_index": 65,
+          "node_id": "0019",
+          "topics": [
+            "1.7 Forfeiture of Shares"
+          ]
+        }
+      ],
+      "node_id": "0018",
+      "topics": [
+        "1.7 Forfeiture of Shares"
+      ]
+    },
+    {
+      "title": "Terms Used in the Chapter",
+      "start_index": 65,
+      "end_index": 65,
+      "node_id": "0020",
+      "topics": [
+        "1.7 Forfeiture of Shares"
+      ]
+    },
+    {
+      "title": "Summary",
+      "start_index": 65,
+      "end_index": 67,
+      "node_id": "0021",
+      "topics": [
+        "1.7 Forfeiture of Shares"
+      ]
+    },
+    {
+      "title": "Question for Practice",
+      "start_index": 67,
+      "end_index": 74,
+      "node_id": "0022",
+      "topics": [
+        "1.7 Forfeiture of Shares"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "doc_name": "iebe101.pdf",
+  "structure": [
+    {
+      "title": "Notes for the Teacher",
+      "start_index": 1,
+      "end_index": 5,
+      "node_id": "0000",
+      "summary": "This document serves as a teacher's guide for the Class IX English textbook *Beehive*, outlining the pedagogical philosophy and instructional strategies for the curriculum. It emphasizes a learner-centered, multilingual approach that focuses on reading for meaning, critical thinking, and communicative competence. The text details the structure of the units, including sections for pre-reading activities, comprehension, vocabulary enrichment, grammar-in-context, and integrated speaking and writing tasks. Additionally, it provides specific teaching suggestions and objectives for the first three units of the book: \"The Fun They Had,\" \"The Sound of Music,\" and \"The Little Girl,\" offering guidance on how to facilitate classroom discussions, debates, and exercises to foster student engagement and personal expression."
+    },
+    {
+      "title": "1. THE FUN THEY HAD",
+      "start_index": 5,
+      "end_index": 9,
+      "nodes": [
+        {
+          "title": "Thinking about the Text",
+          "start_index": 10,
+          "end_index": 11,
+          "node_id": "0002",
+          "summary": "This document provides a series of comprehension questions and language exercises based on the short story \"The Fun They Had.\" The content is divided into four sections of questions—ranging from short answers to paragraph-length responses—that analyze the story's themes, such as the nature of mechanical teachers, the contrast between future and traditional schooling, and the characters' experiences. Additionally, the document includes a grammar section focused on identifying and using adverbs, specifically those formed by adding \"-ly\" to adjectives."
+        },
+        {
+          "title": "Thinking about Language",
+          "start_index": 11,
+          "end_index": 12,
+          "node_id": "0003",
+          "summary": "This document excerpt provides educational exercises based on the short story \"The Fun They Had,\" focusing on language development and writing skills. It includes tasks on identifying and using adverbs (specifically those ending in \"-ly\"), understanding the grammatical structure of conditional sentences using \"if not\" and \"unless,\" and a practical writing assignment involving a formal letter to a publisher."
+        },
+        {
+          "title": "Writing",
+          "start_index": 12,
+          "end_index": 14,
+          "node_id": "0004",
+          "summary": "This document provides educational exercises and activities based on the English textbook \"Beehive.\" It covers grammar lessons on forming adverbs and understanding conditional sentences using \"if not\" and \"unless.\" Additionally, it includes a writing module on drafting formal letters, a speaking activity involving a debate on the future of schools, and a project-based task focused on researching the impact of digital services in daily life."
+        },
+        {
+          "title": "Speaking",
+          "start_index": 14,
+          "end_index": 14,
+          "node_id": "0005",
+          "summary": "This document outlines two group-based classroom activities: a debate exercise on the future of education regarding the role of books and teachers, and a project-based assignment focused on surveying community opinions about the use of digital services and cashless transactions in India."
+        },
+        {
+          "title": "Do a Project",
+          "start_index": 14,
+          "end_index": 15,
+          "node_id": "0006",
+          "summary": "This document contains three distinct educational sections: a guide for a classroom debate on the future of education (specifically the role of books and teachers), instructions for a group project focused on surveying public opinion regarding digital financial services in India, and the full text of Robert Frost’s poem \"The Road Not Taken,\" accompanied by a brief introduction to the poet and the poem's theme of life-altering choices."
+        }
+      ],
+      "node_id": "0001",
+      "summary": "This document presents the short story \"The Fun They Had\" by Isaac Asimov, set in the year 2157. It explores a future where traditional schools and printed books have been replaced by mechanical teachers and digital screens. The narrative follows two children, Margie and Tommy, who discover a rare, physical \"real book\" about schools from centuries ago. Through their discovery, the text contrasts the children's isolated, automated learning experience with the communal, human-led education of the past, ultimately highlighting Margie’s longing for the social interaction and \"fun\" that characterized the old-fashioned school system."
+    },
+    {
+      "title": "The Road Not Taken",
+      "start_index": 15,
+      "end_index": 16,
+      "nodes": [
+        {
+          "title": "Thinking about the Poem",
+          "start_index": 16,
+          "end_index": 16,
+          "node_id": "0008",
+          "summary": "This document provides a glossary of terms and a series of analytical and reflective questions based on Robert Frost's poem \"The Road Not Taken.\" It includes comprehension exercises focused on interpreting the poem's imagery and themes, as well as personal discussion prompts regarding the nature of decision-making and life choices."
+        }
+      ],
+      "node_id": "0007",
+      "summary": "This document presents Robert Frost’s poem \"The Road Not Taken,\" accompanied by an introductory overview of the poet's style, a glossary of key terms, and a series of analytical and reflective questions designed to help readers interpret the poem's themes of decision-making and life choices."
+    }
+  ]
+}

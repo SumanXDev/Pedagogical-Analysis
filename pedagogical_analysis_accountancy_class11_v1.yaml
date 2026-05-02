@@ -1,0 +1,4040 @@
+metadata:
+  class_level: 11
+  subject: Accountancy
+  total_subtopics: 47
+  processed: 30
+  failed: 17
+subtopics:
+- subtopic_id: st_11_accountancy_001_001
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.1 Meaning of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_definition_of_accounting
+    label: Definition of accounting
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: 'Create a multiple-choice question that asks for the standard definition
+        of accounting based on the AICPA definition. Provide four options where three
+        are partial or incorrect interpretations of the recording process and one
+        is the formal definition. Focus on the core aspects: identifying, measuring,
+        and communicating economic information.'
+      difficulty_calibration: E
+      example_seed: Which of the following is the most accurate definition of accounting
+        as per the AICPA?
+  - id: kc_financial_transaction_identification
+    label: Identification of financial transactions
+    atomic: true
+    depends_on:
+    - kc_definition_of_accounting
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: CaseBased
+      recipe: Provide a list of 5-6 events occurring in a small business context.
+        The student must identify which events are financial transactions and justify
+        their answer based on the requirement of having a measurable monetary value.
+        Focus on distinguishing between business-related financial events and non-monetary
+        personal events.
+      difficulty_calibration: H
+      example_seed: 'Classify the following events for ''ABC Traders'' as financial
+        transactions or not: buying stationary, appointing a new manager, and paying
+        rent.'
+  - id: kc_recording_financial_data
+    label: Recording of financial data
+    atomic: true
+    depends_on:
+    - kc_financial_transaction_identification
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a set of simple cash transactions occurring over a one-week
+        period. Ask the student to record these in a basic journal format. Ensure
+        the transactions involve different types of assets and expenses.
+      difficulty_calibration: M
+      example_seed: 'Record the following transactions for January: Cash sales $500,
+        paid electricity bill $100, and bought furniture for $200.'
+  - id: kc_summarizing_financial_information
+    label: Summarizing financial information
+    atomic: true
+    depends_on:
+    - kc_recording_financial_data
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - Numerical
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      recipe: Draft a question that requires the student to explain the relationship
+        between the trial balance, profit and loss account, and the balance sheet
+        in the summarizing stage. The student must detail how raw transaction data
+        is processed into these specific outputs. Require the answer to address why
+        this stage is vital for decision-making.
+      difficulty_calibration: H
+      example_seed: Why is the 'summarizing' stage of accounting considered the most
+        critical phase for management reporting?
+  - id: kc_purpose_of_accounting
+    label: Purpose of accounting
+    atomic: true
+    depends_on:
+    - kc_definition_of_accounting
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - AR
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - LAQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: AR
+      recipe: Formulate an Assertion (A) that states a broad purpose of accounting
+        and a Reason (R) that explains the logic behind it. Ensure the assertion focuses
+        on information utility. The student must evaluate if the reason correctly
+        explains the assertion.
+      difficulty_calibration: M
+      example_seed: 'Assertion: Accounting acts as a language of business. Reason:
+        It provides financial information about an entity to interested users for
+        decision making.'
+  notes_for_planner: The concept dependency graph is a directed acyclic graph (DAG).
+    All concepts have at least one valid recipe and no forbidden combinations were
+    identified.
+- subtopic_id: st_11_accountancy_001_002
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.2 Accounting as a Source of Information
+  source_pages: []
+  key_concepts:
+  - id: kc_accounting_information_purpose
+    label: Purpose of accounting information
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Create a question that lists four primary purposes of accounting and
+        asks the student to identify the one that is not considered a primary function.
+        Ensure the distractors are plausible but clearly incorrect based on standard
+        accounting principles.
+      difficulty_calibration: E
+      example_seed: Which of the following is not a primary purpose of accounting
+        information?
+  - id: kc_accounting_stakeholder_needs
+    label: Stakeholder information needs
+    atomic: true
+    depends_on:
+    - kc_accounting_information_purpose
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Analyse
+        - VSAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Present a short scenario of a mid-sized company facing a specific financial
+        situation, such as seeking a bank loan or inviting new investors. Ask the
+        student to categorize which information would be most relevant to each stakeholder
+        group mentioned in the text.
+      difficulty_calibration: H
+      example_seed: A company is planning to expand; explain why the information needs
+        of a long-term creditor differ from those of a prospective shareholder.
+  - id: kc_decision_making_process
+    label: Role in decision making
+    atomic: true
+    depends_on:
+    - kc_accounting_stakeholder_needs
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Construct a prompt asking the student to critique the importance of
+        financial reporting in the strategic decision-making process of management.
+        Require the student to justify their argument by comparing decision-making
+        with and without access to reliable accounting data.
+      difficulty_calibration: H
+      example_seed: Critically evaluate the statement that accounting information
+        is the backbone of strategic managerial decision-making.
+  notes_for_planner: The dependency graph follows a linear progression (Purpose ->
+    Stakeholder Needs -> Decision Making). Recipes are well-distributed across cognitive
+    levels. Ensure future question generation uses the existing hierarchy for context-heavy
+    items.
+- subtopic_id: st_11_accountancy_001_003
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.3 Objectives of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_maintenance_of_records
+    label: maintenance of business records
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Create a question that describes a scenario where a business owner fails
+        to record daily transactions and asks the student to identify which objective
+        of accounting is violated. Ensure distractors include other common objectives
+        like 'profit calculation' to test conceptual clarity.
+      difficulty_calibration: M
+      example_seed: Which objective of accounting is primarily served by the systematic
+        recording of day-to-day business transactions?
+  - id: kc_profit_calculation
+    label: calculation of profit or loss
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - Numerical
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of revenues and expenses for a small business over a
+        specific period. Ask the student to calculate the net profit or loss based
+        on these figures and interpret what this result indicates about the firm's
+        performance.
+      difficulty_calibration: H
+      example_seed: A firm has annual sales of $500,000, cost of goods sold of $300,000,
+        and operating expenses of $50,000; calculate the net profit.
+  - id: kc_financial_position_depiction
+    label: depiction of financial position
+    atomic: true
+    depends_on:
+    - kc_profit_calculation
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - Numerical
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Present a short case study of a company's balance sheet summary showing
+        assets, liabilities, and equity. Ask the student to analyze the company's
+        financial health by comparing the total liabilities against the total assets
+        to determine the solvency status.
+      difficulty_calibration: H
+      example_seed: Given a balance sheet where current assets are $200k and current
+        liabilities are $250k, analyze the company's short-term liquidity position.
+  - id: kc_information_provision
+    label: provision of financial information
+    atomic: true
+    depends_on:
+    - kc_maintenance_of_records
+    - kc_financial_position_depiction
+    supports:
+      bloom:
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: MCQ
+      recipe: Develop an MCQ that presents a scenario of a stakeholder (e.g., tax
+        authority or creditor) and asks which specific type of financial information
+        from the accounting records they would prioritize to satisfy their requirements.
+      difficulty_calibration: M
+      example_seed: Why is the provision of financial information essential for a
+        bank before granting a long-term loan to a business?
+  - id: kc_user_decision_support
+    label: support for user decision making
+    atomic: true
+    depends_on:
+    - kc_information_provision
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      - Create
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      - AR
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Draft a question that asks the student to compare the information needs
+        of internal stakeholders (like management) versus external stakeholders (like
+        investors) when making economic decisions. Require the student to evaluate
+        how accounting reports serve these distinct purposes.
+      difficulty_calibration: H
+      example_seed: Evaluate the importance of accounting information for an external
+        investor compared to a manager in a manufacturing firm.
+  notes_for_planner: The concept dependency graph is acyclic and all references are
+    resolved. Each concept is covered by at least one recipe. No forbidden bloom-question_type
+    combinations were detected in the provided recipes.
+- subtopic_id: st_11_accountancy_001_004
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.4 Role of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_accounting_as_language
+    label: Accounting as business language
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Draft an MCQ that presents a scenario where financial information is
+        being interpreted. Ask the student to identify why accounting is termed the
+        language of business by focusing on the standard communication of economic
+        events to stakeholders.
+      difficulty_calibration: M
+      example_seed: Why is accounting often described as the 'language of business'
+        in the context of reporting economic activities to external stakeholders?
+  - id: kc_financial_data_communication
+    label: Communication of financial data
+    atomic: true
+    depends_on:
+    - kc_accounting_as_language
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: CaseBased
+      recipe: Create a short business scenario involving a small enterprise that lacks
+        systematic financial recording. Ask the student to explain the impact of this
+        poor communication on potential investors' perceptions and decision-making.
+      difficulty_calibration: M
+      example_seed: A firm does not prepare standardized financial statements; how
+        does this failure specifically prevent external creditors from assessing the
+        firm's financial health?
+  - id: kc_facilitating_decision_making
+    label: Facilitating business decision making
+    atomic: true
+    depends_on:
+    - kc_financial_data_communication
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      recipe: Provide a brief description of two different business management scenarios,
+        such as product pricing and resource allocation. Ask the student to analyze
+        how specific accounting reports (like income statements or cash flow statements)
+        act as evidence for making these management choices.
+      difficulty_calibration: H
+      example_seed: Analyze the role of an Income Statement in helping a manager decide
+        whether to discontinue a loss-making product line.
+  - id: kc_stakeholder_information_needs
+    label: Stakeholder information requirements
+    atomic: true
+    depends_on:
+    - kc_financial_data_communication
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - LAQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Design a question that lists three different stakeholders (e.g., tax
+        authorities, employees, and bank managers). Ask the student to evaluate and
+        contrast the specific financial information requirements for each, justifying
+        why their needs differ.
+      difficulty_calibration: H
+      example_seed: Evaluate why the information needs of a long-term creditor differ
+        significantly from those of a government tax authority when analyzing a company's
+        annual report.
+  notes_for_planner: The concept dependency graph is linear and sound. All pedagogical
+    recipes align with permitted bloom and question type combinations. The curriculum
+    covers a progression from conceptual definitions to applied analytical and evaluative
+    reasoning.
+- subtopic_id: st_11_accountancy_001_005
+  parent_topic_id: tp_11_accountancy_001
+  parent_chapter_id: ch_11_accountancy_001
+  class_level: 11
+  subject: Accountancy
+  display_name: 1.5 Basic Terms in Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_definition_of_business_transaction
+    label: Business transaction definition
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - AR
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Apply
+        - AR
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Provide a scenario involving an event and ask if it qualifies as a business
+        transaction based on the financial impact criteria. Ensure the distractors
+        represent events that are non-financial or personal in nature to test conceptual
+        clarity.
+      difficulty_calibration: M
+      example_seed: Which of the following events would be classified as a business
+        transaction in the books of a company?
+  - id: kc_concept_of_assets
+    label: Accounting assets classification
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Present a list of diverse items owned by a business, including both
+        tangible, intangible, current, and non-current assets. Require the student
+        to classify them into specific categories and explain the reasoning behind
+        the classification of one 'fictitious' or 'intangible' asset.
+      difficulty_calibration: H
+      example_seed: 'Classify the following items as current or non-current assets:
+        Goodwill, Bank balance, Machinery, and Prepaid insurance.'
+  - id: kc_liabilities_definition
+    label: Definition of liabilities
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: VSAQ
+      recipe: Ask for a concise, precise definition of internal versus external liabilities.
+        Focus on the obligation aspect and the concept of 'amount due to others'.
+      difficulty_calibration: E
+      example_seed: Define 'External Liabilities' with one appropriate example.
+  - id: kc_business_capital_definition
+    label: Business capital definition
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Apply
+        - VSAQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a scenario where the owner introduces initial capital, adds
+        more during the year, and withdraws some as drawings. Ask the student to calculate
+        the closing capital balance.
+      difficulty_calibration: M
+      example_seed: If a business starts with 500,000 capital, earns a profit of 50,000,
+        and the owner withdraws 20,000 for personal use, what is the closing capital?
+  - id: kc_revenue_and_expense_recognition
+    label: Revenue and expense recognition
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - CaseBased
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: CaseBased
+      recipe: Describe a scenario where cash is received in advance for services not
+        yet performed, or an expense is incurred but not yet paid. Ask the student
+        to evaluate whether this constitutes revenue or expense for the current period
+        based on the accrual concept.
+      difficulty_calibration: H
+      example_seed: A company receives 10,000 for services to be delivered next year;
+        should this be recorded as revenue in the current year? Justify.
+  notes_for_planner: All five concepts have at least one recipe. No forbidden combinations
+    detected. The subtopic covers fundamental accounting terminology with a mix of
+    conceptual and numerical applications.
+- subtopic_id: st_11_accountancy_002_001
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.1 Generally Accepted Accounting Principles
+  source_pages: []
+  key_concepts:
+  - id: kc_accounting_principles
+    label: Generally Accepted Accounting Principles
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - AR
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Apply
+        - AR
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Provide a question asking for the definition or the acronym expansion
+        of GAAP. Include distractors that sound professional but do not represent
+        accounting standards.
+      difficulty_calibration: E
+      example_seed: What does the acronym GAAP stand for in the context of accounting?
+    - bloom: Apply
+      question_type: AR
+      recipe: Create an assertion about a specific scenario where a business might
+        be tempted to violate a GAAP principle and a reason statement explaining the
+        objective of GAAP. Ask the student to identify if both are true and if the
+        reason correctly explains the assertion.
+      difficulty_calibration: H
+      example_seed: 'Assertion: A company records assets at market value instead of
+        cost. Reason: GAAP requires consistency to ensure financial statements are
+        comparable.'
+  - id: kc_accounting_standardization
+    label: Need for accounting standardization
+    atomic: true
+    depends_on:
+    - kc_accounting_principles
+    supports:
+      bloom:
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Present a short narrative where two companies use different methods
+        to value inventory. Require the student to evaluate how the lack of standardized
+        accounting would impact an investor's ability to compare these companies.
+      difficulty_calibration: H
+      example_seed: Discuss the potential risks to stakeholders if companies were
+        allowed to choose their own, non-standardized accounting policies for revenue
+        recognition.
+  - id: kc_uniformity_in_reporting
+    label: Uniformity in financial reporting
+    atomic: true
+    depends_on:
+    - kc_accounting_standardization
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Construct a case study comparing the financial summaries of two firms
+        in the same industry using different reporting formats. Ask the student to
+        identify the specific difficulties created by the lack of uniformity in their
+        reporting.
+      difficulty_calibration: M
+      example_seed: Analyze the financial reporting differences between Firm A and
+        Firm B and explain how these differences hinder market efficiency.
+  notes_for_planner: The concept dependency graph is a valid linear chain (kc_accounting_principles
+    -> kc_accounting_standardization -> kc_uniformity_in_reporting) with no cycles.
+    However, the recipes provided do not cover all mandatory Bloom levels per concept,
+    and there is a violation of the forbidden_combo constraint.
+- subtopic_id: st_11_accountancy_002_002
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.2 Basic Accounting Concepts
+  source_pages: []
+  key_concepts:
+  - id: kc_business_entity_concept
+    label: Business entity concept
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Analyse
+        - VSAQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      recipe: Present a scenario where a business owner pays personal expenses using
+        company funds. Ask the student to identify which accounting principle is violated
+        if the business treats these as business expenses.
+      difficulty_calibration: M
+      example_seed: If an owner uses the company bank account to pay for their child's
+        school fees, which principle is violated if recorded as a business expense?
+  - id: kc_going_concern_assumption
+    label: Going concern assumption
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      recipe: Define the going concern assumption and explain why it is essential
+        for the classification of assets into current and non-current. Ask the student
+        to explain how this assumption impacts the preparation of a balance sheet.
+      difficulty_calibration: E
+      example_seed: Why does the going concern assumption justify recording assets
+        at historical cost rather than liquidation value?
+  - id: kc_accounting_period_concept
+    label: Accounting period concept
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: VSAQ
+      recipe: Provide a date range for a fiscal year. Ask the student to identify
+        the start and end dates and explain the necessity of breaking the infinite
+        life of a business into these specific intervals for reporting.
+      difficulty_calibration: E
+      example_seed: Why do businesses prepare financial statements for a specific
+        accounting period instead of waiting until the end of the business life?
+  - id: kc_historical_cost_principle
+    label: Historical cost principle
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Numerical
+      question_type: Numerical
+      recipe: Provide data regarding the purchase price, installation costs, and subsequent
+        market value fluctuation of a piece of machinery. Ask the student to determine
+        the value at which the machine should be recorded in the books based on the
+        historical cost principle.
+      difficulty_calibration: M
+      example_seed: A machine was bought for 5,00,000, installation charges were 50,000,
+        and current market value is 7,00,000; what is the book value?
+  - id: kc_matching_principle
+    label: Matching principle
+    atomic: true
+    depends_on:
+    - kc_accounting_period_concept
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Create a case describing a company that records revenue in December
+        but pays expenses related to that revenue in the following January. Require
+        the student to evaluate whether this accounting treatment complies with the
+        matching principle and explain the impact on profit.
+      difficulty_calibration: H
+      example_seed: How does the matching principle dictate the treatment of pre-paid
+        expenses in an income statement?
+  - id: kc_full_disclosure_principle
+    label: Full disclosure principle
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - LAQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Present a scenario of a contingent liability or a significant change
+        in accounting method. Ask the student to argue why full disclosure is necessary
+        to protect stakeholders and how it balances against the concept of materiality.
+      difficulty_calibration: H
+      example_seed: Discuss the importance of footnotes in financial statements as
+        a practical application of the full disclosure principle.
+  notes_for_planner: Please correct the bloom level for the historical cost principle
+    recipe to match the allowed categories (e.g., Apply or Analyse) and ensure all
+    recipes strictly follow the bloom constraints defined in the pedagogy section.
+- subtopic_id: st_11_accountancy_002_003
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.3 Systems of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_single_entry_system
+    label: single entry accounting system
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Create a question that defines the single entry system and asks the
+        learner to identify its primary limitation compared to the double entry system.
+        Ensure the distractors represent features of a complete accounting system.
+      difficulty_calibration: M
+      example_seed: Which of the following is a major disadvantage of the single entry
+        system of accounting?
+  - id: kc_double_entry_system
+    label: double entry accounting system
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Present a short transaction scenario such as 'Purchased machinery for
+        cash' and ask the learner to identify the dual accounts affected and their
+        respective debits/credits based on the double entry principle.
+      difficulty_calibration: M
+      example_seed: Show the debit and credit entry for a business that buys equipment
+        for $5000 in cash.
+  - id: kc_dual_aspect_principle
+    label: dual aspect principle
+    atomic: true
+    depends_on:
+    - kc_double_entry_system
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      - LAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Provide an assertion stating that the accounting equation Assets = Liabilities
+        + Capital is a manifestation of the dual aspect principle. Provide a reason
+        stating that every transaction has a two-fold effect. Ask the student to validate
+        the relationship between the assertion and the reason.
+      difficulty_calibration: H
+      example_seed: 'Assertion: Every business transaction affects two accounts. Reason:
+        The dual aspect principle requires total debits to equal total credits.'
+  - id: kc_accounting_system_choice
+    label: choice of accounting system
+    atomic: true
+    depends_on:
+    - kc_single_entry_system
+    - kc_double_entry_system
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: CaseBased
+      recipe: Write a short case study about a small sole proprietorship considering
+        whether to use a single entry or double entry system based on their transaction
+        volume and regulatory needs. Ask the student to justify which system would
+        be more appropriate for the business owner.
+      difficulty_calibration: H
+      example_seed: A small neighborhood cafe with minimal transactions is deciding
+        between simple bookkeeping and the full double entry system; evaluate which
+        approach best suits their business goals.
+  notes_for_planner: All core concepts in this subtopic have at least one recipe.
+    The dependency graph is acyclic. Concepts cover fundamental definitions, practical
+    applications of double entry, analytical understanding of the dual aspect principle,
+    and evaluative decision-making for business contexts.
+- subtopic_id: st_11_accountancy_002_004
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.4 Basis of Accounting
+  source_pages: []
+  key_concepts:
+  - id: kc_basis_of_accounting
+    label: basis of accounting definition
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Draft a multiple-choice question that asks the student to identify the
+        definition of 'basis of accounting'. Provide four options where three are
+        incorrect accounting concepts and one clearly defines the timing of recording
+        transactions.
+      difficulty_calibration: E
+      example_seed: Which of the following best describes the 'basis of accounting'?
+  - id: kc_cash_basis_accounting
+    label: cash basis accounting method
+    atomic: true
+    depends_on:
+    - kc_basis_of_accounting
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of three business transactions involving cash receipts
+        and payments over a specific period. Ask the student to calculate the net
+        profit or total cash flow strictly using the cash basis of accounting.
+      difficulty_calibration: M
+      example_seed: Given receipts of $5000 and payments of $3000 during the month,
+        calculate the profit under cash basis accounting.
+  - id: kc_accrual_basis_accounting
+    label: accrual basis accounting method
+    atomic: true
+    depends_on:
+    - kc_basis_of_accounting
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: VSAQ
+      recipe: Ask the student to define accrual basis accounting in the context of
+        the 'matching principle'. Ensure the response requires identifying that revenues
+        and expenses are recorded when earned or incurred, regardless of cash movement.
+      difficulty_calibration: M
+      example_seed: Explain why accrual basis accounting is considered more accurate
+        than cash basis accounting for profit determination.
+  - id: kc_accounting_basis_comparison
+    label: comparing accounting bases
+    atomic: true
+    depends_on:
+    - kc_cash_basis_accounting
+    - kc_accrual_basis_accounting
+    supports:
+      bloom:
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Evaluate
+        - MCQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Create a brief scenario describing a small business owner considering
+        switching from cash basis to accrual basis. Ask the student to analyze the
+        potential impact of this shift on the company's reported financial performance
+        during a period with high credit sales.
+      difficulty_calibration: H
+      example_seed: Analyze how reporting credit sales changes when a business transitions
+        from cash basis to accrual basis accounting.
+  notes_for_planner: All concepts are covered with recipes. The graph is acyclic.
+    Forbidden combinations are respected. Each concept is mapped to valid question
+    types and bloom levels.
+- subtopic_id: st_11_accountancy_002_005
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: 2.5 Accounting Standards
+  source_pages: []
+  key_concepts:
+  - id: kc_definition_accounting_standards
+    label: Definition of accounting standards
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Formulate a multiple-choice question asking for the direct definition
+        of Accounting Standards. Ensure the distractors represent related but incorrect
+        concepts such as accounting principles or auditing rules.
+      difficulty_calibration: E
+      example_seed: Which of the following best defines accounting standards?
+  - id: kc_purpose_accounting_standards
+    label: Purpose of accounting standards
+    atomic: true
+    depends_on:
+    - kc_definition_accounting_standards
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: CaseBased
+      recipe: Create a brief scenario involving two companies with different accounting
+        practices, and ask the student to identify which accounting standard purpose
+        is violated. The question must focus on the necessity of transparency and
+        comparability.
+      difficulty_calibration: H
+      example_seed: Company A and B report profits using different depreciation methods,
+        making investor comparison difficult; identify the purpose of accounting standards
+        that resolves this.
+  - id: kc_role_standardization
+    label: Role of accounting standardization
+    atomic: true
+    depends_on:
+    - kc_purpose_accounting_standards
+    supports:
+      bloom:
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      recipe: Draft a question that requires the student to break down the impact
+        of standardizing accounting practices on global investment trust. The student
+        should explain how standardization reduces information asymmetry.
+      difficulty_calibration: M
+      example_seed: Explain how the standardization of accounting practices facilitates
+        international trade and cross-border investment.
+  - id: kc_need_for_uniformity
+    label: Need for financial uniformity
+    atomic: true
+    depends_on:
+    - kc_role_standardization
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Construct a long-answer question prompting the student to critique the
+        necessity of uniformity in financial reporting. Ask them to balance the benefits
+        of comparability against the potential loss of flexibility for specific industries.
+      difficulty_calibration: H
+      example_seed: 'Critically evaluate the need for financial uniformity in accounting:
+        does strict adherence to standards improve reporting accuracy or hinder sector-specific
+        innovation?'
+  notes_for_planner: The concept dependency graph is a linear chain and is cycle-free.
+    Every concept has at least one recipe. No recipes violate the defined forbidden_combos.
+- subtopic_id: st_11_accountancy_002_006
+  parent_topic_id: tp_11_accountancy_002
+  parent_chapter_id: ch_11_accountancy_002
+  class_level: 11
+  subject: Accountancy
+  display_name: Goods and Services Tax
+  source_pages: []
+  key_concepts:
+  - id: kc_gst_definition
+    label: definition of goods and services tax
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Create a question that asks for the full form of GST. Provide four distractors
+        that look similar to the actual term to test memory accuracy.
+      difficulty_calibration: E
+      example_seed: What does the abbreviation 'GST' stand for?
+  - id: kc_gst_indirect_tax
+    label: gst as an indirect tax
+    atomic: true
+    depends_on:
+    - kc_gst_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: VSAQ
+      recipe: Draft a question that explains why GST is classified as an indirect
+        tax. Require a concise answer mentioning the shift of tax burden from the
+        seller to the end consumer.
+      difficulty_calibration: M
+      example_seed: Why is GST considered an 'indirect' tax rather than a 'direct'
+        tax?
+  - id: kc_gst_destination_based
+    label: destination based tax principle
+    atomic: true
+    depends_on:
+    - kc_gst_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - AR
+    modulation_recipes:
+    - bloom: Apply
+      question_type: AR
+      recipe: Design an Assertion-Reasoning pair where the assertion defines the destination-based
+        principle and the reason explains its impact on inter-state trade. Ask the
+        student to verify the validity of both statements and their logical relationship.
+      difficulty_calibration: H
+      example_seed: 'Assertion: GST is a destination-based tax. Reason: The tax revenue
+        accrues to the state where the goods are finally consumed.'
+  - id: kc_gst_input_tax_credit
+    label: input tax credit mechanism
+    atomic: true
+    depends_on:
+    - kc_gst_indirect_tax
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Present a short scenario where a manufacturer buys raw materials and
+        sells finished goods with given tax rates. Ask the student to calculate the
+        net GST liability after accounting for the Input Tax Credit (ITC).
+      difficulty_calibration: M
+      example_seed: Calculate the net tax liability for a dealer who pays Rs. 500
+        tax on inputs and collects Rs. 800 tax on outward supply.
+  - id: kc_gst_supply_taxation
+    label: taxation on supply of goods
+    atomic: true
+    depends_on:
+    - kc_gst_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Write a short case study about a company moving goods between two different
+        branches in separate states. Ask the student to analyze whether this transaction
+        constitutes a taxable supply and how the GST applies based on the 'supply'
+        criteria.
+      difficulty_calibration: H
+      example_seed: A company transfers unsold stock from its warehouse in Delhi to
+        its showroom in Haryana; does this transaction attract GST?
+- subtopic_id: st_11_accountancy_003_001
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.1 Business Transactions and Source Document
+  source_pages: []
+  key_concepts:
+  - id: kc_business_transaction_definition
+    label: Definition of business transaction
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Provide a scenario involving an exchange between two parties and ask
+        the student to identify if it qualifies as a business transaction based on
+        the criteria of financial value and external exchange. Ensure the distractors
+        represent internal events or non-financial activities.
+      difficulty_calibration: M
+      example_seed: Which of the following events qualifies as a business transaction
+        in the books of a retail store?
+  - id: kc_source_document_role
+    label: Role of source documents
+    atomic: true
+    depends_on:
+    - kc_business_transaction_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - AR
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: AR
+      recipe: Formulate an assertion regarding the reliability of accounting records
+        without source documents. Create a corresponding reason that explains the
+        role of evidence in audit trails, and ask the student to evaluate the validity
+        of both statements.
+      difficulty_calibration: H
+  - id: kc_evidence_for_recording
+    label: Source documents as recording evidence
+    atomic: true
+    depends_on:
+    - kc_source_document_role
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - CaseBased
+    modulation_recipes:
+    - bloom: Apply
+      question_type: CaseBased
+      recipe: Present a short narrative of a series of business activities, including
+        internal decisions and external purchases. Ask the student to identify which
+        specific events require a source document for recording in the journal and
+        justify their choices.
+      difficulty_calibration: H
+      example_seed: Analyze the following business operations and determine which
+        ones must be supported by source documents for accounting entries.
+  - id: kc_types_of_source_documents
+    label: Common types of source documents
+    atomic: true
+    depends_on:
+    - kc_source_document_role
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: CaseBased
+      recipe: Describe three distinct purchase or sale events involving credit and
+        cash terms. Require the student to match each event with the correct source
+        document (e.g., cash memo, invoice, debit note) and explain the purpose of
+        that document in the specific context provided.
+      difficulty_calibration: M
+      example_seed: A company purchases stationery on credit; identify the appropriate
+        source document used to record this transaction.
+  notes_for_planner: All concepts are covered by at least one recipe. The dependency
+    structure is acyclic, and all recipe combinations adhere to forbidden rules. The
+    subtopic is ready for question generation.
+- subtopic_id: st_11_accountancy_003_002
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.2 Accounting Equation
+  source_pages: []
+  key_concepts:
+  - id: kc_accounting_equation_definition
+    label: Accounting equation definition
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Construct a multiple-choice question that tests the fundamental definition
+        of the accounting equation. Present three incorrect interpretations of the
+        relationship and one correct mathematical representation. Ensure the distractors
+        focus on common misconceptions regarding the sum of liabilities and capital.
+      difficulty_calibration: E
+      example_seed: Which of the following correctly represents the accounting equation?
+  - id: kc_assets_liabilities_capital_relationship
+    label: Relationship between assets liabilities and capital
+    atomic: true
+    depends_on:
+    - kc_accounting_equation_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a set of values for two components of the accounting equation
+        (e.g., total assets and liabilities) and ask the student to calculate the
+        missing third value (capital). Ensure the calculation requires basic algebraic
+        rearrangement.
+      difficulty_calibration: M
+      example_seed: If total assets are 500,000 and external liabilities are 200,000,
+        calculate the capital of the business.
+  - id: kc_dual_aspect_principle
+    label: Dual aspect principle application
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Evaluate
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Evaluate
+        - MCQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: AR
+      recipe: Create an Assertion (A) stating a transaction's dual effect on the accounting
+        equation and a Reason (R) explaining the underlying accounting principle.
+        Ask the student to evaluate if the assertion and reason are both correct and
+        if the reason is the correct explanation for the assertion.
+      difficulty_calibration: H
+      example_seed: 'Assertion: Purchasing goods for cash does not change the total
+        of the accounting equation. Reason: The dual aspect principle ensures every
+        transaction impacts two accounts.'
+  - id: kc_transaction_effect_on_equation
+    label: Transaction impact on accounting equation
+    atomic: true
+    depends_on:
+    - kc_assets_liabilities_capital_relationship
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Create
+      question_types:
+      - Numerical
+      - CaseBased
+      - SAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Create
+        - SAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Provide a brief narrative of a business starting with cash and equipment,
+        then performing three distinct transactions (e.g., credit purchase, cash sale,
+        payment of expense). Ask the student to analyze the net impact of these transactions
+        on the three primary components of the accounting equation.
+      difficulty_calibration: H
+      example_seed: After starting a business with 1,000,000 cash, the owner purchased
+        furniture for 200,000 on credit; how does this affect the equation?
+  notes_for_planner: Each concept must have at least one recipe for every bloom level
+    listed in the pedagogy configuration.
+- subtopic_id: st_11_accountancy_003_003
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.3 Using Debit and Credit
+  source_pages: []
+  key_concepts:
+  - id: kc_debit_concept
+    label: concept of debit
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Formulate a question that tests the identification of what a debit entry
+        represents in the T-account structure. Ensure the options differentiate between
+        asset increases/liability decreases and the inverse, focusing on the left-hand
+        side convention.
+      difficulty_calibration: M
+      example_seed: In the double-entry system, a debit entry signifies which of the
+        following actions in an account?
+  - id: kc_credit_concept
+    label: concept of credit
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Remember
+      question_type: VSAQ
+      recipe: Create a brief prompt asking for the definition of credit in accounting
+        terms. Specify that the answer must relate to the right-hand side of a ledger
+        account.
+      difficulty_calibration: E
+      example_seed: Define the term 'credit' in the context of a ledger account.
+  - id: kc_dual_aspect_recording
+    label: dual aspect recording mechanism
+    atomic: true
+    depends_on:
+    - kc_debit_concept
+    - kc_credit_concept
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      recipe: Provide a simple business transaction, such as purchasing office equipment
+        for cash, and ask the student to identify which two accounts are affected.
+        Require them to specify which account is debited and which is credited based
+        on the dual aspect principle.
+      difficulty_calibration: M
+      example_seed: A company purchased furniture for $5,000 in cash; describe the
+        dual effect of this transaction on the accounting equation.
+  - id: kc_account_balance_effect
+    label: effect on account balances
+    atomic: true
+    depends_on:
+    - kc_debit_concept
+    - kc_credit_concept
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: Numerical
+      recipe: Present a short list of three disparate transactions involving assets
+        and liabilities. Require the student to calculate the final balance of each
+        account and determine if it represents a debit or credit balance after all
+        transactions are processed.
+      difficulty_calibration: H
+      example_seed: Given the initial cash balance of $10,000, calculate the net balance
+        after receiving $2,000 from a debtor and paying $1,500 for rent.
+  notes_for_planner: All concepts are covered with valid recipe/bloom combinations.
+    The dependency structure is acyclic, and all recipe references are validated against
+    existing concept IDs.
+- subtopic_id: st_11_accountancy_003_004
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.4 Books of Original Entry
+  source_pages: []
+  key_concepts:
+  - id: kc_journal_definition
+    label: Definition of journal
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Create a question that asks the student to identify the primary function
+        of a journal from a set of four plausible business accounting descriptions.
+        Ensure that the distractor options relate to other accounting books like the
+        ledger or trial balance.
+      difficulty_calibration: M
+      example_seed: Which of the following best describes the role of a journal in
+        an accounting system?
+  - id: kc_chronological_recording
+    label: Chronological order of transactions
+    atomic: true
+    depends_on:
+    - kc_journal_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of five business transactions with mixed dates and ask
+        the student to order them correctly as they would appear in a journal. The
+        student must demonstrate an understanding of the chronological sequence requirement.
+      difficulty_calibration: M
+      example_seed: Rearrange the following five transactions in the order they should
+        be recorded in the journal.
+  - id: kc_source_document
+    label: Source documents as evidence
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Present a short scenario where a transaction occurs, such as a cash
+        payment or credit purchase, and provide a list of documents including an invoice,
+        a receipt, and a voucher. Ask the student to identify which specific document
+        is the primary evidence for the stated transaction.
+      difficulty_calibration: H
+      example_seed: Given the scenario of an office equipment purchase on credit,
+        identify the correct source document needed for the primary journal entry.
+  - id: kc_primary_entry_books
+    label: Books of original entry
+    atomic: true
+    depends_on:
+    - kc_journal_definition
+    - kc_source_document
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      recipe: Ask the student to differentiate between the books of original entry
+        and the ledger by explaining the purpose of each. Require the student to explicitly
+        mention why transactions are recorded in the original entry books before the
+        ledger.
+      difficulty_calibration: M
+      example_seed: Explain why the journal is referred to as the book of original
+        entry.
+  notes_for_planner: The dependency graph is acyclic. All concepts are covered by
+    at least one recipe. No forbidden combos were violated. The curriculum is coherent
+    and ready for question generation.
+- subtopic_id: st_11_accountancy_003_005
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.5 The Ledger
+  source_pages: []
+  key_concepts:
+  - id: kc_definition_of_ledger
+    label: Definition of ledger
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Create a question that asks the user to identify the ledger as the principal
+        book of entry. Provide four options describing different accounting books
+        and ask the user to pick the one that contains all accounts. Ensure distractor
+        options refer to journals or trial balances.
+      difficulty_calibration: M
+      example_seed: Which book of account is commonly referred to as the 'Principal
+        Book' in accounting?
+  - id: kc_ledger_account_structure
+    label: Ledger account structure
+    atomic: true
+    depends_on:
+    - kc_definition_of_ledger
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: VSAQ
+      recipe: Provide a simple T-shaped account template format and ask the user to
+        label the Debit side, Credit side, and specify where the Particulars, Journal
+        Folio, and Amount columns are located. Ensure the student demonstrates correct
+        spatial arrangement of these headers.
+      difficulty_calibration: E
+      example_seed: Draw a standard T-format of a ledger account and label the four
+        main columns on both the debit and credit sides.
+  - id: kc_ledger_posting_process
+    label: Ledger posting process
+    atomic: true
+    depends_on:
+    - kc_ledger_account_structure
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      question_types:
+      - Numerical
+      - CaseBased
+      - LAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Analyse
+        - MCQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Present three simple journal entries involving cash and credit transactions.
+        Instruct the student to post these entries into the respective ledger accounts
+        while maintaining the double-entry principle. Require them to correctly select
+        the contra-account for each entry.
+      difficulty_calibration: M
+      example_seed: Given the journal entry 'Cash A/c Dr. To Sales A/c', show the
+        correct posting in the Cash ledger account.
+  - id: kc_balancing_ledger_accounts
+    label: Balancing ledger accounts
+    atomic: true
+    depends_on:
+    - kc_ledger_posting_process
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      question_types:
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Provide a list of five transactions for a single account over a period.
+        Ask the student to calculate the totals for both sides and determine the balance
+        carried down (c/d) or brought down (b/d). Emphasize the necessity of identifying
+        the account's nature (debit or credit balance) based on the final result.
+      difficulty_calibration: H
+      example_seed: After recording several cash transactions in the Cash account,
+        determine whether the ledger shows a debit or credit balance at the end of
+        the month.
+  - id: kc_purpose_of_ledger
+    label: Purpose of ledger
+    atomic: true
+    depends_on:
+    - kc_definition_of_ledger
+    supports:
+      bloom:
+      - Understand
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Ask the student to evaluate why the ledger is superior to the journal
+        for summarization purposes. Instruct them to contrast how a specific entity's
+        total dues or total sales are retrieved from a journal versus a ledger account.
+        Require at least three distinct points explaining the advantage of this organization
+        for management decision-making.
+      difficulty_calibration: H
+      example_seed: Explain why a manager would prefer to examine the ledger rather
+        than the journal when assessing the total amount owed by a specific credit
+        customer.
+  notes_for_planner: The concept dependency structure is linear and well-defined (Definition
+    -> Structure -> Posting -> Balancing; Definition -> Purpose). Every concept has
+    at least one associated recipe. No forbidden bloom/question-type combinations
+    were detected in the provided recipes.
+- subtopic_id: st_11_accountancy_003_006
+  parent_topic_id: tp_11_accountancy_003
+  parent_chapter_id: ch_11_accountancy_003
+  class_level: 11
+  subject: Accountancy
+  display_name: 3.6 Posting from Journal
+  source_pages: []
+  key_concepts:
+  - id: kc_journal_posting_definition
+    label: definition of journal posting
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Draft a multiple-choice question that defines the process of transferring
+        journal entries to ledger accounts. Ensure the distractors represent common
+        misconceptions like journalizing, balancing, or trial balance preparation.
+      difficulty_calibration: E
+      example_seed: Which of the following best describes the process of 'posting'
+        in accounting?
+  - id: kc_ledger_account_transfer
+    label: transfer to ledger accounts
+    atomic: true
+    depends_on:
+    - kc_journal_posting_definition
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a simple journal entry involving two accounts. Require the student
+        to calculate the balance or show the ledger account impact based on the given
+        entry.
+      difficulty_calibration: M
+      example_seed: A journal entry shows Cash Dr. and Sales Cr.; show how this is
+        posted to the Cash Account.
+  - id: kc_debit_entry_posting
+    label: posting debit side entries
+    atomic: true
+    depends_on:
+    - kc_ledger_account_transfer
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - Numerical
+      - CaseBased
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Create a scenario with three varied journal entries including one with
+        multiple debits. Ask the student to construct the relevant debit-side ledger
+        postings for the specific account mentioned.
+      difficulty_calibration: M
+      example_seed: Given the entry for purchase of machinery, record the debit posting
+        in the Machinery Account ledger.
+  - id: kc_credit_entry_posting
+    label: posting credit side entries
+    atomic: true
+    depends_on:
+    - kc_ledger_account_transfer
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - Numerical
+      - CaseBased
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Present a business transaction involving a compound journal entry. Ask
+        the student to identify which specific accounts receive credit postings and
+        justify the direction based on the rules of debit and credit.
+      difficulty_calibration: H
+      example_seed: Identify the credit postings required for a transaction where
+        goods are sold for cash and credit.
+  - id: kc_cross_referencing_process
+    label: process of cross referencing
+    atomic: true
+    depends_on:
+    - kc_debit_entry_posting
+    - kc_credit_entry_posting
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - SAQ
+      - VSAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: VSAQ
+      recipe: Explain the significance of the Folio (LF/JF) column in the ledger and
+        journal. Ask for the specific purpose of cross-referencing in the context
+        of audit trails.
+      difficulty_calibration: E
+      example_seed: Why is the Journal Folio column filled during the posting process?
+  notes_for_planner: All concepts have at least one valid recipe, dependency graph
+    is acyclic, and all references are valid. The curriculum covers a logical flow
+    from definition through technical posting procedures to audit trail documentation.
+- subtopic_id: st_11_accountancy_004_001
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.1 Cash Book
+  source_pages: []
+  key_concepts:
+  - id: kc_cash_book_definition
+    label: definition of cash book
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Draft a multiple-choice question asking for the core classification
+        of a Cash Book in accounting. Ensure the options differentiate between a journal,
+        a ledger, and a subsidiary book.
+      difficulty_calibration: E
+      example_seed: Which of the following best describes the Cash Book?
+  - id: kc_cash_transaction_recording
+    label: recording cash transactions
+    atomic: true
+    depends_on:
+    - kc_cash_book_definition
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of 5-7 varied transactions involving cash receipts, cash
+        payments, and contra entries. Require the student to post these transactions
+        into a double-column cash book and determine the final closing balance.
+      difficulty_calibration: M
+      example_seed: 'Prepare a double column cash book from the following transactions:
+        Opening balance, cash sales, rent paid by cheque, and bank deposit.'
+  - id: kc_cash_book_format
+    label: format of cash book
+    atomic: true
+    depends_on:
+    - kc_cash_book_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: SAQ
+      recipe: Ask the student to explain the purpose of the 'Cash' and 'Bank' columns
+        in a double-column cash book. Instruct them to describe how these columns
+        differentiate between liquidity types.
+      difficulty_calibration: M
+      example_seed: Why are two separate columns for cash and bank maintained in a
+        single book?
+  - id: kc_cash_book_purpose
+    label: purpose of cash book
+    atomic: true
+    depends_on:
+    - kc_cash_book_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Present a short scenario where a business owner struggles to track petty
+        expenses and bank reconciliation. Ask the student to analyze how specific
+        features of a cash book help resolve these managerial accounting issues.
+      difficulty_calibration: H
+      example_seed: A store manager finds it difficult to reconcile their bank balance
+        with the ledger; analyze how the cash book acts as both a book of original
+        entry and a ledger.
+  notes_for_planner: All concepts are covered with at least one recipe. No forbidden
+    combinations are present. Dependency graph is a DAG. All recipes map to existing
+    concepts.
+- subtopic_id: st_11_accountancy_004_002
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.2 Purchases (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_purchases_journal_definition
+    label: Purchases Journal Definition
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Provide a question asking for the specific purpose of a Purchases Journal
+        in accounting. Ensure options include different types of books of original
+        entry like Sales Book, Cash Book, and Journal Proper.
+      difficulty_calibration: E
+      example_seed: Which of the following transactions is recorded in the Purchases
+        Journal?
+  - id: kc_credit_purchase_recording
+    label: Recording Credit Purchases
+    atomic: true
+    depends_on:
+    - kc_purchases_journal_definition
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Analyse
+        - MCQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of 5 mixed transactions including credit purchases of
+        goods, cash purchases of goods, and credit purchases of assets. Ask the student
+        to identify which transactions should be recorded in the Purchases Journal
+        and calculate the total amount.
+      difficulty_calibration: M
+      example_seed: From the following transactions, calculate the total value to
+        be recorded in the Purchases Journal for the month of April.
+  - id: kc_cash_purchase_exclusion
+    label: Exclusion of Cash Purchases
+    atomic: true
+    depends_on:
+    - kc_purchases_journal_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Formulate an Assertion about why cash purchases are excluded from the
+        Purchases Journal and a Reason regarding the nature of the Cash Book. Ask
+        the student to evaluate the relationship and validity of both statements.
+      difficulty_calibration: M
+      example_seed: 'Assertion: Cash purchases of goods are not recorded in the Purchases
+        Journal. Reason: All cash transactions are recorded exclusively in the Cash
+        Book.'
+  - id: kc_source_document_invoices
+    label: Source Document Invoices
+    atomic: true
+    depends_on:
+    - kc_credit_purchase_recording
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Apply
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: VSAQ
+      recipe: Ask the student to define the role of an inward invoice as a source
+        document. Require them to explain why this document is essential for entries
+        made in the Purchases Journal.
+      difficulty_calibration: E
+      example_seed: What is an inward invoice and why is it considered the source
+        document for the Purchases Journal?
+  notes_for_planner: The concept dependency graph is acyclic. All recipes adhere to
+    the provided pedagogical constraints and forbidden combinations. The subject matter
+    supports 4 distinct question lines corresponding to the 4 concepts.
+- subtopic_id: st_11_accountancy_004_003
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.3 Purchases Return (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_purchases_return_purpose
+    label: purpose of purchases return book
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Construct a multiple-choice question that asks for the primary reason
+        a business maintains a separate Purchases Return Book. Ensure distractors
+        include incorrect books such as the Cash Book or Sales Book.
+      difficulty_calibration: E
+      example_seed: Which of the following is the main objective of maintaining a
+        Purchases Return Book?
+  - id: kc_debit_note_issuance
+    label: issuance of debit note
+    atomic: true
+    depends_on:
+    - kc_purchases_return_purpose
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: CaseBased
+      recipe: Present a short business scenario where goods are returned to a supplier
+        due to quality defects. Ask the student to identify who issues the Debit Note
+        and to which account it is sent.
+      difficulty_calibration: M
+      example_seed: X Ltd. returns defective machinery parts to Y Suppliers; explain
+        the accounting document X Ltd. must issue to notify Y Suppliers of the adjustment.
+  - id: kc_recording_return_outward
+    label: recording return outward transactions
+    atomic: true
+    depends_on:
+    - kc_debit_note_issuance
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Analyse
+        - MCQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of transactions involving credit purchases and subsequent
+        returns to multiple suppliers. Require the student to select only the relevant
+        transactions and record them in the proper format for a Purchases Return Book.
+      difficulty_calibration: M
+      example_seed: From the following transactions, prepare the Purchases Return
+        Book for the month of January 2024.
+  - id: kc_posting_return_to_ledger
+    label: posting returns to ledger accounts
+    atomic: true
+    depends_on:
+    - kc_recording_return_outward
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - Numerical
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: LAQ
+      recipe: Provide a completed Purchases Return Book and ask the student to detail
+        the ledger posting process. The student must identify which specific accounts
+        (Supplier's account and Return Outward account) are debited or credited and
+        why.
+      difficulty_calibration: H
+      example_seed: Given the total of the Purchases Return Book, describe the step-by-step
+        procedure to post these entries into the personal accounts of creditors and
+        the Return Outward account.
+  notes_for_planner: The pedagogy allows for a clear progression from conceptual understanding
+    of the book to numerical recording and final ledger posting. All 4 concepts are
+    covered with at least one valid recipe.
+- subtopic_id: st_11_accountancy_004_004
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.4 Sales (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_sales_journal_purpose
+    label: Purpose of Sales Journal
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Draft a multiple-choice question that asks to identify which transactions
+        are recorded in the Sales Journal. Include distractors that are cash sales
+        or credit purchases to test the distinction between book types.
+      difficulty_calibration: M
+      example_seed: Which of the following transactions would be recorded in the Sales
+        Journal?
+  - id: kc_credit_sales_recording
+    label: Recording credit sales transactions
+    atomic: true
+    depends_on:
+    - kc_sales_journal_purpose
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Analyse
+        - MCQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of mixed business transactions involving cash sales,
+        credit sales, and asset sales. Require the student to select and record only
+        the relevant credit sales of goods in a proper format.
+      difficulty_calibration: M
+      example_seed: Record the following credit sales transactions in the Sales Journal
+        of M/s Alpha Traders for January 2023.
+  - id: kc_sales_journal_format
+    label: Format of Sales Journal
+    atomic: true
+    depends_on:
+    - kc_sales_journal_purpose
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: VSAQ
+      recipe: Ask the student to list the mandatory columns required in a standard
+        Sales Journal format. Ensure the answer includes date, particulars, invoice
+        number, L.F., and amount.
+      difficulty_calibration: E
+      example_seed: List the column headings used in a standard Sales Journal.
+  - id: kc_trade_discount_deduction
+    label: Deduction of trade discount
+    atomic: true
+    depends_on:
+    - kc_credit_sales_recording
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: CaseBased
+      recipe: Present a short business scenario where a customer receives a quantity-based
+        trade discount and a bulk-order discount. Ask the student to calculate the
+        net amount to be recorded in the Sales Journal.
+      difficulty_calibration: H
+      example_seed: A company sells 100 units at 50 each with a 10% trade discount
+        and an additional 5% cash discount for early payment; calculate the amount
+        to enter in the Sales Book.
+  - id: kc_sales_journal_posting
+    label: Posting to ledger accounts
+    atomic: true
+    depends_on:
+    - kc_credit_sales_recording
+    - kc_sales_journal_format
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - Numerical
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Provide a fully filled Sales Journal for a month and ask the student
+        to detail the process of posting these totals to the respective Sales Account
+        and individual Customer Accounts in the Ledger. Include a question about the
+        final impact of these postings on the trial balance.
+      difficulty_calibration: H
+      example_seed: Explain the step-by-step process of posting the monthly total
+        of the Sales Journal to the Sales Account and how individual entries are reflected
+        in personal accounts.
+  notes_for_planner: 'The dependency chain is well-structured: purpose leads to format
+    and recording, which then flow into trade discount and posting. Sufficient variety
+    of question types provided across Bloom''s taxonomy.'
+- subtopic_id: st_11_accountancy_004_005
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.5 Sales Return (Journal) Book
+  source_pages: []
+  key_concepts:
+  - id: kc_definition_sales_return_book
+    label: Definition of sales return book
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Draft an MCQ asking for the specific purpose of a Sales Return Book.
+        Ensure distractors include other subsidiary books like Purchase Return or
+        Cash Book. Focus on the nature of transactions recorded in this book.
+      difficulty_calibration: E
+      example_seed: Which of the following transactions is recorded in the Sales Return
+        Book?
+  - id: kc_credit_note_function
+    label: Function of credit note
+    atomic: true
+    depends_on:
+    - kc_definition_sales_return_book
+    supports:
+      bloom:
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - AR
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Provide an Assertion stating that a credit note is issued to the customer
+        upon receiving returned goods. Provide a Reason explaining the effect on the
+        customer's account balance. Ask the student to evaluate if the reason correctly
+        explains the assertion.
+      difficulty_calibration: H
+      example_seed: 'Assertion: A credit note is issued when goods are returned by
+        a customer. Reason: It informs the customer that their account has been credited
+        with the value of the returned goods.'
+  - id: kc_recording_criteria_sales_return
+    label: Criteria for recording sales return
+    atomic: true
+    depends_on:
+    - kc_definition_sales_return_book
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of mixed business transactions, including cash sales,
+        credit sales, and returns of credit sales. Ask the student to identify which
+        transactions belong in the Sales Return Book and calculate the total amount
+        to be recorded.
+      difficulty_calibration: M
+      example_seed: From the following transactions, identify those to be recorded
+        in the Sales Return Book and calculate the total value.
+  - id: kc_posting_to_ledger
+    label: Posting to ledger accounts
+    atomic: true
+    depends_on:
+    - kc_recording_criteria_sales_return
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - Numerical
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Present a short list of transactions recorded in the Sales Return Book
+        over a period. Ask the student to record these in the Sales Return Book journal
+        format and subsequently post them to the relevant Customer Ledger account
+        and the Sales Return account.
+      difficulty_calibration: H
+      example_seed: Record the following sales returns for the month of January and
+        post them to the respective ledger accounts.
+  notes_for_planner: The concept dependency chain is linear and sound. Each concept
+    is supported by at least one recipe. No forbidden combinations were detected in
+    the provided recipes.
+- subtopic_id: st_11_accountancy_004_006
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.6 Journal Proper
+  source_pages: []
+  key_concepts:
+  - id: kc_journal_proper_definition
+    label: Definition of journal proper
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Draft a question that tests the student's ability to identify the primary
+        purpose of the Journal Proper among the other special purpose books. Present
+        four options where three are books for specific recurring transactions like
+        cash or sales and one is the Journal Proper.
+      difficulty_calibration: M
+      example_seed: Which of the following transactions would be recorded in the Journal
+        Proper rather than a specialized subsidiary book?
+  - id: kc_non_cash_transactions
+    label: Recording non-cash transactions
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Analyse
+        - MCQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: CaseBased
+      recipe: Provide a brief scenario of a business owner engaging in various activities
+        including cash sales, credit sales, and a non-cash exchange (e.g., bartering
+        goods for office equipment). Ask the student to identify which specific transaction
+        belongs in the Journal Proper and justify why it cannot be recorded in other
+        books.
+      difficulty_calibration: H
+      example_seed: Given a list of diverse business activities, categorize each into
+        its respective subsidiary book including the Journal Proper.
+  - id: kc_credit_purchase_assets
+    label: Credit purchase of fixed assets
+    atomic: true
+    depends_on:
+    - kc_non_cash_transactions
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a specific transaction involving the purchase of a fixed asset
+        like machinery or furniture on credit. Require the student to prepare the
+        correct journal entry format, including the appropriate debit and credit accounts,
+        to show how non-merchandise assets are recorded.
+      difficulty_calibration: M
+      example_seed: Pass the journal entry for the purchase of an office computer
+        on credit from TechSolutions for Rs 25,000.
+  - id: kc_opening_entries
+    label: Recording opening entries
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      question_types:
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Apply
+        - MCQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: Numerical
+      recipe: Present a list of assets and liabilities from the previous year's balance
+        sheet. Instruct the student to draft the opening entry in the Journal Proper,
+        ensuring that the total debits equal total credits.
+      difficulty_calibration: H
+      example_seed: Prepare the opening journal entry based on the provided list of
+        opening balances for assets and liabilities as of April 1st.
+  - id: kc_adjusting_entries
+    label: Recording adjusting entries
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - SAQ
+      - LAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Evaluate
+        - SAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: SAQ
+      recipe: Describe a year-end adjustment scenario such as outstanding wages or
+        prepaid insurance. Ask the student to explain the impact of this adjustment
+        on the financial statements and provide the journal entry needed to record
+        it in the Journal Proper.
+      difficulty_calibration: H
+      example_seed: Why are adjusting entries passed at the end of the year and how
+        are they reflected in the Journal Proper?
+  - id: kc_rectification_entries
+    label: Recording rectification entries
+    atomic: true
+    depends_on:
+    - kc_journal_proper_definition
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - SAQ
+      - LAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: LAQ
+      recipe: Present a scenario where a common accounting error was made, such as
+        a wrong amount posted or a double-posting. Ask the student to identify the
+        nature of the error and provide a step-by-step logical explanation of the
+        rectification entry required in the Journal Proper to correct the books.
+      difficulty_calibration: H
+      example_seed: How would you rectify a credit sale of Rs 5000 to Mr. X that was
+        mistakenly recorded as Rs 500 in the sales book?
+  notes_for_planner: All concepts are covered by at least one recipe and no forbidden
+    combinations are violated. The dependency chain flows correctly from the definition
+    to specific application areas like opening, adjusting, and rectification entries.
+- subtopic_id: st_11_accountancy_004_007
+  parent_topic_id: tp_11_accountancy_004
+  parent_chapter_id: ch_11_accountancy_004
+  class_level: 11
+  subject: Accountancy
+  display_name: 4.7 Balancing the Accounts
+  source_pages: []
+  key_concepts:
+  - id: kc_account_balancing_definition
+    label: definition of account balancing
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Construct a multiple-choice question asking for the definition or purpose
+        of balancing an account in the ledger. Ensure the distractors represent incorrect
+        accounting procedures or unrelated ledger functions.
+      difficulty_calibration: E
+      example_seed: What is the primary purpose of balancing an account in a ledger?
+  - id: kc_debit_total_calculation
+    label: calculation of debit side total
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Apply
+      question_types:
+      - MCQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Apply
+        - SAQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of three to five transactions affecting a single ledger
+        account on the debit side. Ask the student to calculate the sum total of these
+        entries accurately.
+      difficulty_calibration: E
+      example_seed: 'Given the following debits: Cash 500, Bank 200, and Purchases
+        300, calculate the total debit side balance.'
+  - id: kc_credit_total_calculation
+    label: calculation of credit side total
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Apply
+      question_types:
+      - MCQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Apply
+        - SAQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: MCQ
+      recipe: Present a ledger account with 3-4 credit-side entries (amounts given).
+        Ask the student to identify the correct credit side total from four options.
+        Include one distractor that is the debit total and one that is an off-by-one
+        sum error. Marks 1, class 11 whole-number amounts only.
+      difficulty_calibration: E
+      example_seed: The credit side of a ledger shows entries of Rs 500, Rs 1200,
+        and Rs 800. What is the credit side total?
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a partial ledger account with 4-5 credit-side entries. Student
+        must sum all credit amounts and write the credit total. Expect 2-step working
+        (list amounts, add). Marks 2, use whole-number rupee values appropriate for
+        class 11.
+      difficulty_calibration: M
+      example_seed: From the following ledger entries on the credit side — Sales Rs
+        3000, Returns Rs 400, Discount Rs 150 — calculate the total of the credit
+        side.
+  - id: kc_balancing_figure_determination
+    label: determining the balancing figure
+    atomic: true
+    depends_on:
+    - kc_debit_total_calculation
+    - kc_credit_total_calculation
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      question_types:
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Apply
+        - LAQ
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: Numerical
+      recipe: Present a T-account table with mixed debits and credits of varying amounts.
+        Instruct the student to determine the balancing figure and state whether it
+        is a debit or credit balance.
+      difficulty_calibration: H
+      example_seed: In a T-account with total debits of 1200 and total credits of
+        850, identify the balancing figure and its nature.
+  - id: kc_balance_carried_down
+    label: reporting balance carried down
+    atomic: true
+    depends_on:
+    - kc_balancing_figure_determination
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: SAQ
+      recipe: Describe a scenario where a business closes its books at the end of
+        a month. Ask the student to explain exactly where the 'balance c/d' is written
+        and why it is placed on the side with the lower total.
+      difficulty_calibration: M
+      example_seed: Where is the balance carried down (c/d) recorded when the debit
+        side is greater than the credit side in a ledger account?
+  notes_for_planner: Please ensure every concept defined in the subtopic is covered
+    by at least one recipe and that required bloom levels specified in the pedagogy
+    are met.
+- subtopic_id: st_11_accountancy_005_001
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: Learning Objectives
+  source_pages: []
+  key_concepts:
+  - id: kc_bank_reconciliation_definition
+    label: definition of bank reconciliation statement
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Construct a multiple-choice question that asks for the primary purpose
+        of a Bank Reconciliation Statement. Ensure the distractors represent other
+        accounting documents or unrelated financial reports to test conceptual clarity.
+      difficulty_calibration: E
+      example_seed: Which of the following best describes the primary purpose of preparing
+        a Bank Reconciliation Statement?
+  - id: kc_cash_book_pass_book_discrepancy
+    label: causes of difference between cash book and pass book
+    atomic: true
+    depends_on:
+    - kc_bank_reconciliation_definition
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Remember
+        - CaseBased
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Create an Assertion-Reasoning question involving a common cause of discrepancy,
+        such as 'cheques issued but not yet presented'. The assertion should state
+        the impact on the bank balance, and the reason should explain the timing difference
+        between the cash book and pass book entries.
+      difficulty_calibration: H
+      example_seed: 'Assertion: A cheque issued by the business but not yet cleared
+        causes the pass book balance to be higher than the cash book balance; Reason:
+        Entries in the cash book are made immediately upon issuance, while the bank
+        records it only after clearance.'
+  - id: kc_brs_preparation_procedure
+    label: procedure for preparing bank reconciliation statement
+    atomic: true
+    depends_on:
+    - kc_cash_book_pass_book_discrepancy
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - SAQ
+      - LAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+      - - Evaluate
+        - CaseBased
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of transactions including opening cash book balance,
+        bank charges, direct deposits by customers, and uncredited cheques. Instruct
+        the student to calculate the balance as per the pass book by identifying which
+        items should be added or subtracted.
+      difficulty_calibration: M
+      example_seed: Given a debit balance of 10,000 in the cash book, calculate the
+        pass book balance if 2,000 worth of cheques were issued but not yet presented
+        for payment.
+- subtopic_id: st_11_accountancy_005_002
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: Introduction to Bank Reconciliation
+  source_pages: []
+  key_concepts:
+  - id: kc_purpose_of_brs
+    label: Purpose of Bank Reconciliation
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Analyse
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Construct a multiple-choice question that tests the student's ability
+        to identify why a business prepares a BRS. Provide four distinct reasons,
+        where only one correctly highlights the identification of differences between
+        the Cash Book and Pass Book.
+      difficulty_calibration: M
+      example_seed: Which of the following is the primary purpose of preparing a Bank
+        Reconciliation Statement?
+  - id: kc_definition_of_brs
+    label: Definition of Bank Reconciliation Statement
+    atomic: true
+    depends_on:
+    - kc_purpose_of_brs
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: VSAQ
+      recipe: Draft a very short answer question asking the student to define a Bank
+        Reconciliation Statement in their own words. Ensure the answer must reference
+        the comparison between the Bank Column of the Cash Book and the Pass Book.
+      difficulty_calibration: E
+      example_seed: Define the term Bank Reconciliation Statement.
+  - id: kc_reconciliation_of_balances
+    label: Reconciling bank and cash books
+    atomic: true
+    depends_on:
+    - kc_definition_of_brs
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - Numerical
+      - CaseBased
+      - SAQ
+      - LAQ
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Evaluate
+        - MCQ
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Create a numerical problem where a firm's bank balance as per Cash Book
+        is given, along with three specific transactions such as 'cheques issued but
+        not yet presented' and 'bank charges debited'. Require the student to calculate
+        the balance as per the Pass Book.
+      difficulty_calibration: M
+      example_seed: If the balance as per Cash Book is Rs. 10,000 and cheques issued
+        but not yet presented amount to Rs. 2,000, what is the balance as per Pass
+        Book?
+  - id: kc_causes_of_discrepancy
+    label: Causes of bank balance discrepancy
+    atomic: true
+    depends_on:
+    - kc_definition_of_brs
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Formulate an Assertion-Reasoning question regarding the causes of discrepancies
+        in bank balances. The assertion should state a specific accounting scenario
+        involving timing differences, and the reason should correctly explain why
+        this leads to a difference in balances.
+      difficulty_calibration: H
+      example_seed: 'Assertion: Cheques deposited but not yet cleared cause the Pass
+        Book balance to be lower than the Cash Book balance. Reason: The bank only
+        updates the account after the clearing process is completed.'
+- subtopic_id: st_11_accountancy_005_003
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: 5.1 Need for Reconciliation
+  source_pages: []
+  key_concepts:
+  - id: kc_bank_passbook_function
+    label: Function of bank passbook
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Construct a multiple-choice question that tests the definition of a
+        bank passbook from the customer's perspective. Ensure the distractors represent
+        other accounting records like the journal or ledger to verify conceptual clarity.
+      difficulty_calibration: E
+      example_seed: Which of the following best describes the function of a bank passbook
+        from a business entity's perspective?
+  - id: kc_cash_book_bank_column
+    label: Cash book bank column
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a list of basic transactions involving deposits and withdrawals,
+        and ask the student to determine the closing balance of the bank column in
+        the cash book. Include at least one error or omission to test the ability
+        to apply correct accounting principles.
+      difficulty_calibration: H
+      example_seed: Starting with a cash book bank balance of 5000, prepare the bank
+        column entry for a deposit of 2000 and a cheque issued for 1500.
+  - id: kc_reconciliation_necessity
+    label: Necessity for bank reconciliation
+    atomic: true
+    depends_on:
+    - kc_bank_passbook_function
+    - kc_cash_book_bank_column
+    supports:
+      bloom:
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - LAQ
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: CaseBased
+      recipe: Present a business scenario where discrepancies exist between a firm's
+        records and bank statements due to unrecorded transactions. Ask the student
+        to evaluate why relying on only one of these sources would result in an inaccurate
+        financial report.
+      difficulty_calibration: H
+      example_seed: A company discovers a discrepancy between their cash book and
+        passbook; explain the risks of ignoring this gap during the audit process.
+  - id: kc_timing_differences
+    label: Causes of timing differences
+    atomic: true
+    depends_on:
+    - kc_reconciliation_necessity
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Draft an Assertion and a Reason focused on why cheques issued but not
+        yet presented cause a time lag in record matching. Ensure the Reason correctly
+        identifies the delay in processing time as the analytical basis for the Assertion.
+      difficulty_calibration: M
+      example_seed: 'Assertion: A cheque issued by the firm but not yet cleared by
+        the bank causes a difference in balances. Reason: Banks record transactions
+        only after the physical clearance of the instrument.'
+  notes_for_planner: The concept graph is well-defined. Each concept has at least
+    one recipe. The pedagogical setup covers a good range of Bloom's taxonomy and
+    difficulty levels without violating the defined constraints.
+- subtopic_id: st_11_accountancy_005_004
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: 5.1.1 Timing Differences
+  source_pages: []
+  key_concepts:
+  - id: kc_timing_differences
+    label: concept of timing differences
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - AR
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Create a multiple-choice question that defines timing differences in
+        the context of Bank Reconciliation Statements. Ensure the distractors represent
+        permanent accounting errors rather than temporary timing delays.
+      difficulty_calibration: M
+      example_seed: Which of the following describes a timing difference in a Bank
+        Reconciliation Statement?
+  - id: kc_cheques_issued_not_presented
+    label: cheques issued but not presented
+    atomic: true
+    depends_on:
+    - kc_timing_differences
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - Numerical
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Provide a starting balance as per the cash book and a list of transactions,
+        specifically including a cheque issued but not yet cleared. Ask the student
+        to calculate the adjusted balance as per the bank statement.
+      difficulty_calibration: H
+      example_seed: If the cash book balance is $5,000 and cheques totaling $1,200
+        were issued but not presented, what is the balance as per bank statement?
+  - id: kc_cheques_deposited_not_cleared
+    label: cheques deposited but not cleared
+    atomic: true
+    depends_on:
+    - kc_timing_differences
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      - Numerical
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - Numerical
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Formulate an assertion regarding the effect of an uncleared cheque on
+        the bank balance and a reason explaining the timing gap. Ensure the student
+        must verify both the factual accuracy of the impact on the passbook and the
+        logical link between them.
+      difficulty_calibration: M
+      example_seed: 'Assertion: Cheques deposited but not cleared reduce the balance
+        as per the passbook compared to the cash book. Reason: Banks only credit the
+        account once the clearing process is complete.'
+  - id: kc_bank_reconciliation_need
+    label: need for bank reconciliation
+    atomic: true
+    depends_on:
+    - kc_cheques_issued_not_presented
+    - kc_cheques_deposited_not_cleared
+    supports:
+      bloom:
+      - Understand
+      - Evaluate
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - CaseBased
+      difficulty_bands:
+      - E
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: CaseBased
+      recipe: Present a short scenario where a business discovers a discrepancy between
+        its cash book and bank passbook. Ask the student to justify why regular reconciliation
+        is necessary for internal control and financial accuracy.
+      difficulty_calibration: H
+      example_seed: A company notices a $500 difference at month-end; explain the
+        importance of preparing a BRS to identify potential fraud or errors.
+  notes_for_planner: 'The concept dependency chain is direct: timing differences ->
+    individual cheque issues/deposits -> need for reconciliation. The recipes cover
+    all 4 concepts with appropriate bloom levels and question types.'
+- subtopic_id: st_11_accountancy_005_005
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: 5.1.2 Differences Caused by Errors
+  source_pages: []
+  key_concepts:
+  - id: kc_types_of_accounting_errors
+    label: types of accounting errors
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Remember
+      question_type: MCQ
+      recipe: Provide a definition or scenario and ask the user to identify the specific
+        type of accounting error from options like errors of omission, commission,
+        principle, or clerical errors. Ensure the distractors are other common accounting
+        errors to test factual knowledge.
+      difficulty_calibration: E
+      example_seed: Which type of error occurs when a transaction is entered in the
+        wrong class of account?
+  - id: kc_impact_of_errors_on_balances
+    label: impact of errors on balances
+    atomic: true
+    depends_on:
+    - kc_types_of_accounting_errors
+    supports:
+      bloom:
+      - Understand
+      - Analyse
+      - Evaluate
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos:
+      - - Understand
+        - AR
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Formulate an Assertion about the impact of a specific error on the Trial
+        Balance total, and provide a Reason that justifies or contradicts this claim.
+        The generator must ensure the error type (e.g., one-sided vs two-sided) determines
+        whether the balance is affected, requiring deep analysis by the student.
+      difficulty_calibration: H
+      example_seed: 'Assertion: An error of principle does not affect the agreement
+        of a Trial Balance. Reason: Both debit and credit sides are recorded correctly
+        in the subsidiary books.'
+  - id: kc_identification_of_recording_errors
+    label: identification of recording errors
+    atomic: true
+    depends_on:
+    - kc_types_of_accounting_errors
+    supports:
+      bloom:
+      - Understand
+      - Apply
+      - Analyse
+      question_types:
+      - MCQ
+      - SAQ
+      - LAQ
+      - Numerical
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Apply
+      question_type: Numerical
+      recipe: Present a short excerpt of a ledger account or a list of transactions
+        containing a hidden error (e.g., transposition, omission, or wrong posting).
+        Ask the student to identify the specific error and calculate the amount by
+        which the Trial Balance would be imbalanced.
+      difficulty_calibration: M
+      example_seed: A credit sale of 500 to X was recorded as 50. Calculate the impact
+        on the sales ledger and the Trial Balance.
+  - id: kc_reconciliation_of_error_discrepancies
+    label: reconciliation of error discrepancies
+    atomic: true
+    depends_on:
+    - kc_impact_of_errors_on_balances
+    - kc_identification_of_recording_errors
+    supports:
+      bloom:
+      - Apply
+      - Analyse
+      - Evaluate
+      - Create
+      question_types:
+      - SAQ
+      - LAQ
+      - Numerical
+      - CaseBased
+      difficulty_bands:
+      - M
+      - H
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Evaluate
+      question_type: CaseBased
+      recipe: Create a brief case study of a business where the Trial Balance fails
+        to reconcile after a series of diverse transactions. Ask the student to evaluate
+        which errors were likely to cause the difference versus which errors would
+        remain undetected by the Trial Balance.
+      difficulty_calibration: H
+      example_seed: The trial balance of ABC Ltd does not match. Given the list of
+        four transactions, evaluate which ones contributed to the difference and provide
+        the necessary adjustment entries.
+  notes_for_planner: The current recipe list is sparse and does not cover every concept
+    defined in the subtopic. Please ensure every concept in the 'concepts' list has
+    at least one associated recipe.
+- subtopic_id: st_11_accountancy_005_006
+  parent_topic_id: tp_11_accountancy_005
+  parent_chapter_id: ch_11_accountancy_005
+  class_level: 11
+  subject: Accountancy
+  display_name: Test Your Understanding
+  source_pages: []
+  key_concepts:
+  - id: kc_purpose_of_brs
+    label: purpose of bank reconciliation
+    atomic: true
+    depends_on: []
+    supports:
+      bloom:
+      - Remember
+      - Understand
+      question_types:
+      - MCQ
+      - VSAQ
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos:
+      - - Understand
+        - VSAQ
+    modulation_recipes:
+    - bloom: Understand
+      question_type: MCQ
+      recipe: Formulate a question that asks the student to identify the primary objective
+        of preparing a Bank Reconciliation Statement. Provide four distractors that
+        represent unrelated accounting tasks or incorrect justifications for the statement.
+        Ensure the correct option highlights the reconciliation of differences between
+        cash book and pass book balances.
+      difficulty_calibration: E
+      example_seed: Which of the following is the primary purpose of preparing a Bank
+        Reconciliation Statement?
+  - id: kc_causes_of_discrepancy
+    label: causes of bank balance discrepancy
+    atomic: true
+    depends_on:
+    - kc_purpose_of_brs
+    supports:
+      bloom:
+      - Understand
+      - Analyse
+      question_types:
+      - MCQ
+      - AR
+      - SAQ
+      difficulty_bands:
+      - E
+      - M
+      forbidden_combos: []
+    modulation_recipes:
+    - bloom: Analyse
+      question_type: AR
+      recipe: Create an Assertion (A) stating a common cause of discrepancy between
+        cash book and pass book, and a Reason (R) explaining why it causes a difference.
+        The student must determine if both are true and if the reason correctly explains
+        the assertion. Focus specifically on items like cheques issued but not yet
+        presented.
+      difficulty_calibration: M
+      example_seed: 'Assertion: Cheques issued but not yet presented for payment cause
+        a difference in the cash book and pass book balance. Reason: The cash book
+        records the cheque on the date of issue, but the bank only deducts it when
+        the cheque is actually presented for payment.'
+  notes_for_planner: This subtopic supports up to 2 distinct question lines without
+    repetition. Use kc_purpose_of_brs before kc_causes_of_discrepancy per the dependency
+    graph.

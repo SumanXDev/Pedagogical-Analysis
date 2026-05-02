@@ -1,0 +1,200 @@
+{
+  "doc_name": "NCERT class 12 accountancy chapter 10 Cash Flow Statement.json",
+  "structure": [
+    {
+      "title": "Preface",
+      "start_index": 1,
+      "end_index": 2,
+      "node_id": "0000",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Objectives of Cash Flow Statement",
+      "start_index": 2,
+      "end_index": 2,
+      "node_id": "0001",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Benefits of Cash Flow Statement",
+      "start_index": 2,
+      "end_index": 3,
+      "node_id": "0002",
+      "topics": [
+        "6.2 Benefits of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Cash and Cash Equivalents",
+      "start_index": 3,
+      "end_index": 3,
+      "node_id": "0003",
+      "topics": [
+        "6.3 Cash and Cash Equivalents"
+      ]
+    },
+    {
+      "title": "Cash Flows",
+      "start_index": 3,
+      "end_index": 3,
+      "node_id": "0004",
+      "topics": [
+        "6.4 Cash Flows"
+      ]
+    },
+    {
+      "title": "Classification of Activities for the Preparation of Cash Flow Statement",
+      "start_index": 3,
+      "end_index": 4,
+      "nodes": [
+        {
+          "title": "Cash from Operating Activities",
+          "start_index": 4,
+          "end_index": 4,
+          "node_id": "0006",
+          "topics": [
+            "6.5 Classification of Activities for the Preparation of Cash Flow Statement"
+          ]
+        },
+        {
+          "title": "Cash from Investing Activities",
+          "start_index": 4,
+          "end_index": 5,
+          "node_id": "0007",
+          "topics": [
+            "6.5 Classification of Activities for the Preparation of Cash Flow Statement"
+          ]
+        },
+        {
+          "title": "Cash from Financing Activities",
+          "start_index": 5,
+          "end_index": 7,
+          "node_id": "0008",
+          "topics": [
+            "6.5 Classification of Activities for the Preparation of Cash Flow Statement"
+          ]
+        },
+        {
+          "title": "Treatment of Some Peculiar Items",
+          "start_index": 7,
+          "end_index": 8,
+          "node_id": "0009",
+          "topics": [
+            "6.5 Classification of Activities for the Preparation of Cash Flow Statement"
+          ]
+        }
+      ],
+      "node_id": "0005",
+      "topics": [
+        "6.5 Classification of Activities for the Preparation of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Ascertaining Cash Flow from Operating Activities",
+      "start_index": 8,
+      "end_index": 10,
+      "nodes": [
+        {
+          "title": "Indirect Method",
+          "start_index": 10,
+          "end_index": 18,
+          "node_id": "0011",
+          "topics": [
+            "6.6 Ascertaining Cash Flow from Operating Activities"
+          ]
+        }
+      ],
+      "node_id": "0010",
+      "topics": [
+        "6.6 Ascertaining Cash Flow from Operating Activities"
+      ]
+    },
+    {
+      "title": "Ascertainment of Cash Flow from Investing and Financing Activities",
+      "start_index": 18,
+      "end_index": 21,
+      "node_id": "0012",
+      "topics": [
+        "6.7 Ascertainment of Cash Flow from Investing and Financing Activities"
+      ]
+    },
+    {
+      "title": "Preparation of Cash Flow Statement",
+      "start_index": 21,
+      "end_index": 35,
+      "node_id": "0013",
+      "topics": [
+        "6.8 Preparation of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Terms Introduced in the Chapter",
+      "start_index": 35,
+      "end_index": 35,
+      "node_id": "0014",
+      "topics": [
+        "6.8 Preparation of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Summary",
+      "start_index": 35,
+      "end_index": 36,
+      "node_id": "0015",
+      "topics": [
+        "6.8 Preparation of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Questions for Practice",
+      "start_index": 36,
+      "end_index": 36,
+      "nodes": [
+        {
+          "title": "Short Answer Questions",
+          "start_index": 36,
+          "end_index": 36,
+          "node_id": "0017",
+          "topics": [
+            "6.8 Preparation of Cash Flow Statement"
+          ]
+        },
+        {
+          "title": "Long Answer Questions",
+          "start_index": 36,
+          "end_index": 36,
+          "node_id": "0018",
+          "topics": [
+            "6.8 Preparation of Cash Flow Statement"
+          ]
+        },
+        {
+          "title": "Numerical Questions",
+          "start_index": 36,
+          "end_index": 46,
+          "node_id": "0019",
+          "topics": [
+            "6.8 Preparation of Cash Flow Statement"
+          ]
+        }
+      ],
+      "node_id": "0016",
+      "topics": [
+        "6.8 Preparation of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Answers to Test your Understanding",
+      "start_index": 46,
+      "end_index": 46,
+      "node_id": "0020",
+      "topics": [
+        "6.8 Preparation of Cash Flow Statement"
+      ]
+    }
+  ]
+}

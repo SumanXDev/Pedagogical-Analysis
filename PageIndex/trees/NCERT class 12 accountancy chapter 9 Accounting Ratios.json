@@ -1,0 +1,310 @@
+{
+  "doc_name": "NCERT class 12 accountancy chapter 9 Accounting Ratios.json",
+  "structure": [
+    {
+      "title": "Meaning of Accounting Ratios",
+      "start_index": 1,
+      "end_index": 2,
+      "node_id": "0000",
+      "topics": [
+        "3.1 Meaning of Financial Statements"
+      ]
+    },
+    {
+      "title": "Objectives of Ratio Analysis",
+      "start_index": 2,
+      "end_index": 2,
+      "node_id": "0001",
+      "topics": [
+        "3.3 Objectives of Financial Statements"
+      ]
+    },
+    {
+      "title": "Advantages of Ratio Analysis",
+      "start_index": 2,
+      "end_index": 4,
+      "node_id": "0002",
+      "topics": [
+        "3.5 Uses and Importance of Financial Statements"
+      ]
+    },
+    {
+      "title": "Limitations of Ratio Analysis",
+      "start_index": 4,
+      "end_index": 5,
+      "node_id": "0003",
+      "topics": [
+        "3.6 Limitations of Financial Statements"
+      ]
+    },
+    {
+      "title": "Types of Ratios",
+      "start_index": 5,
+      "end_index": 7,
+      "node_id": "0004",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    },
+    {
+      "title": "Liquidity Ratios",
+      "start_index": 7,
+      "end_index": 7,
+      "nodes": [
+        {
+          "title": "Current Ratio",
+          "start_index": 7,
+          "end_index": 8,
+          "node_id": "0006",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Quick or Liquid Ratio",
+          "start_index": 8,
+          "end_index": 11,
+          "node_id": "0007",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        }
+      ],
+      "node_id": "0005",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    },
+    {
+      "title": "Solvency Ratios",
+      "start_index": 11,
+      "end_index": 12,
+      "nodes": [
+        {
+          "title": "Debt-Equity Ratio",
+          "start_index": 12,
+          "end_index": 15,
+          "node_id": "0009",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Debt to Capital Employed Ratio",
+          "start_index": 15,
+          "end_index": 16,
+          "node_id": "0010",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Proprietary Ratio",
+          "start_index": 16,
+          "end_index": 16,
+          "node_id": "0011",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Total Assets to Debt Ratio",
+          "start_index": 16,
+          "end_index": 19,
+          "node_id": "0012",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Interest Coverage Ratio",
+          "start_index": 19,
+          "end_index": 20,
+          "node_id": "0013",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        }
+      ],
+      "node_id": "0008",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    },
+    {
+      "title": "Activity (or Turnover) Ratio",
+      "start_index": 20,
+      "end_index": 20,
+      "nodes": [
+        {
+          "title": "Inventory Turnover Ratio",
+          "start_index": 20,
+          "end_index": 24,
+          "node_id": "0015",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Trade Receivables Turnover Ratio",
+          "start_index": 24,
+          "end_index": 25,
+          "node_id": "0016",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Trade Payable Turnover Ratio",
+          "start_index": 25,
+          "end_index": 27,
+          "node_id": "0017",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Net Assets or Capital Employed Turnover Ratio",
+          "start_index": 27,
+          "end_index": 30,
+          "node_id": "0018",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        }
+      ],
+      "node_id": "0014",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    },
+    {
+      "title": "Profitability Ratios",
+      "start_index": 30,
+      "end_index": 30,
+      "nodes": [
+        {
+          "title": "Gross Profit Ratio",
+          "start_index": 30,
+          "end_index": 31,
+          "node_id": "0020",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Operating Ratio",
+          "start_index": 31,
+          "end_index": 31,
+          "node_id": "0021",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Operating Profit Ratio",
+          "start_index": 31,
+          "end_index": 33,
+          "node_id": "0022",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Net Profit Ratio",
+          "start_index": 33,
+          "end_index": 33,
+          "node_id": "0023",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Return on Capital Employed or Investment",
+          "start_index": 33,
+          "end_index": 34,
+          "node_id": "0024",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Return on Shareholders’ Funds",
+          "start_index": 34,
+          "end_index": 34,
+          "node_id": "0025",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Earnings per Share",
+          "start_index": 34,
+          "end_index": 34,
+          "node_id": "0026",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Book Value per Share",
+          "start_index": 34,
+          "end_index": 34,
+          "node_id": "0027",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Dividend Payout Ratio",
+          "start_index": 34,
+          "end_index": 35,
+          "node_id": "0028",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        },
+        {
+          "title": "Price / Earning Ratio",
+          "start_index": 35,
+          "end_index": 40,
+          "node_id": "0029",
+          "topics": [
+            "3.4 Types of Financial Statements"
+          ]
+        }
+      ],
+      "node_id": "0019",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    },
+    {
+      "title": "Terms Introduced in the Chapter",
+      "start_index": 40,
+      "end_index": 40,
+      "node_id": "0030",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    },
+    {
+      "title": "Summary",
+      "start_index": 40,
+      "end_index": 41,
+      "node_id": "0031",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    },
+    {
+      "title": "Questions for Practice",
+      "start_index": 41,
+      "end_index": 47,
+      "node_id": "0032",
+      "topics": [
+        "3.4 Types of Financial Statements"
+      ]
+    }
+  ]
+}

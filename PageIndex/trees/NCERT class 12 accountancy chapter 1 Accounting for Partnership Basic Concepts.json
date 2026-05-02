@@ -1,0 +1,119 @@
+{
+  "doc_name": "NCERT class 12 accountancy chapter 1 Accounting for Partnership Basic Concepts.json",
+  "structure": [
+    {
+      "title": "Nature of Partnership",
+      "start_index": 1,
+      "end_index": 3,
+      "node_id": "0000",
+      "topics": [
+        "1.1 Nature of Partnership"
+      ]
+    },
+    {
+      "title": "Partnership Deed",
+      "start_index": 3,
+      "end_index": 4,
+      "nodes": [
+        {
+          "title": "Provisions of Partnership Act Relevant for Accounting",
+          "start_index": 4,
+          "end_index": 5,
+          "node_id": "0002",
+          "topics": [
+            "1.2 Partnership Deed"
+          ]
+        }
+      ],
+      "node_id": "0001",
+      "topics": [
+        "1.2 Partnership Deed"
+      ]
+    },
+    {
+      "title": "Special Aspects of Partnership Accounts",
+      "start_index": 5,
+      "end_index": 5,
+      "node_id": "0003",
+      "topics": [
+        "1.3 Special Aspects of Partnership Accounts"
+      ]
+    },
+    {
+      "title": "Maintenance of Capital Accounts of Partners",
+      "start_index": 5,
+      "end_index": 7,
+      "nodes": [
+        {
+          "title": "Distinction between Fixed and Fluctuating Capital Accounts",
+          "start_index": 7,
+          "end_index": 8,
+          "node_id": "0005",
+          "topics": [
+            "1.4 Maintenance of Capital Accounts of Partners"
+          ]
+        }
+      ],
+      "node_id": "0004",
+      "topics": [
+        "1.4 Maintenance of Capital Accounts of Partners"
+      ]
+    },
+    {
+      "title": "Distribution of Profit among Partners",
+      "start_index": 8,
+      "end_index": 8,
+      "nodes": [
+        {
+          "title": "Profit and Loss Appropriation Account",
+          "start_index": 8,
+          "end_index": 15,
+          "node_id": "0007",
+          "topics": [
+            "1.5 Distribution of Profit among Partners"
+          ]
+        },
+        {
+          "title": "Interest on Capital",
+          "start_index": 15,
+          "end_index": 20,
+          "node_id": "0008",
+          "topics": [
+            "1.5 Distribution of Profit among Partners"
+          ]
+        },
+        {
+          "title": "Interest on Drawings",
+          "start_index": 20,
+          "end_index": 26,
+          "node_id": "0009",
+          "topics": [
+            "1.5 Distribution of Profit among Partners"
+          ]
+        }
+      ],
+      "node_id": "0006",
+      "topics": [
+        "1.5 Distribution of Profit among Partners"
+      ]
+    },
+    {
+      "title": "Guarantee of Profit to a Partner",
+      "start_index": 26,
+      "end_index": 32,
+      "node_id": "0010",
+      "topics": [
+        "1.6 Guarantee of Profit to a Partner"
+      ]
+    },
+    {
+      "title": "Past Adjustments",
+      "start_index": 32,
+      "end_index": 47,
+      "node_id": "0011",
+      "topics": [
+        "1.7 Past Adjustments"
+      ]
+    }
+  ]
+}

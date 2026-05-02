@@ -1,0 +1,247 @@
+{
+  "doc_name": "NCERT class 12 accountancy chapter 6 Issue and Redemption of Debentures.json",
+  "structure": [
+    {
+      "title": "Meaning of Debentures",
+      "start_index": 1,
+      "end_index": 2,
+      "node_id": "0000",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Distinction between Shares and Debentures",
+      "start_index": 2,
+      "end_index": 2,
+      "node_id": "0001",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Types of Debentures",
+      "start_index": 2,
+      "end_index": 2,
+      "nodes": [
+        {
+          "title": "From the Point of view of Security",
+          "start_index": 2,
+          "end_index": 3,
+          "node_id": "0003",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        },
+        {
+          "title": "From the Point of view of Tenure",
+          "start_index": 3,
+          "end_index": 3,
+          "node_id": "0004",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        },
+        {
+          "title": "From the Point of view of Convertibility",
+          "start_index": 3,
+          "end_index": 3,
+          "node_id": "0005",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        },
+        {
+          "title": "From Coupon Rate Point of view",
+          "start_index": 3,
+          "end_index": 4,
+          "node_id": "0006",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        },
+        {
+          "title": "From the view Point of Registration",
+          "start_index": 4,
+          "end_index": 4,
+          "node_id": "0007",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        }
+      ],
+      "node_id": "0002",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Issue of Debentures",
+      "start_index": 4,
+      "end_index": 5,
+      "nodes": [
+        {
+          "title": "Issue of Debentures for Cash",
+          "start_index": 5,
+          "end_index": 7,
+          "node_id": "0009",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        },
+        {
+          "title": "Issue of Debentures at a Discount",
+          "start_index": 7,
+          "end_index": 8,
+          "node_id": "0010",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        },
+        {
+          "title": "Debentures issued at Premium",
+          "start_index": 8,
+          "end_index": 11,
+          "node_id": "0011",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        }
+      ],
+      "node_id": "0008",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Over Subscription",
+      "start_index": 11,
+      "end_index": 12,
+      "node_id": "0012",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Issue of Debentures for Consideration other than Cash",
+      "start_index": 12,
+      "end_index": 19,
+      "node_id": "0013",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Issue of Debentures as a Collateral Security",
+      "start_index": 19,
+      "end_index": 23,
+      "node_id": "0014",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Terms of Issue of Debentures",
+      "start_index": 23,
+      "end_index": 30,
+      "node_id": "0015",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Interest on Debentures",
+      "start_index": 30,
+      "end_index": 30,
+      "nodes": [
+        {
+          "title": "Accounting Treatment",
+          "start_index": 30,
+          "end_index": 32,
+          "node_id": "0017",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        }
+      ],
+      "node_id": "0016",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Writing off Discount/Loss on Issue of Debentures",
+      "start_index": 32,
+      "end_index": 36,
+      "node_id": "0018",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Redemption of Debentures",
+      "start_index": 36,
+      "end_index": 38,
+      "node_id": "0019",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Redemption by Payment in Lump Sum",
+      "start_index": 38,
+      "end_index": 42,
+      "nodes": [
+        {
+          "title": "Redemption by Payment in Instalments",
+          "start_index": 42,
+          "end_index": 56,
+          "node_id": "0021",
+          "topics": [
+            "5.1 Meaning of Accounting Ratios"
+          ]
+        }
+      ],
+      "node_id": "0020",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Redemption by Purchase in Open Market",
+      "start_index": 56,
+      "end_index": 59,
+      "node_id": "0022",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Redemption by Conversion",
+      "start_index": 59,
+      "end_index": 66,
+      "node_id": "0023",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Issue and Redemption of Debentures",
+      "start_index": 67,
+      "end_index": 69,
+      "node_id": "0024",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    },
+    {
+      "title": "Answers to Test your Understanding",
+      "start_index": 69,
+      "end_index": 69,
+      "node_id": "0025",
+      "topics": [
+        "5.1 Meaning of Accounting Ratios"
+      ]
+    }
+  ]
+}

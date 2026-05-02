@@ -1,0 +1,343 @@
+[
+  {
+    "id": "class_9_english_iebe101",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "1",
+    "chapter_title": "The Fun They Had",
+    "pdf_path": "data\\Class 9\\English\\1.The Fun They Had\\iebe101.pdf",
+    "tree_path": "trees\\class_9_english_iebe101_tree.json",
+    "image_dir": "images\\class_9_english_iebe101",
+    "description": "\"The Fun They Had\" explores the contrast between futuristic, automated education and traditional schooling, while incorporating language exercises on adverbs and conditional sentences alongside critical discussions on the future of learning."
+  },
+  {
+    "id": "class_9_english_iebe102",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "2",
+    "chapter_title": "The Sound Of Music",
+    "pdf_path": "data\\Class 9\\English\\2.The Sound Of Music\\iebe102.pdf",
+    "tree_path": "trees\\class_9_english_iebe102_tree.json",
+    "image_dir": "images\\class_9_english_iebe102",
+    "description": "\"The Sound of Music\" explores the lives of inspiring musicians, specifically focusing on the perseverance of percussionist Evelyn Glennie, the musical evolution of the shehnai under Ustad Bismillah Khan, and the thematic pursuit of resilience through the poem \"Wind.\""
+  },
+  {
+    "id": "class_9_english_iebe103",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "3",
+    "chapter_title": "The Little Girl",
+    "pdf_path": "data\\Class 9\\English\\3.The Little Girl\\iebe103.pdf",
+    "tree_path": "trees\\class_9_english_iebe103_tree.json",
+    "image_dir": "images\\class_9_english_iebe103",
+    "description": "This chapter explores the evolving emotional bond between a young girl and her father through the story \"The Little Girl,\" while also featuring the poem \"Rain on the Roof\" to examine themes of childhood memory, family dynamics, and personal reflection."
+  },
+  {
+    "id": "class_9_english_iebe104",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "4",
+    "chapter_title": "A Truly Beautiful Mind",
+    "pdf_path": "data\\Class 9\\English\\4.A Truly Beautiful Mind\\iebe104.pdf",
+    "tree_path": "trees\\class_9_english_iebe104_tree.json",
+    "image_dir": "images\\class_9_english_iebe104",
+    "description": "\"A Truly Beautiful Mind\" explores the life and legacy of Albert Einstein, focusing on his early development, groundbreaking scientific contributions, and his commitment to political activism."
+  },
+  {
+    "id": "class_9_english_iebe105",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "5",
+    "chapter_title": "The Snake And The Mirror",
+    "pdf_path": "data\\Class 9\\English\\5.The Snake And The Mirror\\iebe105.pdf",
+    "tree_path": "trees\\class_9_english_iebe105_tree.json",
+    "image_dir": "images\\class_9_english_iebe105",
+    "description": "This chapter explores Vaikom Muhammad Basheer’s humorous short story \"The Snake and the Mirror\" and Phoebe Cary’s ballad \"A Legend of the Northland,\" covering themes of vanity, fear, and moral lessons through various reading, language, and analytical exercises."
+  },
+  {
+    "id": "class_9_english_iebe106",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "6",
+    "chapter_title": "My Childhood",
+    "pdf_path": "data\\Class 9\\English\\6.My Childhood\\iebe106.pdf",
+    "tree_path": "trees\\class_9_english_iebe106_tree.json",
+    "image_dir": "images\\class_9_english_iebe106",
+    "description": "\"My Childhood\" is an autobiographical excerpt from A.P.J. Abdul Kalam’s *Wings of Fire* that explores his humble upbringing in Rameswaram, the influence of his parents and teachers, and the formative experiences that shaped his values of social harmony and religious tolerance."
+  },
+  {
+    "id": "class_9_english_iebe107",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "7",
+    "chapter_title": "Reach For The Top",
+    "pdf_path": "data\\Class 9\\English\\7.Reach For The Top\\iebe107.pdf",
+    "tree_path": "trees\\class_9_english_iebe107_tree.json",
+    "image_dir": "images\\class_9_english_iebe107",
+    "description": "\"Reach for the Top\" explores the inspiring life stories of mountaineer Santosh Yadav and tennis player Maria Sharapova, focusing on themes of determination, personal sacrifice, and the pursuit of success."
+  },
+  {
+    "id": "class_9_english_iebe108",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "8",
+    "chapter_title": "Kathmandu",
+    "pdf_path": "data\\Class 9\\English\\8.Kathmandu\\iebe108.pdf",
+    "tree_path": "trees\\class_9_english_iebe108_tree.json",
+    "image_dir": "images\\class_9_english_iebe108",
+    "description": "This chapter chronicles Vikram Seth’s travelogue of Kathmandu, exploring the contrast between the city's chaotic shrines and the meditative nature of flute music, while also incorporating language exercises and reflections on the themes of mortality found in classic poetry."
+  },
+  {
+    "id": "class_9_english_iebe109",
+    "class_name": "9",
+    "subject": "English",
+    "chapter_number": "9",
+    "chapter_title": "If I Were You",
+    "pdf_path": "data\\Class 9\\English\\9.If I Were You\\iebe109.pdf",
+    "tree_path": "trees\\class_9_english_iebe109_tree.json",
+    "image_dir": "images\\class_9_english_iebe109",
+    "description": "The play \"If I Were You\" explores a tense confrontation between a playwright and an intruder, featuring exercises that focus on literary analysis, vocabulary development, and creative writing."
+  },
+  {
+    "id": "class_9_health_and_physical_educations_iehp101",
+    "class_name": "9",
+    "subject": "Health and Physical Educations",
+    "chapter_number": "1",
+    "chapter_title": "Health and Diseases",
+    "pdf_path": "data\\Class 9\\Health and Physical Educations\\1.Health and Diseases\\iehp101.pdf",
+    "tree_path": "trees\\class_9_health_and_physical_educations_iehp101_tree.json",
+    "image_dir": "images\\class_9_health_and_physical_educations_iehp101",
+    "description": "This chapter explores the fundamental concepts of health and disease, covering the classification and prevention of communicable and non-communicable diseases, as well as reproductive health and HIV/AIDS awareness."
+  },
+  {
+    "id": "class_9_health_and_physical_educations_iehp110",
+    "class_name": "9",
+    "subject": "Health and Physical Educations",
+    "chapter_number": "10",
+    "chapter_title": "Waste Management",
+    "pdf_path": "data\\Class 9\\Health and Physical Educations\\10.Waste Management\\iehp110.pdf",
+    "tree_path": "trees\\class_9_health_and_physical_educations_iehp110_tree.json",
+    "image_dir": "images\\class_9_health_and_physical_educations_iehp110",
+    "description": "This chapter explores the principles of waste management, focusing on the classification of biodegradable and non-biodegradable waste, the environmental and health consequences of improper disposal, and the implementation of the \"4 R's\" framework for effective segregation and reduction."
+  },
+  {
+    "id": "class_9_math_iemh101",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "1",
+    "chapter_title": "Number Systems",
+    "book_name": "NCERT class 9 math chapter 1 Number Systems.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "1.1 Introduction",
+      "1.2 Irrational Numbers",
+      "1.3 Real Numbers and their Decimal Expansions",
+      "1.4 Operations on Real Numbers",
+      "1.5 Laws of Exponents for Real Numbers"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\1.Number Systems\\iemh101.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 1 Number Systems.json",
+    "image_dir": "images\\class_9_math_iemh101",
+    "description": "The \"Number Systems\" chapter explores the properties of real numbers, covering key topics such as the distinction between rational and irrational numbers, their decimal expansions, and the application of arithmetic operations and laws of exponents."
+  },
+  {
+    "id": "class_9_math_iemh110",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "10",
+    "chapter_title": "Heron’s Formula",
+    "book_name": "NCERT class 9 math chapter 10 Heron’s Formula.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "10.1 Area of a Triangle — by Heron's Formula"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\10.Heron’s Formula\\iemh110.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 10 Heron’s Formula.json",
+    "image_dir": "images\\class_9_math_iemh110",
+    "description": "This chapter introduces Heron’s Formula as a method for calculating the area of a triangle using its side lengths, covering the definition of the semi-perimeter and its practical applications in solving geometric problems."
+  },
+  {
+    "id": "class_9_math_iemh111",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "11",
+    "chapter_title": "Surface Areas And Volumes",
+    "book_name": "NCERT class 9 math chapter 11 Surface Areas And Volumes.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "11.1 Surface Area of a Right Circular Cone",
+      "11.2 Surface Area of a Sphere",
+      "11.3 Volume of a Right Circular Cone",
+      "11.4 Volume of a Sphere"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\11.Surface Areas And Volumes\\iemh111.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 11 Surface Areas And Volumes.json",
+    "image_dir": "images\\class_9_math_iemh111",
+    "description": "This chapter explores the geometric properties and measurement formulas for three-dimensional shapes, specifically focusing on the surface area and volume of right circular cones, spheres, and hemispheres."
+  },
+  {
+    "id": "class_9_math_iemh112",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "12",
+    "chapter_title": "Statistics",
+    "book_name": "NCERT class 9 math chapter 12 Statistics.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "12.1 Graphical Representation of Data"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\12.Statistics\\iemh112.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 12 Statistics.json",
+    "image_dir": "images\\class_9_math_iemh112",
+    "description": "This chapter explores the graphical representation of statistical data, focusing on the construction and interpretation of bar graphs, histograms, and frequency polygons."
+  },
+  {
+    "id": "class_9_math_iemh102",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "2",
+    "chapter_title": "Polynomials",
+    "book_name": "NCERT class 9 math chapter 2 Polynomials.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "2.1 Introduction",
+      "2.2 Polynomials in One Variable",
+      "2.3 Zeroes of a Polynomial",
+      "2.4 Factorisation of Polynomials",
+      "2.5 Algebraic Identities"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\2.Polynomials\\iemh102.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 2 Polynomials.json",
+    "image_dir": "images\\class_9_math_iemh102",
+    "description": "This chapter explores the fundamentals of polynomials, covering key topics such as their classification by degree and terms, the application of the Factor Theorem, and the use of algebraic identities for factorization."
+  },
+  {
+    "id": "class_9_math_iemh103",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "3",
+    "chapter_title": "Coordinate Geometry",
+    "book_name": "NCERT class 9 math chapter 3 Coordinate Geometry.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "3.1 Introduction",
+      "3.2 Cartesian System"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\3.Coordinate Geometry\\iemh103.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 3 Coordinate Geometry.json",
+    "image_dir": "images\\class_9_math_iemh103",
+    "description": "This chapter introduces coordinate geometry by explaining the Cartesian system, including the use of perpendicular axes, quadrants, and ordered pairs to locate points in a two-dimensional plane."
+  },
+  {
+    "id": "class_9_math_iemh104",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "4",
+    "chapter_title": "Linear Equations In Two Variables",
+    "book_name": "NCERT class 9 math chapter 4 Linear Equations In Two Variables.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "4.1 Introduction",
+      "4.2 Linear Equations",
+      "4.3 Solution of a Linear Equation"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\4.Linear Equations In Two Variables\\iemh104.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 4 Linear Equations In Two Variables.json",
+    "image_dir": "images\\class_9_math_iemh104",
+    "description": "This chapter explores linear equations in two variables, focusing on their standard form, the identification of coefficients, and the methods for determining their infinitely many solutions."
+  },
+  {
+    "id": "class_9_math_iemh105",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "5",
+    "chapter_title": "Introduction To Euclid’s Geometry",
+    "book_name": "NCERT class 9 math chapter 5 Introduction To Euclid’s Geometry.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "5.1 Introduction",
+      "5.2 Euclid's Definitions, Axioms and Postulates"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\5.Introduction To Euclid’s Geometry\\iemh105.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 5 Introduction To Euclid’s Geometry.json",
+    "image_dir": "images\\class_9_math_iemh105",
+    "description": "This chapter explores the historical development of geometry and the foundational principles of Euclid’s system, specifically focusing on his definitions, axioms, and postulates."
+  },
+  {
+    "id": "class_9_math_iemh106",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "6",
+    "chapter_title": "Lines And Angles",
+    "book_name": "NCERT class 9 math chapter 6 Lines And Angles.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "6.1 Introduction",
+      "6.2 Basic Terms and Definitions",
+      "6.3 Intersecting Lines and Non-intersecting Lines",
+      "6.4 Pairs of Angles",
+      "6.5 Lines Parallel to the Same Line"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\6.Lines And Angles\\iemh106.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 6 Lines And Angles.json",
+    "image_dir": "images\\class_9_math_iemh106",
+    "description": "This chapter explores the fundamental properties of geometry, focusing on the classification of angles, the behavior of intersecting and parallel lines, and the application of axioms and theorems such as the linear pair axiom and vertically opposite angles."
+  },
+  {
+    "id": "class_9_math_iemh107",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "7",
+    "chapter_title": "Triangles",
+    "book_name": "NCERT class 9 math chapter 7 Triangles.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "7.1 Introduction",
+      "7.2 Congruence of Triangles",
+      "7.3 Criteria for Congruence of Triangles",
+      "7.4 Some Properties of a Triangle",
+      "7.5 Some More Criteria for Congruence of Triangles"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\7.Triangles\\iemh107.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 7 Triangles.json",
+    "image_dir": "images\\class_9_math_iemh107",
+    "description": "This chapter explores the geometry of triangles, focusing on the fundamental criteria for triangle congruence, such as SAS, ASA, and SSS, as well as the properties of isosceles triangles."
+  },
+  {
+    "id": "class_9_math_iemh108",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "8",
+    "chapter_title": "Quadrilaterals",
+    "book_name": "NCERT class 9 math chapter 8 Quadrilaterals.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "8.1 Properties of a Parallelogram",
+      "8.2 The Mid-point Theorem"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\8.Quadrilaterals\\iemh108.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 8 Quadrilaterals.json",
+    "image_dir": "images\\class_9_math_iemh108",
+    "description": "This chapter explores the geometric properties of quadrilaterals, focusing on the characteristics of parallelograms and the application of the Mid-point Theorem in triangles."
+  },
+  {
+    "id": "class_9_math_iemh109",
+    "class_name": "9",
+    "subject": "Math",
+    "chapter_number": "9",
+    "chapter_title": "Circles",
+    "book_name": "NCERT class 9 math chapter 9 Circles.pdf",
+    "board": "NCERT",
+    "education_data_topics": [
+      "9.1 Angle Subtended by a Chord at a Point",
+      "9.2 Perpendicular from the Centre to a Chord",
+      "9.3 Equal Chords and their Distances from the Centre",
+      "9.4 Angle Subtended by an Arc of a Circle",
+      "9.5 Cyclic Quadrilaterals"
+    ],
+    "pdf_path": "data\\Class 9\\Math\\9.Circles\\iemh109.pdf",
+    "tree_path": "trees\\NCERT class 9 math chapter 9 Circles.json",
+    "image_dir": "images\\class_9_math_iemh109",
+    "description": "The \"Circles\" chapter explores fundamental geometric properties of circles, focusing on the relationships between chords, arcs, and angles, as well as the properties of cyclic quadrilaterals."
+  }
+]

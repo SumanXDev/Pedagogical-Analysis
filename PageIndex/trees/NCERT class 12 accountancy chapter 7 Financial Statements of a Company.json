@@ -1,0 +1,79 @@
+{
+  "doc_name": "NCERT class 12 accountancy chapter 7 Financial Statements of a Company.json",
+  "structure": [
+    {
+      "title": "Meaning of Financial Statements",
+      "start_index": 1,
+      "end_index": 2,
+      "node_id": "0000",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Nature of Financial Statements",
+      "start_index": 2,
+      "end_index": 3,
+      "node_id": "0001",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Objectives of Financial Statements",
+      "start_index": 3,
+      "end_index": 4,
+      "node_id": "0002",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Types of Financial Statements",
+      "start_index": 4,
+      "end_index": 5,
+      "nodes": [
+        {
+          "title": "Important Features of Presentation",
+          "start_index": 5,
+          "end_index": 18,
+          "node_id": "0004",
+          "topics": [
+            "6.1 Objectives of Cash Flow Statement"
+          ]
+        },
+        {
+          "title": "Form and content of Statement of Profit and Loss",
+          "start_index": 18,
+          "end_index": 21,
+          "node_id": "0005",
+          "topics": [
+            "6.1 Objectives of Cash Flow Statement"
+          ]
+        }
+      ],
+      "node_id": "0003",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Uses and Importance of Financial Statements",
+      "start_index": 21,
+      "end_index": 22,
+      "node_id": "0006",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    },
+    {
+      "title": "Limitations of Financial Statements",
+      "start_index": 22,
+      "end_index": 27,
+      "node_id": "0007",
+      "topics": [
+        "6.1 Objectives of Cash Flow Statement"
+      ]
+    }
+  ]
+}
